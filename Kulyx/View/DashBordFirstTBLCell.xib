@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" restorationIdentifier="DashBordFirstTBLCell" selectionStyle="none" indentationWidth="10" reuseIdentifier="DashBordFirstTBLCell" id="KGk-i7-Jjw" customClass="DashBordFirstTBLCell" customModule="Kulyx" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="hE6-eu-19K">
+                        <rect key="frame" x="15" y="10" width="290" height="136"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PJp-PN-PGe">
+                                <rect key="frame" x="0.0" y="0.0" width="290" height="136"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="PJp-PN-PGe" firstAttribute="top" secondItem="hE6-eu-19K" secondAttribute="top" id="QE6-DF-kKe"/>
+                            <constraint firstAttribute="bottom" secondItem="PJp-PN-PGe" secondAttribute="bottom" id="g5h-eD-yYw"/>
+                            <constraint firstAttribute="height" constant="136" id="iOf-Ub-JrW"/>
+                            <constraint firstItem="PJp-PN-PGe" firstAttribute="leading" secondItem="hE6-eu-19K" secondAttribute="leading" id="utR-rg-aQI"/>
+                            <constraint firstAttribute="trailing" secondItem="PJp-PN-PGe" secondAttribute="trailing" id="x0V-sP-eIh"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="hE6-eu-19K" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="5fI-aQ-pzP"/>
+                    <constraint firstAttribute="bottom" secondItem="hE6-eu-19K" secondAttribute="bottom" constant="10" id="UkB-2j-6iP"/>
+                    <constraint firstAttribute="trailing" secondItem="hE6-eu-19K" secondAttribute="trailing" constant="15" id="YTa-rN-URo"/>
+                    <constraint firstItem="hE6-eu-19K" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="hvr-U0-KpD"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <point key="canvasLocation" x="69" y="20"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

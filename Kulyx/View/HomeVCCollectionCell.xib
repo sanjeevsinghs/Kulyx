@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" restorationIdentifier="HomeVCCollectionCell" selectionStyle="none" indentationWidth="10" reuseIdentifier="HomeVCCollectionCell" rowHeight="240" id="KGk-i7-Jjw" customClass="HomeVCCollectionCell" customModule="Kulyx" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="473" height="240"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="473" height="240"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EaX-Yl-wbt">
+                        <rect key="frame" x="0.0" y="0.0" width="473" height="236"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="SQl-Zq-IMU">
+                                <rect key="frame" x="0.0" y="0.0" width="473" height="236"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="XfN-30-Eot">
+                                    <size key="itemSize" width="340" height="236"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornorRadious">
+                                        <real key="value" value="16"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </collectionView>
+                            <pageControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" numberOfPages="5" translatesAutoresizingMaskIntoConstraints="NO" id="sGb-6H-Amz">
+                                <rect key="frame" x="151.66666666666666" y="200" width="169.99999999999997" height="16"/>
+                                <color key="backgroundColor" systemColor="systemGray4Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="16" id="bC9-mx-Dkq"/>
+                                    <constraint firstAttribute="width" constant="170" id="tuZ-cp-sAM"/>
+                                </constraints>
+                                <color key="pageIndicatorTintColor" systemColor="secondaryLabelColor"/>
+                                <color key="currentPageIndicatorTintColor" name="orangeColorDark"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="circleCornor" value="YES"/>
+                                </userDefinedRuntimeAttributes>
+                            </pageControl>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="SQl-Zq-IMU" secondAttribute="bottom" id="43i-SX-qkq"/>
+                            <constraint firstItem="sGb-6H-Amz" firstAttribute="centerX" secondItem="SQl-Zq-IMU" secondAttribute="centerX" id="F4f-e0-LfU"/>
+                            <constraint firstAttribute="trailing" secondItem="SQl-Zq-IMU" secondAttribute="trailing" id="NlJ-9y-3YX"/>
+                            <constraint firstItem="SQl-Zq-IMU" firstAttribute="top" secondItem="EaX-Yl-wbt" secondAttribute="top" id="UA6-db-dDu"/>
+                            <constraint firstItem="SQl-Zq-IMU" firstAttribute="leading" secondItem="EaX-Yl-wbt" secondAttribute="leading" id="WNB-pN-qOX"/>
+                            <constraint firstAttribute="height" constant="236" id="ak7-CU-3F2"/>
+                            <constraint firstAttribute="bottom" secondItem="sGb-6H-Amz" secondAttribute="bottom" constant="20" id="oHN-hY-TLU"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="EaX-Yl-wbt" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="G5X-gr-pJf"/>
+                    <constraint firstItem="EaX-Yl-wbt" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="ZN3-T1-hfv"/>
+                    <constraint firstAttribute="trailing" secondItem="EaX-Yl-wbt" secondAttribute="trailing" id="yAh-cO-3Mm"/>
+                    <constraint firstAttribute="bottom" secondItem="EaX-Yl-wbt" secondAttribute="bottom" id="zBA-GT-nZq"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="collectionViewHome" destination="SQl-Zq-IMU" id="RhU-C1-Uvf"/>
+                <outlet property="pageControlHome" destination="sGb-6H-Amz" id="7m8-Kq-tJJ"/>
+            </connections>
+            <point key="canvasLocation" x="-95.419847328244273" y="89.436619718309871"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="orangeColorDark">
+            <color red="0.92549019607843142" green="0.33725490196078434" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray4Color">
+            <color red="0.81960784313725488" green="0.81960784313725488" blue="0.83921568627450982" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

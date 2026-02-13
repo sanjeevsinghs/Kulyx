@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" restorationIdentifier="LeadersTBLCell" selectionStyle="default" indentationWidth="10" reuseIdentifier="LeadersTBLCell" rowHeight="41" id="KGk-i7-Jjw" customClass="LeadersTBLCell" customModule="Kulyx" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="322" height="41"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="322" height="41"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CMe-UF-XeP">
+                        <rect key="frame" x="0.0" y="4" width="322" height="25"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lPE-ON-yxt">
+                                <rect key="frame" x="8" y="2" width="8" height="21"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="21" id="rYA-ca-QJC"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="MarketPlanerImages/marketDpImage" translatesAutoresizingMaskIntoConstraints="NO" id="mSl-LM-4dg">
+                                <rect key="frame" x="56" y="0.66666666666666785" width="24" height="24"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="24" id="d99-NW-cxa"/>
+                                    <constraint firstAttribute="width" constant="24" id="iJZ-yQ-yWP"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="circleCornor" value="YES"/>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="50" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3DE-aN-7NX">
+                                <rect key="frame" x="184.66666666666666" y="2" width="17.333333333333343" height="21"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="21" id="Qxi-A1-diW"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Jenny Wilson" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HRd-ek-Fn8">
+                                <rect key="frame" x="85" y="2" width="85.666666666666686" height="21"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="21" id="qLM-9w-ZFf"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="mSl-LM-4dg" firstAttribute="leading" secondItem="lPE-ON-yxt" secondAttribute="trailing" constant="40" id="9p5-zQ-sm7"/>
+                            <constraint firstAttribute="trailing" secondItem="3DE-aN-7NX" secondAttribute="trailing" constant="120" id="EbM-ls-i2I"/>
+                            <constraint firstItem="3DE-aN-7NX" firstAttribute="centerY" secondItem="CMe-UF-XeP" secondAttribute="centerY" id="JBe-zT-J2K"/>
+                            <constraint firstItem="lPE-ON-yxt" firstAttribute="leading" secondItem="CMe-UF-XeP" secondAttribute="leading" constant="8" id="NoQ-4z-pwq"/>
+                            <constraint firstAttribute="height" constant="25" id="RMK-BK-Gse"/>
+                            <constraint firstItem="mSl-LM-4dg" firstAttribute="centerY" secondItem="CMe-UF-XeP" secondAttribute="centerY" id="dLp-YX-Tlq"/>
+                            <constraint firstItem="lPE-ON-yxt" firstAttribute="centerY" secondItem="CMe-UF-XeP" secondAttribute="centerY" id="nqu-cH-4wx"/>
+                            <constraint firstItem="HRd-ek-Fn8" firstAttribute="centerY" secondItem="CMe-UF-XeP" secondAttribute="centerY" id="q2h-Y2-Grl"/>
+                            <constraint firstItem="HRd-ek-Fn8" firstAttribute="leading" secondItem="mSl-LM-4dg" secondAttribute="trailing" constant="5" id="wK3-RZ-s9n"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="CMe-UF-XeP" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="BQZ-j0-XRc"/>
+                    <constraint firstAttribute="trailing" secondItem="CMe-UF-XeP" secondAttribute="trailing" id="WAe-iG-XcX"/>
+                    <constraint firstAttribute="bottom" secondItem="CMe-UF-XeP" secondAttribute="bottom" constant="4" id="Wkb-3w-3c6"/>
+                    <constraint firstItem="CMe-UF-XeP" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="4" id="iJe-5X-NYd"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <point key="canvasLocation" x="56.488549618320612" y="18.661971830985916"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="MarketPlanerImages/marketDpImage" width="24" height="24"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

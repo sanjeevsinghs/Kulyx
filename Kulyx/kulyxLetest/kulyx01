@@ -1,0 +1,2153 @@
+diff --git a/Kulyx.xcodeproj/project.pbxproj b/Kulyx.xcodeproj/project.pbxproj
+index a7bcb69..a772e24 100644
+--- a/Kulyx.xcodeproj/project.pbxproj
++++ b/Kulyx.xcodeproj/project.pbxproj
+@@ -29,8 +29,33 @@
+ 		8456F8B92F19121E00E6E98A /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8456F8A62F19121E00E6E98A /* Poppins-SemiBold.ttf */; };
+ 		8456F8BA2F19121E00E6E98A /* Poppins-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8456F8A72F19121E00E6E98A /* Poppins-Italic.ttf */; };
+ 		8456F8BB2F19121E00E6E98A /* Poppins-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8456F8A82F19121E00E6E98A /* Poppins-MediumItalic.ttf */; };
++		845AD8AB2F28B60F000457FB /* ApiCall+Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A72F28B60F000457FB /* ApiCall+Helper.swift */; };
++		845AD8AC2F28B60F000457FB /* ApiCall+Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A72F28B60F000457FB /* ApiCall+Helper.swift */; };
++		845AD8AD2F28B60F000457FB /* ApiCall+Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A72F28B60F000457FB /* ApiCall+Helper.swift */; };
++		845AD8AE2F28B60F000457FB /* ApiCall.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A82F28B60F000457FB /* ApiCall.swift */; };
++		845AD8AF2F28B60F000457FB /* ApiCall.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A82F28B60F000457FB /* ApiCall.swift */; };
++		845AD8B02F28B60F000457FB /* ApiCall.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A82F28B60F000457FB /* ApiCall.swift */; };
++		845AD8B12F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A92F28B60F000457FB /* CheckAppStoreVersion.swift */; };
++		845AD8B22F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A92F28B60F000457FB /* CheckAppStoreVersion.swift */; };
++		845AD8B32F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8A92F28B60F000457FB /* CheckAppStoreVersion.swift */; };
++		845AD8B42F28B60F000457FB /* NetworkReachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8AA2F28B60F000457FB /* NetworkReachability.swift */; };
++		845AD8B52F28B60F000457FB /* NetworkReachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8AA2F28B60F000457FB /* NetworkReachability.swift */; };
++		845AD8B62F28B60F000457FB /* NetworkReachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8AA2F28B60F000457FB /* NetworkReachability.swift */; };
++		845AD8B82F28B63A000457FB /* LoginDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8B72F28B63A000457FB /* LoginDataModel.swift */; };
++		845AD8B92F28B63A000457FB /* LoginDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8B72F28B63A000457FB /* LoginDataModel.swift */; };
++		845AD8BA2F28B63A000457FB /* LoginDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8B72F28B63A000457FB /* LoginDataModel.swift */; };
++		845AD8BD2F28B68F000457FB /* LoginVCExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8BC2F28B68F000457FB /* LoginVCExtension.swift */; };
++		845AD8BE2F28B68F000457FB /* LoginVCExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8BC2F28B68F000457FB /* LoginVCExtension.swift */; };
++		845AD8BF2F28B68F000457FB /* LoginVCExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845AD8BC2F28B68F000457FB /* LoginVCExtension.swift */; };
+ 		846072972F17855A00E2BF87 /* LoginVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846072952F17855A00E2BF87 /* LoginVC.swift */; };
+ 		846072982F17855A00E2BF87 /* LoginVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 846072962F17855A00E2BF87 /* LoginVC.xib */; };
++		84895BAC2F29E0A200242FC3 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 84895BAB2F29E0A200242FC3 /* Alamofire */; };
++		84895BAE2F29E0A200242FC3 /* AlamofireDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = 84895BAD2F29E0A200242FC3 /* AlamofireDynamic */; };
++		84895BB02F29ECC800242FC3 /* UserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84895BAF2F29ECC800242FC3 /* UserData.swift */; };
++		84895BB12F29ECC800242FC3 /* UserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84895BAF2F29ECC800242FC3 /* UserData.swift */; };
++		84895BB22F29ECC800242FC3 /* UserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84895BAF2F29ECC800242FC3 /* UserData.swift */; };
++		84914DC72F2C8C7300BC3DE1 /* OTPVerifyVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84914DC52F2C8C7300BC3DE1 /* OTPVerifyVC.swift */; };
++		84914DC82F2C8C7300BC3DE1 /* OTPVerifyVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84914DC62F2C8C7300BC3DE1 /* OTPVerifyVC.xib */; };
+ 		84D054722F19079A00568894 /* Roboto-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84D054382F19079900568894 /* Roboto-Medium.ttf */; };
+ 		84D054732F19079A00568894 /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84D054392F19079900568894 /* Roboto_SemiCondensed-ExtraLightItalic.ttf */; };
+ 		84D054742F19079A00568894 /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 84D0543A2F19079900568894 /* Roboto_Condensed-ExtraLightItalic.ttf */; };
+@@ -136,8 +161,17 @@
+ 		8456F8A62F19121E00E6E98A /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
+ 		8456F8A72F19121E00E6E98A /* Poppins-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Italic.ttf"; sourceTree = "<group>"; };
+ 		8456F8A82F19121E00E6E98A /* Poppins-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-MediumItalic.ttf"; sourceTree = "<group>"; };
++		845AD8A72F28B60F000457FB /* ApiCall+Helper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "ApiCall+Helper.swift"; sourceTree = "<group>"; };
++		845AD8A82F28B60F000457FB /* ApiCall.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ApiCall.swift; sourceTree = "<group>"; };
++		845AD8A92F28B60F000457FB /* CheckAppStoreVersion.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CheckAppStoreVersion.swift; sourceTree = "<group>"; };
++		845AD8AA2F28B60F000457FB /* NetworkReachability.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkReachability.swift; sourceTree = "<group>"; };
++		845AD8B72F28B63A000457FB /* LoginDataModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginDataModel.swift; sourceTree = "<group>"; };
++		845AD8BC2F28B68F000457FB /* LoginVCExtension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginVCExtension.swift; sourceTree = "<group>"; };
+ 		846072952F17855A00E2BF87 /* LoginVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginVC.swift; sourceTree = "<group>"; };
+ 		846072962F17855A00E2BF87 /* LoginVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LoginVC.xib; sourceTree = "<group>"; };
++		84895BAF2F29ECC800242FC3 /* UserData.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserData.swift; sourceTree = "<group>"; };
++		84914DC52F2C8C7300BC3DE1 /* OTPVerifyVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTPVerifyVC.swift; sourceTree = "<group>"; };
++		84914DC62F2C8C7300BC3DE1 /* OTPVerifyVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = OTPVerifyVC.xib; sourceTree = "<group>"; };
+ 		84D054382F19079900568894 /* Roboto-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Medium.ttf"; sourceTree = "<group>"; };
+ 		84D054392F19079900568894 /* Roboto_SemiCondensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+ 		84D0543A2F19079900568894 /* Roboto_Condensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+@@ -212,6 +246,8 @@
+ 			isa = PBXFrameworksBuildPhase;
+ 			buildActionMask = 2147483647;
+ 			files = (
++				84895BAC2F29E0A200242FC3 /* Alamofire in Frameworks */,
++				84895BAE2F29E0A200242FC3 /* AlamofireDynamic in Frameworks */,
+ 			);
+ 			runOnlyForDeploymentPostprocessing = 0;
+ 		};
+@@ -236,6 +272,7 @@
+ 			isa = PBXGroup;
+ 			children = (
+ 				84512CDE2F18C41500AB5C79 /* viewmakeOver.swift */,
++				84895BAF2F29ECC800242FC3 /* UserData.swift */,
+ 			);
+ 			name = HelperClass;
+ 			sourceTree = "<group>";
+@@ -283,6 +320,25 @@
+ 			path = Poppins;
+ 			sourceTree = "<group>";
+ 		};
++		845AD8A62F28B60F000457FB /* API_Handler */ = {
++			isa = PBXGroup;
++			children = (
++				845AD8A72F28B60F000457FB /* ApiCall+Helper.swift */,
++				845AD8A82F28B60F000457FB /* ApiCall.swift */,
++				845AD8A92F28B60F000457FB /* CheckAppStoreVersion.swift */,
++				845AD8AA2F28B60F000457FB /* NetworkReachability.swift */,
++			);
++			path = API_Handler;
++			sourceTree = "<group>";
++		};
++		845AD8BB2F28B674000457FB /* Extension */ = {
++			isa = PBXGroup;
++			children = (
++				845AD8BC2F28B68F000457FB /* LoginVCExtension.swift */,
++			);
++			name = Extension;
++			sourceTree = "<group>";
++		};
+ 		8460728F2F17829700E2BF87 /* MainScreens */ = {
+ 			isa = PBXGroup;
+ 			children = (
+@@ -304,6 +360,7 @@
+ 		846072912F17842500E2BF87 /* Models */ = {
+ 			isa = PBXGroup;
+ 			children = (
++				845AD8B72F28B63A000457FB /* LoginDataModel.swift */,
+ 			);
+ 			path = Models;
+ 			sourceTree = "<group>";
+@@ -312,7 +369,6 @@
+ 			isa = PBXGroup;
+ 			children = (
+ 				846072942F1784B100E2BF87 /* Controllers */,
+-				8456F8942F19100800E6E98A /* ForgotPasswordVC */,
+ 			);
+ 			path = View;
+ 			sourceTree = "<group>";
+@@ -329,6 +385,8 @@
+ 			children = (
+ 				84FA16F32F1774DB00CFA550 /* ViewController.swift */,
+ 				84512CE32F1906DE00AB5C79 /* LoginVC */,
++				8456F8942F19100800E6E98A /* ForgotPasswordVC */,
++				84914DC92F2C8C7B00BC3DE1 /* OTPVerifyVC */,
+ 			);
+ 			name = Controllers;
+ 			sourceTree = "<group>";
+@@ -343,6 +401,15 @@
+ 			path = Fonts;
+ 			sourceTree = "<group>";
+ 		};
++		84914DC92F2C8C7B00BC3DE1 /* OTPVerifyVC */ = {
++			isa = PBXGroup;
++			children = (
++				84914DC52F2C8C7300BC3DE1 /* OTPVerifyVC.swift */,
++				84914DC62F2C8C7300BC3DE1 /* OTPVerifyVC.xib */,
++			);
++			name = OTPVerifyVC;
++			sourceTree = "<group>";
++		};
+ 		84D054362F19079900568894 /* Roboto */ = {
+ 			isa = PBXGroup;
+ 			children = (
+@@ -435,6 +502,8 @@
+ 		84FA16EE2F1774DB00CFA550 /* Kulyx */ = {
+ 			isa = PBXGroup;
+ 			children = (
++				845AD8BB2F28B674000457FB /* Extension */,
++				845AD8A62F28B60F000457FB /* API_Handler */,
+ 				84512CE02F18C41A00AB5C79 /* HelperClass */,
+ 				8460729E2F179AAA00E2BF87 /* Fonts */,
+ 				846072902F1783FA00E2BF87 /* AppDelegates */,
+@@ -481,6 +550,10 @@
+ 			dependencies = (
+ 			);
+ 			name = Kulyx;
++			packageProductDependencies = (
++				84895BAB2F29E0A200242FC3 /* Alamofire */,
++				84895BAD2F29E0A200242FC3 /* AlamofireDynamic */,
++			);
+ 			productName = Kulyx;
+ 			productReference = 84FA16EC2F1774DB00CFA550 /* Kulyx.app */;
+ 			productType = "com.apple.product-type.application";
+@@ -553,6 +626,9 @@
+ 				Base,
+ 			);
+ 			mainGroup = 84FA16E32F1774DB00CFA550;
++			packageReferences = (
++				84895BAA2F29E0A200242FC3 /* XCRemoteSwiftPackageReference "Alamofire" */,
++			);
+ 			productRefGroup = 84FA16ED2F1774DB00CFA550 /* Products */;
+ 			projectDirPath = "";
+ 			projectRoot = "";
+@@ -572,6 +648,7 @@
+ 				84D054A62F19079A00568894 /* Roboto_Condensed-LightItalic.ttf in Resources */,
+ 				84D054A02F19079A00568894 /* Roboto-SemiBold.ttf in Resources */,
+ 				84D0549C2F19079A00568894 /* Roboto_Condensed-MediumItalic.ttf in Resources */,
++				84914DC82F2C8C7300BC3DE1 /* OTPVerifyVC.xib in Resources */,
+ 				8456F8AA2F19121E00E6E98A /* Poppins-ThinItalic.ttf in Resources */,
+ 				84D054912F19079A00568894 /* Roboto_Condensed-Bold.ttf in Resources */,
+ 				84D054842F19079A00568894 /* Roboto_SemiCondensed-Bold.ttf in Resources */,
+@@ -671,12 +748,20 @@
+ 			isa = PBXSourcesBuildPhase;
+ 			buildActionMask = 2147483647;
+ 			files = (
++				84895BB02F29ECC800242FC3 /* UserData.swift in Sources */,
+ 				84FA16F42F1774DB00CFA550 /* ViewController.swift in Sources */,
+ 				84FA16F02F1774DB00CFA550 /* AppDelegate.swift in Sources */,
+ 				8456F8922F190F8900E6E98A /* ForgotPasswordVC.swift in Sources */,
+ 				846072972F17855A00E2BF87 /* LoginVC.swift in Sources */,
++				845AD8BD2F28B68F000457FB /* LoginVCExtension.swift in Sources */,
+ 				84512CDF2F18C41500AB5C79 /* viewmakeOver.swift in Sources */,
+ 				84FA16F22F1774DB00CFA550 /* SceneDelegate.swift in Sources */,
++				845AD8AE2F28B60F000457FB /* ApiCall.swift in Sources */,
++				845AD8B12F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */,
++				845AD8B82F28B63A000457FB /* LoginDataModel.swift in Sources */,
++				845AD8AB2F28B60F000457FB /* ApiCall+Helper.swift in Sources */,
++				845AD8B42F28B60F000457FB /* NetworkReachability.swift in Sources */,
++				84914DC72F2C8C7300BC3DE1 /* OTPVerifyVC.swift in Sources */,
+ 			);
+ 			runOnlyForDeploymentPostprocessing = 0;
+ 		};
+@@ -684,7 +769,14 @@
+ 			isa = PBXSourcesBuildPhase;
+ 			buildActionMask = 2147483647;
+ 			files = (
++				845AD8BE2F28B68F000457FB /* LoginVCExtension.swift in Sources */,
++				845AD8AC2F28B60F000457FB /* ApiCall+Helper.swift in Sources */,
++				84895BB12F29ECC800242FC3 /* UserData.swift in Sources */,
++				845AD8B92F28B63A000457FB /* LoginDataModel.swift in Sources */,
++				845AD8AF2F28B60F000457FB /* ApiCall.swift in Sources */,
+ 				84FA17072F1774E300CFA550 /* KulyxTests.swift in Sources */,
++				845AD8B22F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */,
++				845AD8B52F28B60F000457FB /* NetworkReachability.swift in Sources */,
+ 			);
+ 			runOnlyForDeploymentPostprocessing = 0;
+ 		};
+@@ -692,8 +784,15 @@
+ 			isa = PBXSourcesBuildPhase;
+ 			buildActionMask = 2147483647;
+ 			files = (
++				845AD8BF2F28B68F000457FB /* LoginVCExtension.swift in Sources */,
++				845AD8AD2F28B60F000457FB /* ApiCall+Helper.swift in Sources */,
++				845AD8B32F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */,
++				84895BB22F29ECC800242FC3 /* UserData.swift in Sources */,
+ 				84FA17132F1774E300CFA550 /* KulyxUITestsLaunchTests.swift in Sources */,
++				845AD8BA2F28B63A000457FB /* LoginDataModel.swift in Sources */,
++				845AD8B02F28B60F000457FB /* ApiCall.swift in Sources */,
+ 				84FA17112F1774E300CFA550 /* KulyxUITests.swift in Sources */,
++				845AD8B62F28B60F000457FB /* NetworkReachability.swift in Sources */,
+ 			);
+ 			runOnlyForDeploymentPostprocessing = 0;
+ 		};
+@@ -1019,6 +1118,30 @@
+ 			defaultConfigurationName = Release;
+ 		};
+ /* End XCConfigurationList section */
++
++/* Begin XCRemoteSwiftPackageReference section */
++		84895BAA2F29E0A200242FC3 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
++			isa = XCRemoteSwiftPackageReference;
++			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
++			requirement = {
++				kind = upToNextMajorVersion;
++				minimumVersion = 5.0.0;
++			};
++		};
++/* End XCRemoteSwiftPackageReference section */
++
++/* Begin XCSwiftPackageProductDependency section */
++		84895BAB2F29E0A200242FC3 /* Alamofire */ = {
++			isa = XCSwiftPackageProductDependency;
++			package = 84895BAA2F29E0A200242FC3 /* XCRemoteSwiftPackageReference "Alamofire" */;
++			productName = Alamofire;
++		};
++		84895BAD2F29E0A200242FC3 /* AlamofireDynamic */ = {
++			isa = XCSwiftPackageProductDependency;
++			package = 84895BAA2F29E0A200242FC3 /* XCRemoteSwiftPackageReference "Alamofire" */;
++			productName = AlamofireDynamic;
++		};
++/* End XCSwiftPackageProductDependency section */
+ 	};
+ 	rootObject = 84FA16E42F1774DB00CFA550 /* Project object */;
+ }
+diff --git a/Kulyx.xcodeproj/xcuserdata/bd01.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist b/Kulyx.xcodeproj/xcuserdata/bd01.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist
+index 531337a..543a7a1 100644
+--- a/Kulyx.xcodeproj/xcuserdata/bd01.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist
++++ b/Kulyx.xcodeproj/xcuserdata/bd01.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist
+@@ -5,96 +5,15 @@
+    version = "2.0">
+    <Breakpoints>
+       <BreakpointProxy
+-         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
++         BreakpointExtensionID = "Xcode.Breakpoint.ExceptionBreakpoint">
+          <BreakpointContent
+-            uuid = "64822867-AFFC-4C68-B0F1-FC95C1714218"
+-            shouldBeEnabled = "No"
++            uuid = "2B89D958-FD6C-4DDB-ADCC-0FDF4667E25E"
++            shouldBeEnabled = "Yes"
+             ignoreCount = "0"
+             continueAfterRunningActions = "No"
+-            filePath = "Kulyx/View/LoginVC.swift"
+-            startingColumnNumber = "9223372036854775807"
+-            endingColumnNumber = "9223372036854775807"
+-            startingLineNumber = "10"
+-            endingLineNumber = "10"
+-            landmarkName = "LoginVC"
+-            landmarkType = "3">
+-            <Locations>
+-               <Location
+-                  uuid = "64822867-AFFC-4C68-B0F1-FC95C1714218 - c28adf1c1eadc55f"
+-                  shouldBeEnabled = "Yes"
+-                  ignoreCount = "0"
+-                  continueAfterRunningActions = "No"
+-                  symbolName = "Kulyx.LoginVC.__allocating_init(nibName: Swift.Optional&lt;Swift.String&gt;, bundle: Swift.Optional&lt;__C.NSBundle&gt;) -&gt; Kulyx.LoginVC"
+-                  moduleName = "Kulyx"
+-                  usesParentBreakpointCondition = "Yes"
+-                  urlString = "file:///Users/bd01/Documents/Kulyx/Kulyx/View/LoginVC.swift"
+-                  startingColumnNumber = "9223372036854775807"
+-                  endingColumnNumber = "9223372036854775807"
+-                  startingLineNumber = "0"
+-                  endingLineNumber = "0"
+-                  offsetFromSymbolStart = "31">
+-               </Location>
+-               <Location
+-                  uuid = "64822867-AFFC-4C68-B0F1-FC95C1714218 - d821dcf2c47e8fa"
+-                  shouldBeEnabled = "Yes"
+-                  ignoreCount = "0"
+-                  continueAfterRunningActions = "No"
+-                  symbolName = "Kulyx.LoginVC.init(nibName: Swift.Optional&lt;Swift.String&gt;, bundle: Swift.Optional&lt;__C.NSBundle&gt;) -&gt; Kulyx.LoginVC"
+-                  moduleName = "Kulyx"
+-                  usesParentBreakpointCondition = "Yes"
+-                  urlString = "file:///Users/bd01/Documents/Kulyx/Kulyx/View/LoginVC.swift"
+-                  startingColumnNumber = "9223372036854775807"
+-                  endingColumnNumber = "9223372036854775807"
+-                  startingLineNumber = "12"
+-                  endingLineNumber = "12"
+-                  offsetFromSymbolStart = "117">
+-               </Location>
+-               <Location
+-                  uuid = "64822867-AFFC-4C68-B0F1-FC95C1714218 - faf42c5b88709d8d"
+-                  shouldBeEnabled = "Yes"
+-                  ignoreCount = "0"
+-                  continueAfterRunningActions = "No"
+-                  symbolName = "Kulyx.LoginVC.__allocating_init(coder: __C.NSCoder) -&gt; Swift.Optional&lt;Kulyx.LoginVC&gt;"
+-                  moduleName = "Kulyx"
+-                  usesParentBreakpointCondition = "Yes"
+-                  urlString = "file:///Users/bd01/Documents/Kulyx/Kulyx/View/LoginVC.swift"
+-                  startingColumnNumber = "9223372036854775807"
+-                  endingColumnNumber = "9223372036854775807"
+-                  startingLineNumber = "0"
+-                  endingLineNumber = "0"
+-                  offsetFromSymbolStart = "23">
+-               </Location>
+-               <Location
+-                  uuid = "64822867-AFFC-4C68-B0F1-FC95C1714218 - 3483a10e79bc2ea9"
+-                  shouldBeEnabled = "Yes"
+-                  ignoreCount = "0"
+-                  continueAfterRunningActions = "No"
+-                  symbolName = "Kulyx.LoginVC.init(coder: __C.NSCoder) -&gt; Swift.Optional&lt;Kulyx.LoginVC&gt;"
+-                  moduleName = "Kulyx"
+-                  usesParentBreakpointCondition = "Yes"
+-                  urlString = "file:///Users/bd01/Documents/Kulyx/Kulyx/View/LoginVC.swift"
+-                  startingColumnNumber = "9223372036854775807"
+-                  endingColumnNumber = "9223372036854775807"
+-                  startingLineNumber = "12"
+-                  endingLineNumber = "12"
+-                  offsetFromSymbolStart = "74">
+-               </Location>
+-               <Location
+-                  uuid = "64822867-AFFC-4C68-B0F1-FC95C1714218 - 12cc9bb5082cdeec"
+-                  shouldBeEnabled = "Yes"
+-                  ignoreCount = "0"
+-                  continueAfterRunningActions = "No"
+-                  symbolName = "Kulyx.LoginVC.__deallocating_deinit"
+-                  moduleName = "Kulyx"
+-                  usesParentBreakpointCondition = "Yes"
+-                  urlString = "file:///Users/bd01/Documents/Kulyx/Kulyx/View/LoginVC.swift"
+-                  startingColumnNumber = "9223372036854775807"
+-                  endingColumnNumber = "9223372036854775807"
+-                  startingLineNumber = "0"
+-                  endingLineNumber = "0"
+-                  offsetFromSymbolStart = "16">
+-               </Location>
+-            </Locations>
++            breakpointStackSelectionBehavior = "1"
++            scope = "1"
++            stopOnStyle = "0">
+          </BreakpointContent>
+       </BreakpointProxy>
+    </Breakpoints>
+diff --git a/Kulyx.xcodeproj/xcuserdata/bd01.xcuserdatad/xcschemes/xcschememanagement.plist b/Kulyx.xcodeproj/xcuserdata/bd01.xcuserdatad/xcschemes/xcschememanagement.plist
+index 6ce3843..f4c8937 100644
+--- a/Kulyx.xcodeproj/xcuserdata/bd01.xcuserdatad/xcschemes/xcschememanagement.plist
++++ b/Kulyx.xcodeproj/xcuserdata/bd01.xcuserdatad/xcschemes/xcschememanagement.plist
+@@ -7,7 +7,28 @@
+ 		<key>Kulyx.xcscheme_^#shared#^_</key>
+ 		<dict>
+ 			<key>orderHint</key>
+-			<integer>0</integer>
++			<integer>3</integer>
++		</dict>
++		<key>MyPlayground (Playground) 1.xcscheme</key>
++		<dict>
++			<key>isShown</key>
++			<false/>
++			<key>orderHint</key>
++			<integer>5</integer>
++		</dict>
++		<key>MyPlayground (Playground) 2.xcscheme</key>
++		<dict>
++			<key>isShown</key>
++			<false/>
++			<key>orderHint</key>
++			<integer>6</integer>
++		</dict>
++		<key>MyPlayground (Playground).xcscheme</key>
++		<dict>
++			<key>isShown</key>
++			<false/>
++			<key>orderHint</key>
++			<integer>4</integer>
+ 		</dict>
+ 	</dict>
+ </dict>
+diff --git a/Kulyx/API_Handler/ApiCall+Helper.swift b/Kulyx/API_Handler/ApiCall+Helper.swift
+new file mode 100755
+index 0000000..31ba1a8
+--- /dev/null
++++ b/Kulyx/API_Handler/ApiCall+Helper.swift
+@@ -0,0 +1,315 @@
++
++
++import Foundation
++import UIKit
++import Alamofire
++extension APICall {
++    static let timeOutInterval = 300.0
++
++    //MARK:- API Call With Alamofire
++    
++    class func PostAPI <T: Decodable> (apiType: HttpRequestType = .POST,
++                                       endPoint: SubUrl,
++                                       strID: String = "",
++                                       jsonString: [String: Any],
++                                       forceDecoding: Bool = true,
++                                       decodableObj: T.Type,
++                                       complection: @escaping((ResultAPI<T?>)->())) {
++        guard isNetworkAvailable else {
++            complection(.CustomError(strNoNetwork_Err))
++            return
++        }
++        
++        // Get Final URL
++        var finalURL = APICall.MainBaseURL + endPoint.rawValue
++        
++        if !strID.isEmpty {
++            finalURL = APICall.MainBaseURL + endPoint.rawValue + strID //+ "/"
++        }
++        
++        let manager = AF
++//        let manager = Alamofire.SessionManager.default
++        manager.session.configuration.timeoutIntervalForRequest = timeOutInterval
++        let method = apiType.rawValue
++        var tokenHeader :[String: String] = [:]
++        if let Token = UserTempData.returnValue(.UserAccessToken) {
++            tokenHeader = ["Accept" : "application/json",
++                           "Authorization": "Bearer " + "\(Token)"
++                          ]
++        }
++        
++        let header = HTTPHeaders(tokenHeader)
++
++        
++        manager.request(finalURL, method: HTTPMethod(rawValue: method), parameters: jsonString,encoding: JSONEncoding.default, headers: header).responseData { response in
++//        responseDecodable(of: T.self) { response in
++//            let statusCode = response.response?.statusCode
++//            if statusCode == 400 || statusCode == 401{
++//                
++//                print("Your session has been expired please login again.Your session has been expired please login again.")
++//            }
++                //                if let lastVc = UIApplication{
++                ////                if let lastVc = UIApplication.topViewController(){
++                //                    let alertVC = UIAlertController(title: "", message: "Your session has been expired please login again.", preferredStyle: .alert)
++                //                    let alertAction = UIAlertAction(title: "OK", style: .default, handler: {(action) in
++                //                        let vc = LoginVC(nibName: "LoginVC", bundle: nil)
++                //                        let userHelperData = [UserTempData.userDataKeys.mpin,UserTempData.userDataKeys.phoneNumber,UserTempData.userDataKeys.isEnterFromLogin,UserTempData.userDataKeys.UserAccessToken,UserTempData.userDataKeys.userUniqueId,UserTempData.userDataKeys.pinCode]
++                //                        UserTempData.clearDataForKey(arr: userHelperData)
++                //                        lastVc.navigationController?.pushViewController(vc, animated: false)
++                //                    })
++                //                    alertVC.addAction(alertAction)
++                //                    DispatchQueue.main.async {
++                //                        lastVc.present(alertVC, animated: true, completion: nil)
++                //                    }
++                //                }
++                //            }else{
++//                                switch response.result {
++//                                case .success:
++//                                    do {
++//                
++//                                        let jsonData = try? JSONSerialization.data(withJSONObject: response.result)
++//                                        print(String(data: jsonData!, encoding: .utf8)!)
++//                
++//                                        let response = try JSONDecoder().decode(decodableObj.self, from: jsonData!)
++//                                        print(response)
++//                
++//                                        complection(.Success(response, jsonData ?? Data()))
++//                                        //                                let respons = try JSONDecoder().decode(decodableObj.self, from: res)
++//                                    }
++//                                    catch let decodingError {
++//                                        complection(.CustomError(decodingError.localizedDescription))
++//                
++//                                    }
++//                                case .failure(let error):
++//                                    complection(.CustomError(error.localizedDescription))
++//                                }
++            
++            switch response.result {
++                    case .success(let data):
++                do{
++                    let jsonResponce = try JSONDecoder().decode(T.self, from: data)
++                    print(jsonResponce)
++                    complection(.Success(jsonResponce, data))
++                }catch{
++                    complection(.CustomError(error.localizedDescription))
++                }
++                    case .failure(let error):
++                        complection(.CustomError(error.localizedDescription))
++                    }
++            
++        }
++
++    
++}
++   
++    
++    
++    class func PUTApi <T: Decodable> (apiType: HttpRequestType = .GET,
++                                       endPoint: SubUrl,
++                                       strID: String = "",
++                                       jsonString: [String: AnyObject],
++                                       forceDecoding: Bool = true,
++                                       decodableObj: T.Type,
++                                       token:String?,
++                                       complection: @escaping((ResultAPI<T?>)->())) {
++        guard isNetworkAvailable else {
++            complection(.CustomError(strNoNetwork_Err))
++            return
++        }
++        
++        // Get Final URL
++        var finalURL = APICall.MainBaseURL + endPoint.rawValue
++        
++        if !strID.isEmpty {
++            finalURL = APICall.MainBaseURL + endPoint.rawValue + strID + "/"
++        }
++        
++//        let manager = Alamofire.SessionManager.default
++        let manager = AF
++        manager.session.configuration.timeoutIntervalForRequest = timeOutInterval
++        let method = apiType.rawValue
++        var tokenHeader :[String: String] = [:]
++        if let Token = token {
++            tokenHeader = ["token": Token]
++        }
++        let header = HTTPHeaders(tokenHeader)
++        
++        manager.request(finalURL, method: HTTPMethod(rawValue: method), parameters: jsonString,encoding: JSONEncoding.default,headers: header).responseDecodable(of: T.self) { response in
++            switch response.result {
++            case .success:
++                do {
++                    let jsonData = try? JSONSerialization.data(withJSONObject:response.result)
++                    let response = try JSONDecoder().decode(decodableObj.self, from: jsonData!)
++                    complection(.Success(response, jsonData ?? Data()))
++                    //                                let respons = try JSONDecoder().decode(decodableObj.self, from: res)
++                }
++                catch let decodingError {
++                    complection(.CustomError(decodingError.localizedDescription))
++                    
++                }
++            case .failure(let error):
++                complection(.CustomError(error.localizedDescription))
++            }
++         
++    }
++
++    
++}
++    
++    
++    
++    
++    
++    
++    class func deleteAPI<T: Decodable>(apiType: HttpRequestType = .GET,
++                                       endPoint: SubUrl,
++                                       strID: String = "",
++                                       jsonString: [String: String],
++                                       forceDecoding: Bool = true,
++                                       decodableObj: T.Type,
++                                       token:String?,
++                                       complection: @escaping((ResultAPI<T?>)->())) {
++        guard isNetworkAvailable else {
++            complection(.CustomError(strNoNetwork_Err))
++            return
++        }
++        
++        // Get Final URL
++        var finalURL = APICall.MainBaseURL + endPoint.rawValue
++        
++        if !strID.isEmpty {
++            finalURL = APICall.MainBaseURL + endPoint.rawValue + strID + "/"
++        }
++        
++        let manager = AF
++//        let manager = Alamofire.SessionManager.default
++        manager.session.configuration.timeoutIntervalForRequest = timeOutInterval
++        var tokenHeader :[String: String] = [:]
++        if let Token = token {
++            tokenHeader = ["token": Token, "accept": "application/json", "Content-Type": "application/x-www-form-urlencoded"]
++        }
++//        let headers = ["token": token, "accept": "application/json"]
++//        manager.request(finalURL, method: .delete, parameters: jsonString, headers: tokenHeader).responseJSON { response in
++        
++        let header = HTTPHeaders(tokenHeader)
++
++            manager.request(finalURL, method: .delete, parameters: jsonString,headers: header).responseJSON { response in
++            switch response.result {
++            case .success:
++                do {
++                    let jsonData = try? JSONSerialization.data(withJSONObject:response.result)
++                    let response = try JSONDecoder().decode(decodableObj.self, from: jsonData!)
++                    complection(.Success(response, jsonData ?? Data()))
++                    //                                let respons = try JSONDecoder().decode(decodableObj.self, from: res)
++                }
++                catch let decodingError {
++                    complection(.CustomError(decodingError.localizedDescription))
++                    
++                }
++            case .failure(let error):
++                complection(.CustomError(error.localizedDescription))
++            }
++         
++    }
++    }
++    
++      
++    
++   
++    
++//    
++//    class func PostAPIWithImage <T: Decodable> (apiType: HttpRequestType = .POST,
++//                                                endPoint: SubUrl,
++//                                                isDoc: Bool = false,
++//                                                strID: String = "",
++//                                                jsonString: [String: AnyObject],
++//                                                forceDecoding: Bool = true,
++//                                                decodableObj: T.Type,
++//                                                imageData: [String: Data],
++//                                                complection: @escaping((ResultAPI<T?>)->())) {
++//            
++//            
++//            guard isNetworkAvailable else {
++//                complection(.CustomError(strNoNetwork_Err))
++//                return
++//            }
++//            
++//            // Get Final URL
++//            var finalURL = APICall.MainBaseURL + endPoint.rawValue
++//            
++//            if !strID.isEmpty {
++//                finalURL = APICall.MainBaseURL + endPoint.rawValue + strID + "/"
++//            }
++//        
++//        
++//        
++//        
++//        var tokenHeader :[String: String] = [:]
++//        if let strToken = UserTempData.returnValue(.UserAccessToken) {
++//            tokenHeader = ["Authorization": "Bearer " + "\(strToken)"]
++//        }
++//        
++//        
++//        let header = HTTPHeaders(tokenHeader)
++//
++//
++//            let manager = AF
++////            let manager = Alamofire.SessionManager.default
++//            manager.session.configuration.timeoutIntervalForRequest = timeOutInterval
++//        
++//        
++//            manager.upload(multipartFormData: { (formdata) in
++//                for (key, value) in jsonString {
++//                    
++//                    if value is String {
++//                        formdata.append((value as AnyObject).data(using: String.Encoding.utf8.rawValue)!, withName: key)
++//                    }
++//                }
++//                for (key, value) in imageData {
++//                    if isDoc{
++//                        let keyAndPath = key.components(separatedBy: "/")
++//                        formdata.append(value, withName: keyAndPath[0], fileName: "\(keyAndPath[1])".replacingOccurrences(of: " ", with: "_"), mimeType:"application/pdf")
++//                    }else{
++//                        let keyAndPath = key.components(separatedBy: "/")
++//                        formdata.append(value, withName: keyAndPath[0], fileName: "\(keyAndPath[1])".replacingOccurrences(of: " ", with: "_"), mimeType: "image/jpeg")
++//                    }
++//                   
++//                }
++//            }, to: finalURL, method: HTTPMethod(rawValue: apiType.rawValue), headers: header, requestModifier: { (encodingResult) in
++////            }, to: finalURL, method: HTTPMethod(rawValue: apiType.rawValue), headers: header, encodingCompletion: { (encodingResult) in
++//                
++//                switch encodingResult {
++//                case .success(let upload,_,_):
++//                    
++//                    upload.responseJSON(completionHandler: { (response) in
++//                        
++//                        switch response.result {
++//                        case .success:
++//                            
++//                            
++//                            print("success")
++//                            do {
++//                                let jsonData = try? JSONSerialization.data(withJSONObject:response.result.value)
++//                               
++//                                let response = try JSONDecoder().decode(decodableObj.self, from: jsonData!)
++//                                print(response)
++//                                complection(.Success(response, jsonData ?? Data()))
++//                                // let respons = try JSONDecoder().decode(decodableObj.self, from: res)
++//                            }
++//                            catch let decodingError {
++//                                complection(.CustomError(decodingError.localizedDescription))
++//                                
++//                            }
++//                        case .failure(let error):
++//                            complection(.CustomError(error.localizedDescription))
++//                            print(error)
++//                        }
++//                    })
++//                case .failure(let error):
++//                    complection(.CustomError(error.localizedDescription))
++//                    print(error)
++//                }
++//            })
++//        }
++
++}
+diff --git a/Kulyx/API_Handler/ApiCall.swift b/Kulyx/API_Handler/ApiCall.swift
+new file mode 100755
+index 0000000..01a6daa
+--- /dev/null
++++ b/Kulyx/API_Handler/ApiCall.swift
+@@ -0,0 +1,143 @@
++
++
++import Foundation
++import SystemConfiguration
++
++public enum ResultAPI<T> {
++    case Success(T, Data)
++    case CustomError(String)
++}
++
++public enum Result<T> {
++    case Success(T)
++    case CustomError(String)
++}
++
++final class APICall {
++    
++    // MARK:- Helper Enums
++    public enum HttpRequestType: String {
++        case GET     = "GET"
++        case POST    = "POST"
++        case PUT     = "PUT"
++        case PATCH   = "PATCH"
++        case DELETE  = "DELETE"
++    }
++    
++    public enum EncodingType: String {
++        case UrlEncoding     = "urlEncoding"
++        case JsonEncoding    = "jsonEncoding"
++    }
++    
++    public enum SubUrl: String {
++        case login                 = "auth/login"
++    }
++    
++    struct ErrorMessageModel: Codable {
++        let detail: String?
++        let message: String?
++    }
++    
++    // MARK:- Private/Internal Variables
++    static internal let strNoData_Err           = "Response data is null."
++    static internal let strNoNetwork_Err        = "Network not available. Please try again...!"
++    static private let reachabilityManager      = NetworkReachabilityManager()
++    static internal var header: [String : String]  {
++        var headers = [String: String]()
++        
++        headers["Content-Type"] = "application/x-www-form-urlencoded"
++        headers["Accept"] = "application/json"
++        //        }
++        return headers
++    }
++    
++    static let boundary = "Boundary-\(UUID().uuidString)"//"---------------------------------\(UUID().uuidString)"
++    
++    //    static internal var headerForMultipart: [String : String]  {
++    //        var headers = [String: String]()
++    //        //        if let authToken = UserData.returnValue(.token) as? String {
++    //        //            let strToken = "Token" //+ " " + authToken
++    //        //            headers["Authorization"] = strToken
++    //        //            headers["Accept"] = "application/json"
++    //        headers["Client-Service"] = "PetHealth3D-mobile-client"
++    //        headers["Auth-Key"] = "U25Wc2VVQndaWFJvWldGc2RHZ3paREl3TWpBPQ"
++    //        headers["X-API-KEY"] = "PetHealth3D@CE"
++    //        headers["Content-Type"] = "multipart/form-data; boundary=\(boundary)"
++    //
++    //        //        }
++    //        return headers
++    //    }
++    
++    
++    
++    
++    
++    // MARK:- Public Variables
++    // static var isStaging            = true
++    static var isNetworkAvailable = true
++    static var isWiFiOn = false
++    static var isCellularOn = false
++    
++    static var serverId : String = {
++#if PREPOD
++        //return "https://api.coach-dev.tghclinic.com"
++        return "https://api.coach.tghclinic.com" //. 2 august 2022, prod url
++#else
++        return "https://api.kuilyx.com"
++#endif
++    }()
++    
++    
++    static var webViewBaseUrl : String = {
++#if PREPOD
++        return "https://member.tghclinic.com"
++#else
++        return "https://member-dev.tghclinic.com"
++#endif
++    }()
++    
++    static var MainBaseURL: String  = serverId + "/api/v1/"
++    //{
++    
++    //    //    if isStaging {
++    //        // Base URL
++    //
++    //    #if PREPOD
++    //        return "https://coach-stg-api.tghclinic.com/api/auth/"
++    //    #else
++    //        return "https://api.coach-dev.tghclinic.com/api/auth/"
++    //        //return "https://coach-api.tghclinic.com/api/auth/"
++    //    #endif
++    //
++    //
++    //
++    //    }()
++    
++    // MARK:- Public Network availibility
++    class public func networkAvailibity() {
++        
++        reachabilityManager?.listener = { (status) in
++            switch status {
++            case .reachable(.ethernetOrWiFi), .reachable(.wwan):
++                isNetworkAvailable = true
++                
++                debugPrint("🗼⚡️⚡️⚡️Internet Available⚡️⚡️⚡️🗼")
++                if status == .reachable(.ethernetOrWiFi) {
++                    isWiFiOn = true
++                } else if status == .reachable(.wwan) {
++                    isCellularOn = true
++                } else {
++                    isCellularOn = false
++                    isWiFiOn = false
++                }
++            case .unknown, .notReachable:
++                isNetworkAvailable = false
++                debugPrint("🗼⚡️⚡️⚡️Internet Not Available⚡️⚡️⚡️🗼")
++            }
++        }
++        reachabilityManager?.startListening()
++    }
++    
++    
++} //class
++
+diff --git a/Kulyx/API_Handler/CheckAppStoreVersion.swift b/Kulyx/API_Handler/CheckAppStoreVersion.swift
+new file mode 100644
+index 0000000..28302dd
+--- /dev/null
++++ b/Kulyx/API_Handler/CheckAppStoreVersion.swift
+@@ -0,0 +1,51 @@
++//
++//  CheckAppStoreVersion.swift
++//  TGHC
++//
++//  Created by bd10 on 24/12/22.
++//
++
++import Foundation
++import Alamofire
++
++class VersionCheck {
++    
++    public static let shared = VersionCheck()
++    
++    enum VersionError: Error {
++        case invalidResponse, invalidBundleInfo
++    }
++
++    @discardableResult
++    func isUpdateAvailable(completion: @escaping (Bool?, Error?) -> Void) throws -> URLSessionDataTask {
++        guard let info = Bundle.main.infoDictionary,
++              let currentVersion = info["CFBundleShortVersionString"] as? String,
++              let identifier = info["CFBundleIdentifier"] as? String,
++              let url = URL(string: "http://itunes.apple.com/lookup?bundleId=\(identifier)") else {
++            throw VersionError.invalidBundleInfo
++        }
++        
++        let request = URLRequest(url: url, cachePolicy: URLRequest.CachePolicy.reloadIgnoringLocalCacheData)
++        
++        let task = URLSession.shared.dataTask(with: request) { (data, response, error) in
++            do {
++                if let error = error { throw error }
++                
++                guard let data = data else { throw VersionError.invalidResponse }
++                
++                let json = try JSONSerialization.jsonObject(with: data, options: [.allowFragments]) as? [String: Any]
++                
++                guard let result = (json?["results"] as? [Any])?.first as? [String: Any], let lastVersion = result["version"] as? String else {
++                    throw VersionError.invalidResponse
++                }
++                completion(lastVersion > currentVersion, nil)
++            } catch {
++                completion(nil, error)
++            }
++        }
++        
++        task.resume()
++        return task
++    }
++    
++}
+diff --git a/Kulyx/API_Handler/NetworkReachability.swift b/Kulyx/API_Handler/NetworkReachability.swift
+new file mode 100755
+index 0000000..c8e0c57
+--- /dev/null
++++ b/Kulyx/API_Handler/NetworkReachability.swift
+@@ -0,0 +1,223 @@
++//
++//  NetworkReachability.swift
++//  PetHealth
++//
++//  Created by govardhan singh on 29/07/20.
++//  Copyright © 2020 govardhan singh. All rights reserved.
++//
++#if !os(watchOS)
++
++import Foundation
++import SystemConfiguration
++
++/// The `NetworkReachabilityManager` class listens for reachability changes of hosts and addresses for both WWAN and
++/// WiFi network interfaces.
++///
++/// Reachability can be used to determine background information about why a network operation failed, or to retry
++/// network requests when a connection is established. It should not be used to prevent a user from initiating a network
++/// request, as it's possible that an initial request may be required to establish reachability.
++open class NetworkReachabilityManager {
++    /// Defines the various states of network reachability.
++    ///
++    /// - unknown:      It is unknown whether the network is reachable.
++    /// - notReachable: The network is not reachable.
++    /// - reachable:    The network is reachable.
++    public enum NetworkReachabilityStatus {
++        case unknown
++        case notReachable
++        case reachable(ConnectionType)
++    }
++
++    /// Defines the various connection types detected by reachability flags.
++    ///
++    /// - ethernetOrWiFi: The connection type is either over Ethernet or WiFi.
++    /// - wwan:           The connection type is a WWAN connection.
++    public enum ConnectionType {
++        case ethernetOrWiFi
++        case wwan
++    }
++
++    /// A closure executed when the network reachability status changes. The closure takes a single argument: the
++    /// network reachability status.
++    public typealias Listener = (NetworkReachabilityStatus) -> Void
++
++    // MARK: - Properties
++
++    /// Whether the network is currently reachable.
++    open var isReachable: Bool { return isReachableOnWWAN || isReachableOnEthernetOrWiFi }
++
++    /// Whether the network is currently reachable over the WWAN interface.
++    open var isReachableOnWWAN: Bool { return networkReachabilityStatus == .reachable(.wwan) }
++
++    /// Whether the network is currently reachable over Ethernet or WiFi interface.
++    open var isReachableOnEthernetOrWiFi: Bool { return networkReachabilityStatus == .reachable(.ethernetOrWiFi) }
++
++    /// The current network reachability status.
++    open var networkReachabilityStatus: NetworkReachabilityStatus {
++        guard let flags = self.flags else { return .unknown }
++        return networkReachabilityStatusForFlags(flags)
++    }
++
++    /// The dispatch queue to execute the `listener` closure on.
++    open var listenerQueue: DispatchQueue = DispatchQueue.main
++
++    /// A closure executed when the network reachability status changes.
++    open var listener: Listener?
++
++    open var flags: SCNetworkReachabilityFlags? {
++        var flags = SCNetworkReachabilityFlags()
++
++        if SCNetworkReachabilityGetFlags(reachability, &flags) {
++            return flags
++        }
++
++        return nil
++    }
++
++    private let reachability: SCNetworkReachability
++    open var previousFlags: SCNetworkReachabilityFlags
++
++    // MARK: - Initialization
++
++    /// Creates a `NetworkReachabilityManager` instance with the specified host.
++    ///
++    /// - parameter host: The host used to evaluate network reachability.
++    ///
++    /// - returns: The new `NetworkReachabilityManager` instance.
++    public convenience init?(host: String) {
++        guard let reachability = SCNetworkReachabilityCreateWithName(nil, host) else { return nil }
++        self.init(reachability: reachability)
++    }
++
++    /// Creates a `NetworkReachabilityManager` instance that monitors the address 0.0.0.0.
++    ///
++    /// Reachability treats the 0.0.0.0 address as a special token that causes it to monitor the general routing
++    /// status of the device, both IPv4 and IPv6.
++    ///
++    /// - returns: The new `NetworkReachabilityManager` instance.
++    public convenience init?() {
++        var address = sockaddr_in()
++        address.sin_len = UInt8(MemoryLayout<sockaddr_in>.size)
++        address.sin_family = sa_family_t(AF_INET)
++
++        guard let reachability = withUnsafePointer(to: &address, { pointer in
++            return pointer.withMemoryRebound(to: sockaddr.self, capacity: MemoryLayout<sockaddr>.size) {
++                return SCNetworkReachabilityCreateWithAddress(nil, $0)
++            }
++        }) else { return nil }
++
++        self.init(reachability: reachability)
++    }
++
++    private init(reachability: SCNetworkReachability) {
++        self.reachability = reachability
++
++        // Set the previous flags to an unreserved value to represent unknown status
++        self.previousFlags = SCNetworkReachabilityFlags(rawValue: 1 << 30)
++    }
++
++    deinit {
++        stopListening()
++    }
++
++    // MARK: - Listening
++
++    /// Starts listening for changes in network reachability status.
++    ///
++    /// - returns: `true` if listening was started successfully, `false` otherwise.
++    @discardableResult
++    open func startListening() -> Bool {
++        var context = SCNetworkReachabilityContext(version: 0, info: nil, retain: nil, release: nil, copyDescription: nil)
++        context.info = Unmanaged.passUnretained(self).toOpaque()
++
++        let callbackEnabled = SCNetworkReachabilitySetCallback(
++            reachability,
++            { (_, flags, info) in
++                let reachability = Unmanaged<NetworkReachabilityManager>.fromOpaque(info!).takeUnretainedValue()
++                reachability.notifyListener(flags)
++            },
++            &context
++        )
++
++        let queueEnabled = SCNetworkReachabilitySetDispatchQueue(reachability, listenerQueue)
++
++        listenerQueue.async {
++            self.previousFlags = SCNetworkReachabilityFlags(rawValue: 1 << 30)
++
++            guard let flags = self.flags else { return }
++
++            self.notifyListener(flags)
++        }
++
++        return callbackEnabled && queueEnabled
++    }
++
++    /// Stops listening for changes in network reachability status.
++    open func stopListening() {
++        SCNetworkReachabilitySetCallback(reachability, nil, nil)
++        SCNetworkReachabilitySetDispatchQueue(reachability, nil)
++    }
++
++    // MARK: - Internal - Listener Notification
++
++    func notifyListener(_ flags: SCNetworkReachabilityFlags) {
++        guard previousFlags != flags else { return }
++        previousFlags = flags
++
++        listener?(networkReachabilityStatusForFlags(flags))
++    }
++
++    // MARK: - Internal - Network Reachability Status
++
++    func networkReachabilityStatusForFlags(_ flags: SCNetworkReachabilityFlags) -> NetworkReachabilityStatus {
++        guard isNetworkReachable(with: flags) else { return .notReachable }
++
++        var networkStatus: NetworkReachabilityStatus = .reachable(.ethernetOrWiFi)
++
++    #if os(iOS)
++        if flags.contains(.isWWAN) { networkStatus = .reachable(.wwan) }
++   
++    #endif
++
++        return networkStatus
++    }
++
++    func isNetworkReachable(with flags: SCNetworkReachabilityFlags) -> Bool {
++        let isReachable = flags.contains(.reachable)
++        let needsConnection = flags.contains(.connectionRequired)
++        let canConnectAutomatically = flags.contains(.connectionOnDemand) || flags.contains(.connectionOnTraffic)
++        let canConnectWithoutUserInteraction = canConnectAutomatically && !flags.contains(.interventionRequired)
++
++        return isReachable && (!needsConnection || canConnectWithoutUserInteraction)
++    }
++}
++
++// MARK: -
++
++extension NetworkReachabilityManager.NetworkReachabilityStatus: Equatable {}
++
++/// Returns whether the two network reachability status values are equal.
++///
++/// - parameter lhs: The left-hand side value to compare.
++/// - parameter rhs: The right-hand side value to compare.
++///
++/// - returns: `true` if the two values are equal, `false` otherwise.
++public func ==(
++    lhs: NetworkReachabilityManager.NetworkReachabilityStatus,
++    rhs: NetworkReachabilityManager.NetworkReachabilityStatus)
++    -> Bool
++{
++    switch (lhs, rhs) {
++    case (.unknown, .unknown):
++        return true
++    case (.notReachable, .notReachable):
++        return true
++    case let (.reachable(lhsConnectionType), .reachable(rhsConnectionType)):
++        return lhsConnectionType == rhsConnectionType
++    default:
++        return false
++    }
++}
++
++#endif
++
+diff --git a/Kulyx/Base.lproj/Main.storyboard b/Kulyx/Base.lproj/Main.storyboard
+index f8de3fe..0bd9161 100644
+--- a/Kulyx/Base.lproj/Main.storyboard
++++ b/Kulyx/Base.lproj/Main.storyboard
+@@ -17,10 +17,10 @@
+                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                         <subviews>
+                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="X9C-wj-T2j">
+-                                <rect key="frame" x="0.0" y="47" width="390" height="763"/>
++                                <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                                 <subviews>
+                                     <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launchScreenBgImg" translatesAutoresizingMaskIntoConstraints="NO" id="WBf-S7-dLe">
+-                                        <rect key="frame" x="0.0" y="0.0" width="390" height="763"/>
++                                        <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                                     </imageView>
+                                 </subviews>
+                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+@@ -36,8 +36,8 @@
+                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                         <constraints>
+                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="X9C-wj-T2j" secondAttribute="trailing" id="5jf-Gx-UcO"/>
+-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="X9C-wj-T2j" secondAttribute="bottom" id="IAi-nL-DYe"/>
+-                            <constraint firstItem="X9C-wj-T2j" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="MFX-XG-9XR"/>
++                            <constraint firstAttribute="bottom" secondItem="X9C-wj-T2j" secondAttribute="bottom" id="IAi-nL-DYe"/>
++                            <constraint firstItem="X9C-wj-T2j" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="MFX-XG-9XR"/>
+                             <constraint firstItem="X9C-wj-T2j" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="OB8-SD-pcU"/>
+                         </constraints>
+                     </view>
+diff --git a/Kulyx/LoginVCExtension.swift b/Kulyx/LoginVCExtension.swift
+new file mode 100644
+index 0000000..4fcc30d
+--- /dev/null
++++ b/Kulyx/LoginVCExtension.swift
+@@ -0,0 +1,34 @@
++//
++//  LoginVCExtension.swift
++//  Kulyx
++//
++//  Created by bd01 on 27/01/26.
++
++
++import Foundation
++import UIKit
++
++extension LoginVC{
++    
++    func loginApiCall(emailEntered:String,passwordEntered:String) {
++        
++        let params = [ "email" :emailEntered,
++                      "password" :passwordEntered
++        ]
++        LoginRequest.loginCall(param:params,{
++            (responce) in
++            switch responce{
++            case .Success(let res):
++                if res.success == true{
++                    print("api run success")
++                    
++                     
++                }else {
++                    print("api not run success")
++                }
++            case .CustomError(let error):
++                print(error)
++            }
++        })
++    }
++}
+diff --git a/Kulyx/Models/LoginDataModel.swift b/Kulyx/Models/LoginDataModel.swift
+new file mode 100644
+index 0000000..a68fc52
+--- /dev/null
++++ b/Kulyx/Models/LoginDataModel.swift
+@@ -0,0 +1,330 @@
++//
++//  LoginDataModel.swift
++//  Kulyx
++//
++//  Created by bd01 on 27/01/26.
++//
++
++// This file was generated from JSON Schema using quicktype, do not modify it directly.
++// To parse the JSON, add this file to your project and do:
++//
++//   let productDataModel = try? JSONDecoder().decode(ProductDataModel.self, from: jsonData)
++
++import Foundation
++
++// MARK: - ProductDataModel
++struct LoginRequest: Codable {
++    let success: Bool?
++    let data: LoginData?
++    let message, timestamp: String?
++
++    
++    static func loginCall(param :[String: Any],_ completion : ((Result<LoginRequest>)->Void)?) {
++       
++        APICall.PostAPI(apiType: .POST, endPoint: .login, strID: "", jsonString: param, forceDecoding: true, decodableObj: LoginRequest.self, complection: {
++            (res) in
++            switch res {
++            case .Success(let res, _):
++                DispatchQueue.main.async {
++                completion?(.Success(res!))
++                    
++                }
++            case .CustomError(let str):
++                DispatchQueue.main.async {
++                completion?(.CustomError(str))
++                }
++            }
++        })
++    }
++
++    
++}
++
++// MARK: - DataClass
++struct LoginData: Codable {
++    let user: User?
++    let accessToken, refreshToken, tokenExpiresAt, tokenCreatedAt: String?
++    let deviceSession: DeviceSession?
++}
++
++// MARK: - DeviceSession
++struct DeviceSession: Codable {
++    let id, userID, deviceType, deviceName: String?
++    let deviceID, ipAddress, loginAt, lastActivityAt: String?
++    let isActive: Bool?
++    let browser, os, userAgent: String?
++
++    enum CodingKeys: String, CodingKey {
++        case id = "_id"
++        case userID = "userId"
++        case deviceType, deviceName
++        case deviceID = "deviceId"
++        case ipAddress, loginAt, lastActivityAt, isActive, browser, os, userAgent
++    }
++}
++
++// MARK: - User
++struct User: Codable {
++    let id, email, username, firstName: String?
++    let lastName: String?
++    let roles: [String]?
++    let userType: String?
++    let profileImage, coverImage, bio: JSONNull?
++    let phone: String?
++    let isEmailVerified, isMobileVerified, isOtpVerified, isPersonalised: Bool?
++    let activeUser, activeChef, activeSeller, activeRestaurant: Bool?
++    let isDeleted: Bool?
++    let interests: [JSONAny]?
++    let restaurantID, chefID: JSONNull?
++    let lastLoginAt, createdAt, updatedAt: String?
++    let deletedAt, deletedBy, createdBy, updatedBy: JSONNull?
++
++    enum CodingKeys: String, CodingKey {
++        case id, email, username, firstName, lastName, roles, userType, profileImage, coverImage, bio, phone, isEmailVerified, isMobileVerified, isOtpVerified, isPersonalised, activeUser, activeChef, activeSeller, activeRestaurant, isDeleted, interests
++        case restaurantID = "restaurantId"
++        case chefID = "chefId"
++        case lastLoginAt, createdAt, updatedAt, deletedAt, deletedBy, createdBy, updatedBy
++    }
++}
++
++// MARK: - Encode/decode helpers
++
++class JSONNull: Codable, Hashable {
++
++    public static func == (lhs: JSONNull, rhs: JSONNull) -> Bool {
++            return true
++    }
++
++    public var hashValue: Int {
++            return 0
++    }
++
++    public init() {}
++
++    public required init(from decoder: Decoder) throws {
++            let container = try decoder.singleValueContainer()
++            if !container.decodeNil() {
++                    throw DecodingError.typeMismatch(JSONNull.self, DecodingError.Context(codingPath: decoder.codingPath, debugDescription: "Wrong type for JSONNull"))
++            }
++    }
++
++    public func encode(to encoder: Encoder) throws {
++            var container = encoder.singleValueContainer()
++            try container.encodeNil()
++    }
++}
++
++class JSONCodingKey: CodingKey {
++    let key: String
++
++    required init?(intValue: Int) {
++            return nil
++    }
++
++    required init?(stringValue: String) {
++            key = stringValue
++    }
++
++    var intValue: Int? {
++            return nil
++    }
++
++    var stringValue: String {
++            return key
++    }
++}
++
++class JSONAny: Codable {
++
++    let value: Any
++
++    static func decodingError(forCodingPath codingPath: [CodingKey]) -> DecodingError {
++            let context = DecodingError.Context(codingPath: codingPath, debugDescription: "Cannot decode JSONAny")
++            return DecodingError.typeMismatch(JSONAny.self, context)
++    }
++
++    static func encodingError(forValue value: Any, codingPath: [CodingKey]) -> EncodingError {
++            let context = EncodingError.Context(codingPath: codingPath, debugDescription: "Cannot encode JSONAny")
++            return EncodingError.invalidValue(value, context)
++    }
++
++    static func decode(from container: SingleValueDecodingContainer) throws -> Any {
++            if let value = try? container.decode(Bool.self) {
++                    return value
++            }
++            if let value = try? container.decode(Int64.self) {
++                    return value
++            }
++            if let value = try? container.decode(Double.self) {
++                    return value
++            }
++            if let value = try? container.decode(String.self) {
++                    return value
++            }
++            if container.decodeNil() {
++                    return JSONNull()
++            }
++            throw decodingError(forCodingPath: container.codingPath)
++    }
++
++    static func decode(from container: inout UnkeyedDecodingContainer) throws -> Any {
++            if let value = try? container.decode(Bool.self) {
++                    return value
++            }
++            if let value = try? container.decode(Int64.self) {
++                    return value
++            }
++            if let value = try? container.decode(Double.self) {
++                    return value
++            }
++            if let value = try? container.decode(String.self) {
++                    return value
++            }
++            if let value = try? container.decodeNil() {
++                    if value {
++                            return JSONNull()
++                    }
++            }
++            if var container = try? container.nestedUnkeyedContainer() {
++                    return try decodeArray(from: &container)
++            }
++            if var container = try? container.nestedContainer(keyedBy: JSONCodingKey.self) {
++                    return try decodeDictionary(from: &container)
++            }
++            throw decodingError(forCodingPath: container.codingPath)
++    }
++
++    static func decode(from container: inout KeyedDecodingContainer<JSONCodingKey>, forKey key: JSONCodingKey) throws -> Any {
++            if let value = try? container.decode(Bool.self, forKey: key) {
++                    return value
++            }
++            if let value = try? container.decode(Int64.self, forKey: key) {
++                    return value
++            }
++            if let value = try? container.decode(Double.self, forKey: key) {
++                    return value
++            }
++            if let value = try? container.decode(String.self, forKey: key) {
++                    return value
++            }
++            if let value = try? container.decodeNil(forKey: key) {
++                    if value {
++                            return JSONNull()
++                    }
++            }
++            if var container = try? container.nestedUnkeyedContainer(forKey: key) {
++                    return try decodeArray(from: &container)
++            }
++            if var container = try? container.nestedContainer(keyedBy: JSONCodingKey.self, forKey: key) {
++                    return try decodeDictionary(from: &container)
++            }
++            throw decodingError(forCodingPath: container.codingPath)
++    }
++
++    static func decodeArray(from container: inout UnkeyedDecodingContainer) throws -> [Any] {
++            var arr: [Any] = []
++            while !container.isAtEnd {
++                    let value = try decode(from: &container)
++                    arr.append(value)
++            }
++            return arr
++    }
++
++    static func decodeDictionary(from container: inout KeyedDecodingContainer<JSONCodingKey>) throws -> [String: Any] {
++            var dict = [String: Any]()
++            for key in container.allKeys {
++                    let value = try decode(from: &container, forKey: key)
++                    dict[key.stringValue] = value
++            }
++            return dict
++    }
++
++    static func encode(to container: inout UnkeyedEncodingContainer, array: [Any]) throws {
++            for value in array {
++                    if let value = value as? Bool {
++                            try container.encode(value)
++                    } else if let value = value as? Int64 {
++                            try container.encode(value)
++                    } else if let value = value as? Double {
++                            try container.encode(value)
++                    } else if let value = value as? String {
++                            try container.encode(value)
++                    } else if value is JSONNull {
++                            try container.encodeNil()
++                    } else if let value = value as? [Any] {
++                            var container = container.nestedUnkeyedContainer()
++                            try encode(to: &container, array: value)
++                    } else if let value = value as? [String: Any] {
++                            var container = container.nestedContainer(keyedBy: JSONCodingKey.self)
++                            try encode(to: &container, dictionary: value)
++                    } else {
++                            throw encodingError(forValue: value, codingPath: container.codingPath)
++                    }
++            }
++    }
++
++    static func encode(to container: inout KeyedEncodingContainer<JSONCodingKey>, dictionary: [String: Any]) throws {
++            for (key, value) in dictionary {
++                    let key = JSONCodingKey(stringValue: key)!
++                    if let value = value as? Bool {
++                            try container.encode(value, forKey: key)
++                    } else if let value = value as? Int64 {
++                            try container.encode(value, forKey: key)
++                    } else if let value = value as? Double {
++                            try container.encode(value, forKey: key)
++                    } else if let value = value as? String {
++                            try container.encode(value, forKey: key)
++                    } else if value is JSONNull {
++                            try container.encodeNil(forKey: key)
++                    } else if let value = value as? [Any] {
++                            var container = container.nestedUnkeyedContainer(forKey: key)
++                            try encode(to: &container, array: value)
++                    } else if let value = value as? [String: Any] {
++                            var container = container.nestedContainer(keyedBy: JSONCodingKey.self, forKey: key)
++                            try encode(to: &container, dictionary: value)
++                    } else {
++                            throw encodingError(forValue: value, codingPath: container.codingPath)
++                    }
++            }
++    }
++
++    static func encode(to container: inout SingleValueEncodingContainer, value: Any) throws {
++            if let value = value as? Bool {
++                    try container.encode(value)
++            } else if let value = value as? Int64 {
++                    try container.encode(value)
++            } else if let value = value as? Double {
++                    try container.encode(value)
++            } else if let value = value as? String {
++                    try container.encode(value)
++            } else if value is JSONNull {
++                    try container.encodeNil()
++            } else {
++                    throw encodingError(forValue: value, codingPath: container.codingPath)
++            }
++    }
++
++    public required init(from decoder: Decoder) throws {
++            if var arrayContainer = try? decoder.unkeyedContainer() {
++                    self.value = try JSONAny.decodeArray(from: &arrayContainer)
++            } else if var container = try? decoder.container(keyedBy: JSONCodingKey.self) {
++                    self.value = try JSONAny.decodeDictionary(from: &container)
++            } else {
++                    let container = try decoder.singleValueContainer()
++                    self.value = try JSONAny.decode(from: container)
++            }
++    }
++
++    public func encode(to encoder: Encoder) throws {
++            if let arr = self.value as? [Any] {
++                    var container = encoder.unkeyedContainer()
++                    try JSONAny.encode(to: &container, array: arr)
++            } else if let dict = self.value as? [String: Any] {
++                    var container = encoder.container(keyedBy: JSONCodingKey.self)
++                    try JSONAny.encode(to: &container, dictionary: dict)
++            } else {
++                    var container = encoder.singleValueContainer()
++                    try JSONAny.encode(to: &container, value: self.value)
++            }
++    }
++}
+diff --git a/Kulyx/Models/UserData.swift b/Kulyx/Models/UserData.swift
+new file mode 100644
+index 0000000..428ee7b
+--- /dev/null
++++ b/Kulyx/Models/UserData.swift
+@@ -0,0 +1,95 @@
++
++import Foundation
++
++final class UserTempData {
++
++    enum userDataKeys : String {
++//        case firstName  = "first_name"
++//        case lastName = "last_name"
++        case mpin
++        case phoneNumber
++        case isEnterFromLogin
++        case UserAccessToken
++        case userUniqueId
++        case pinCode
++        case coachId 
++        case sessionId 
++        // data for user profile
++   //     case userImg
++        case unreadCount
++        case newUserPhoneNumer
++        case newUserEmailId
++        case newUserUniqueId
++        case mainCoachExists
++        case isAuthrizedHealthKit
++        case eventBannerLastShownDate
++        case eventBannerShownType
++        case eventBannerShownId
++
++    }
++
++ //   let token = UserData.returnValue(.token) as? String ?? ""
++    
++    // MARK:- init Methods
++    private init() {}
++    private static let userdefault = UserDefaults.standard
++    
++    // MARK:- Save Data
++    class func saveData(_ type: userDataKeys, _ value: Any) {
++        userdefault.set(value, forKey: type.rawValue)
++    }
++    
++
++    
++    // MARK:- Get Data
++    class func returnValue(_ type: userDataKeys)->Any? {
++        return userdefault.value(forKey: type.rawValue)
++    }
++    
++    // MARK:- Synchronize
++    class func synchronize() {
++        userdefault.synchronize()
++    }
++    
++    // MARK: - Clear Data
++//    class func clearData() {
++//        let domain = Bundle.main.bundleIdentifier!
++//        userdefault.removePersistentDomain(forName: domain)
++//        userdefault.synchronize()
++//    }
++    
++    class func clearDataForKey(arr: [userDataKeys]) {
++        for key in arr {
++            userdefault.removeObject(forKey: key.rawValue)
++        }
++    }
++    
++} //class
++
++final class UserPersonalDetail {
++    class func saveDetails(detail: OtpData) {
++        if let data = try? JSONEncoder().encode(detail) {
++            UserDefaults.standard.set(data, forKey: "UserPersonalDetail")
++        }
++    }
++    
++    class func fetchUserDetail() -> OtpData {
++        let data = UserDefaults.standard.value(forKey: "UserPersonalDetail") as? Data
++        let details = (try? JSONDecoder().decode(OtpData.self, from: data ?? Data()))
++
++        return details!
++    }
++    
++    class func clearData() {
++        let isAuthrizedHealthKit = UserTempData.returnValue(.isAuthrizedHealthKit)
++        
++        let domain = Bundle.main.bundleIdentifier!
++        UserDefaults.standard.removePersistentDomain(forName: domain)
++        UserDefaults.standard.synchronize()
++        
++        if isAuthrizedHealthKit != nil{
++            UserTempData.saveData(.isAuthrizedHealthKit, isAuthrizedHealthKit!)
++        }
++    }
++}
++
+diff --git a/Kulyx/UserData.swift b/Kulyx/UserData.swift
+new file mode 100644
+index 0000000..6210e8e
+--- /dev/null
++++ b/Kulyx/UserData.swift
+@@ -0,0 +1,95 @@
++
++import Foundation
++
++final class UserTempData {
++
++    enum userDataKeys : String {
++//        case firstName  = "first_name"
++//        case lastName = "last_name"
++        case mpin
++        case phoneNumber
++        case isEnterFromLogin
++        case UserAccessToken
++        case userUniqueId
++        case pinCode
++        case coachId 
++        case sessionId 
++        // data for user profile
++   //     case userImg
++        case unreadCount
++        case newUserPhoneNumer
++        case newUserEmailId
++        case newUserUniqueId
++        case mainCoachExists
++        case isAuthrizedHealthKit
++        case eventBannerLastShownDate
++        case eventBannerShownType
++        case eventBannerShownId
++
++    }
++
++ //   let token = UserData.returnValue(.token) as? String ?? ""
++    
++    // MARK:- init Methods
++    private init() {}
++    private static let userdefault = UserDefaults.standard
++    
++    // MARK:- Save Data
++    class func saveData(_ type: userDataKeys, _ value: Any) {
++        userdefault.set(value, forKey: type.rawValue)
++    }
++    
++
++    
++    // MARK:- Get Data
++    class func returnValue(_ type: userDataKeys)->Any? {
++        return userdefault.value(forKey: type.rawValue)
++    }
++    
++    // MARK:- Synchronize
++    class func synchronize() {
++        userdefault.synchronize()
++    }
++    
++    // MARK: - Clear Data
++//    class func clearData() {
++//        let domain = Bundle.main.bundleIdentifier!
++//        userdefault.removePersistentDomain(forName: domain)
++//        userdefault.synchronize()
++//    }
++    
++    class func clearDataForKey(arr: [userDataKeys]) {
++        for key in arr {
++            userdefault.removeObject(forKey: key.rawValue)
++        }
++    }
++    
++} //class
++
++final class UserPersonalDetail {
++//    class func saveDetails(detail: OtpData) {
++//        if let data = try? JSONEncoder().encode(detail) {
++//            UserDefaults.standard.set(data, forKey: "UserPersonalDetail")
++//        }
++//    }
++//    
++//    class func fetchUserDetail() -> OtpData {
++//        let data = UserDefaults.standard.value(forKey: "UserPersonalDetail") as? Data
++//        let details = (try? JSONDecoder().decode(OtpData.self, from: data ?? Data()))
++//
++//        return details!
++//    }
++//    
++    class func clearData() {
++        let isAuthrizedHealthKit = UserTempData.returnValue(.isAuthrizedHealthKit)
++        
++        let domain = Bundle.main.bundleIdentifier!
++        UserDefaults.standard.removePersistentDomain(forName: domain)
++        UserDefaults.standard.synchronize()
++        
++        if isAuthrizedHealthKit != nil{
++            UserTempData.saveData(.isAuthrizedHealthKit, isAuthrizedHealthKit!)
++        }
++    }
++}
++
+diff --git a/Kulyx/View/ForgotPasswordVC.swift b/Kulyx/View/ForgotPasswordVC.swift
+index 057eb24..6647a22 100644
+--- a/Kulyx/View/ForgotPasswordVC.swift
++++ b/Kulyx/View/ForgotPasswordVC.swift
+@@ -9,9 +9,13 @@ import UIKit
+ 
+ class ForgotPasswordVC: UIViewController {
+ 
++    @IBOutlet var forgotBtn: UILabel!
++    
++    
+     override func viewDidLoad() {
+         super.viewDidLoad()
+ 
++        forgotBtn.font = UIFont(name: "Forum", size: 26)
+         
+     }
+ 
+@@ -22,4 +26,7 @@ class ForgotPasswordVC: UIViewController {
+     }
+     
+     
++    @IBAction func submitBtn(_ sender: Any) {
++        navigationController?.pushViewController(OTPVerifyVC(nibName: "OTPVerifyVC", bundle: nil), animated: true)
++    }
+ }
+diff --git a/Kulyx/View/ForgotPasswordVC.xib b/Kulyx/View/ForgotPasswordVC.xib
+index 50e21ff..5ff3485 100644
+--- a/Kulyx/View/ForgotPasswordVC.xib
++++ b/Kulyx/View/ForgotPasswordVC.xib
+@@ -12,6 +12,7 @@
+     <objects>
+         <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ForgotPasswordVC" customModule="Kulyx" customModuleProvider="target">
+             <connections>
++                <outlet property="forgotBtn" destination="EHd-Hm-sEz" id="r99-og-CUL"/>
+                 <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+             </connections>
+         </placeholder>
+@@ -55,19 +56,22 @@
+                             </constraints>
+                         </view>
+                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Rlg-fz-Uvr">
+-                            <rect key="frame" x="20" y="212" width="340" height="75"/>
++                            <rect key="frame" x="20" y="212" width="340" height="85"/>
+                             <subviews>
+                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Forgot Password" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EHd-Hm-sEz">
+                                     <rect key="frame" x="0.0" y="0.0" width="340" height="31"/>
+                                     <constraints>
+                                         <constraint firstAttribute="height" constant="31" id="0xp-8O-FDC"/>
+                                     </constraints>
+-                                    <fontDescription key="fontDescription" name="Times-Roman" family="Times" pointSize="12"/>
++                                    <fontDescription key="fontDescription" name="Rockwell-Regular" family="Rockwell" pointSize="26"/>
+                                     <nil key="textColor"/>
+                                     <color key="highlightedColor" name="colorTextHeadT"/>
+                                 </label>
+                                 <label opaque="NO" userInteractionEnabled="NO" alpha="0.75" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Don’t worry, happens to all of us. Enter your email below to recover your password" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lNa-eu-qci">
+-                                    <rect key="frame" x="0.0" y="39" width="340" height="36"/>
++                                    <rect key="frame" x="0.0" y="39" width="340" height="46"/>
++                                    <constraints>
++                                        <constraint firstAttribute="height" constant="46" id="Vxh-gF-xNB"/>
++                                    </constraints>
+                                     <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                     <color key="textColor" name="colorTextHeadT"/>
+                                     <color key="highlightedColor" name="colorTextHeadT"/>
+@@ -78,7 +82,7 @@
+                             </constraints>
+                         </stackView>
+                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="pQg-Tg-x8X">
+-                            <rect key="frame" x="20" y="307" width="340" height="84"/>
++                            <rect key="frame" x="20" y="317" width="340" height="84"/>
+                             <subviews>
+                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KE5-M4-LFx">
+                                     <rect key="frame" x="0.0" y="0.0" width="340" height="24"/>
+@@ -128,7 +132,7 @@
+                             </subviews>
+                         </stackView>
+                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="kFB-NC-Lib">
+-                            <rect key="frame" x="20" y="411" width="340" height="48"/>
++                            <rect key="frame" x="20" y="421" width="340" height="48"/>
+                             <subviews>
+                                 <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZPE-zv-ejq">
+                                     <rect key="frame" x="0.0" y="0.0" width="340" height="48"/>
+@@ -148,12 +152,15 @@
+                                             </fragment>
+                                         </attributedString>
+                                     </state>
+-                                    <buttonConfiguration key="configuration" style="plain" title="Login" cornerStyle="capsule">
++                                    <buttonConfiguration key="configuration" style="plain" title="Submit" cornerStyle="capsule">
+                                         <fontDescription key="titleFontDescription" name="Rockwell-Regular" family="Rockwell" pointSize="22"/>
+                                     </buttonConfiguration>
+                                     <userDefinedRuntimeAttributes>
+                                         <userDefinedRuntimeAttribute type="boolean" keyPath="circleCornor" value="YES"/>
+                                     </userDefinedRuntimeAttributes>
++                                    <connections>
++                                        <action selector="submitBtn:" destination="-1" eventType="touchUpInside" id="dC1-fT-nnZ"/>
++                                    </connections>
+                                 </button>
+                             </subviews>
+                         </stackView>
+@@ -162,7 +169,9 @@
+                     <constraints>
+                         <constraint firstAttribute="trailing" secondItem="pQg-Tg-x8X" secondAttribute="trailing" constant="20" id="7nY-S7-d3b"/>
+                         <constraint firstItem="kFB-NC-Lib" firstAttribute="leading" secondItem="veo-lP-rJS" secondAttribute="leading" constant="20" id="EC4-U1-Qcl"/>
++                        <constraint firstItem="kFB-NC-Lib" firstAttribute="centerX" secondItem="veo-lP-rJS" secondAttribute="centerX" id="Fod-lP-kZR"/>
+                         <constraint firstAttribute="trailing" secondItem="kFB-NC-Lib" secondAttribute="trailing" constant="20" id="N41-gj-exX"/>
++                        <constraint firstAttribute="bottom" relation="lessThanOrEqual" secondItem="kFB-NC-Lib" secondAttribute="bottom" constant="294" id="QTN-am-kVq"/>
+                         <constraint firstAttribute="trailing" secondItem="pHh-Cn-nrK" secondAttribute="trailing" constant="20" id="UnU-yp-YSE"/>
+                         <constraint firstItem="pQg-Tg-x8X" firstAttribute="leading" secondItem="veo-lP-rJS" secondAttribute="leading" constant="20" id="UsP-5u-J0m"/>
+                         <constraint firstItem="Rlg-fz-Uvr" firstAttribute="centerX" secondItem="veo-lP-rJS" secondAttribute="centerX" id="VPv-95-rgT"/>
+@@ -182,6 +191,7 @@
+             <constraints>
+                 <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="veo-lP-rJS" secondAttribute="trailing" id="13g-iE-Ns8"/>
+                 <constraint firstItem="veo-lP-rJS" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="c56-yG-0b4"/>
++                <constraint firstItem="veo-lP-rJS" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="cmq-Kv-L2x"/>
+                 <constraint firstItem="veo-lP-rJS" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="dlY-e6-iZX"/>
+                 <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="veo-lP-rJS" secondAttribute="bottom" id="jjb-Jb-b5k"/>
+             </constraints>
+diff --git a/Kulyx/View/LoginVC.swift b/Kulyx/View/LoginVC.swift
+index 90dde27..c6b2d29 100644
+--- a/Kulyx/View/LoginVC.swift
++++ b/Kulyx/View/LoginVC.swift
+@@ -21,12 +21,19 @@ class LoginVC: UIViewController {
+ 
+         forgotPassLbl.font = UIFont(name: "Roboto-Medium", size: 15)
+         loginSecondLbl.font = UIFont(name: "Roboto-Regular", size: 15)
++        
++        
+         loginBtn.setTitle("Login", for: .normal)
+-        loginBtn.titleLabel?.font = UIFont(name: "Forum-Regular", size: 20)
++//        loginBtn.setTitleColor(.systemBackground, for: .normal)
++        loginBtn.titleLabel?.font = UIFont(name: "Forum-Regular", size: 22)
++        
+         loginBtnSecondLbl.font = UIFont(name: "Roboto-Regular", size: 15)
+         orSignupwithLbl.font = UIFont(name: "Roboto-Medium", size: 15)
+         
+         setupSignUpLabel()
++        
++        loginApiCall(emailEntered: "kunal@gmail.com", passwordEntered: "kunal@321")
++        
+     }
+     
+         func setupSignUpLabel() {
+diff --git a/Kulyx/View/LoginVC.xib b/Kulyx/View/LoginVC.xib
+index 49685d2..d2893f5 100644
+--- a/Kulyx/View/LoginVC.xib
++++ b/Kulyx/View/LoginVC.xib
+@@ -21,7 +21,7 @@
+             </connections>
+         </placeholder>
+         <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+-        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
++        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" restorationIdentifier="LoginVC" id="i5M-Pr-FkT">
+             <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+             <subviews>
+@@ -49,33 +49,13 @@
+                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="OEu-hP-yy1">
+                             <rect key="frame" x="67.666666666666686" y="155" width="258" height="54"/>
+                             <subviews>
+-                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z68-Qh-GsJ">
++                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Log in" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z68-Qh-GsJ">
+                                     <rect key="frame" x="0.0" y="0.0" width="258" height="31"/>
+                                     <constraints>
+                                         <constraint firstAttribute="height" constant="31" id="oRZ-hD-G37"/>
+                                     </constraints>
+-                                    <attributedString key="attributedText">
+-                                        <fragment content="Log">
+-                                            <attributes>
+-                                                <font key="NSFont" size="26" name="Forum"/>
+-                                                <font key="NSOriginalFont" size="17" name="Farah"/>
+-                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+-                                            </attributes>
+-                                        </fragment>
+-                                        <fragment content=" ">
+-                                            <attributes>
+-                                                <font key="NSFont" size="26" name="Forum"/>
+-                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+-                                            </attributes>
+-                                        </fragment>
+-                                        <fragment content="in">
+-                                            <attributes>
+-                                                <font key="NSFont" size="26" name="Forum"/>
+-                                                <font key="NSOriginalFont" size="17" name="Farah"/>
+-                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+-                                            </attributes>
+-                                        </fragment>
+-                                    </attributedString>
++                                    <fontDescription key="fontDescription" name="Forum" family="Forum" pointSize="26"/>
++                                    <color key="textColor" name="colorTextHeadT"/>
+                                     <color key="highlightedColor" name="colorTextHeadT"/>
+                                 </label>
+                                 <label opaque="NO" userInteractionEnabled="NO" alpha="0.75" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Login to access your Culinary account." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0Pg-xA-w6w">
+@@ -95,20 +75,13 @@
+                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="hiD-eQ-xq2">
+                             <rect key="frame" x="26.666666666666657" y="249" width="340" height="84"/>
+                             <subviews>
+-                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gay-eA-E4I">
++                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Email" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gay-eA-E4I">
+                                     <rect key="frame" x="0.0" y="0.0" width="340" height="24"/>
+                                     <constraints>
+                                         <constraint firstAttribute="height" constant="24" id="1iF-K2-QfB"/>
+                                     </constraints>
+-                                    <attributedString key="attributedText">
+-                                        <fragment content="Email">
+-                                            <attributes>
+-                                                <font key="NSFont" size="15" name="Roboto-Medium"/>
+-                                                <font key="NSOriginalFont" size="17" name="Farah"/>
+-                                                <paragraphStyle key="NSParagraphStyle" alignment="left" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+-                                            </attributes>
+-                                        </fragment>
+-                                    </attributedString>
++                                    <fontDescription key="fontDescription" name="Roboto-Medium" family="Roboto" pointSize="15"/>
++                                    <color key="textColor" name="colorTextHeadT"/>
+                                     <color key="highlightedColor" name="colorTextHeadT"/>
+                                 </label>
+                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Mzo-hd-9QN">
+@@ -148,20 +121,13 @@
+                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="0zV-MH-EWn">
+                             <rect key="frame" x="26.666666666666657" y="353" width="340" height="84"/>
+                             <subviews>
+-                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hiy-dc-9bl">
++                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Password" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hiy-dc-9bl">
+                                     <rect key="frame" x="0.0" y="0.0" width="340" height="24"/>
+                                     <constraints>
+                                         <constraint firstAttribute="height" constant="24" id="r1o-WW-hYP"/>
+                                     </constraints>
+-                                    <attributedString key="attributedText">
+-                                        <fragment content="Password">
+-                                            <attributes>
+-                                                <font key="NSFont" size="15" name="Roboto-Medium"/>
+-                                                <font key="NSOriginalFont" size="17" name="Farah"/>
+-                                                <paragraphStyle key="NSParagraphStyle" alignment="left" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+-                                            </attributes>
+-                                        </fragment>
+-                                    </attributedString>
++                                    <fontDescription key="fontDescription" name="Roboto-Medium" family="Roboto" pointSize="15"/>
++                                    <color key="textColor" name="colorTextHeadT"/>
+                                     <color key="highlightedColor" name="colorTextHeadT"/>
+                                 </label>
+                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Xsu-tX-6MY">
+@@ -231,19 +197,13 @@
+                                         </userDefinedRuntimeAttribute>
+                                     </userDefinedRuntimeAttributes>
+                                 </button>
+-                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QZx-uV-erR">
++                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Remember me" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QZx-uV-erR">
+                                     <rect key="frame" x="30" y="1.6666666666666288" width="99" height="21"/>
+                                     <constraints>
+                                         <constraint firstAttribute="height" constant="21" id="ieq-5S-xi9"/>
+                                     </constraints>
+-                                    <attributedString key="attributedText">
+-                                        <fragment content="Remember me">
+-                                            <attributes>
+-                                                <font key="NSFont" size="15" name="Roboto-Medium"/>
+-                                                <paragraphStyle key="NSParagraphStyle" alignment="left" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+-                                            </attributes>
+-                                        </fragment>
+-                                    </attributedString>
++                                    <fontDescription key="fontDescription" name="Roboto-Medium" family="Roboto" pointSize="15"/>
++                                    <color key="textColor" name="colorTextHeadT"/>
+                                     <nil key="highlightedColor"/>
+                                 </label>
+                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Forgot Password" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fXg-ha-hrn">
+@@ -285,16 +245,17 @@
+                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="oa3-fJ-0u6">
+                             <rect key="frame" x="26.666666666666657" y="497" width="340" height="85"/>
+                             <subviews>
+-                                <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ok2-dc-XLh">
++                                <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ok2-dc-XLh">
+                                     <rect key="frame" x="0.0" y="0.0" width="340" height="48"/>
+                                     <color key="backgroundColor" name="orangeColorDark"/>
+                                     <constraints>
+                                         <constraint firstAttribute="width" constant="340" id="XG5-0e-BXn"/>
+                                         <constraint firstAttribute="height" constant="48" id="vxX-75-sWU"/>
+                                     </constraints>
++                                    <fontDescription key="fontDescription" name="SavoyeLetPlain" family="Savoye LET" pointSize="22"/>
+                                     <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                     <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+-                                    <state key="normal" title="Button">
++                                    <state key="normal" title="Login">
+                                         <attributedString key="attributedTitle">
+                                             <fragment content="Login">
+                                                 <attributes>
+@@ -303,8 +264,8 @@
+                                             </fragment>
+                                         </attributedString>
+                                     </state>
+-                                    <buttonConfiguration key="configuration" style="plain" title="Login" cornerStyle="capsule">
+-                                        <fontDescription key="titleFontDescription" name="Rockwell-Regular" family="Rockwell" pointSize="22"/>
++                                    <buttonConfiguration key="configuration" style="plain" title="Login">
++                                        <fontDescription key="titleFontDescription" name="SavoyeLetPlain" family="Savoye LET" pointSize="22"/>
+                                     </buttonConfiguration>
+                                     <userDefinedRuntimeAttributes>
+                                         <userDefinedRuntimeAttribute type="boolean" keyPath="circleCornor" value="YES"/>
+diff --git a/Kulyx/View/OTPVerifyVC.swift b/Kulyx/View/OTPVerifyVC.swift
+new file mode 100644
+index 0000000..19cbc83
+--- /dev/null
++++ b/Kulyx/View/OTPVerifyVC.swift
+@@ -0,0 +1,29 @@
++//
++//  OTPVerifyVC.swift
++//  Kulyx
++//
++//  Created by bd01 on 30/01/26.
++//
++
++import UIKit
++
++class OTPVerifyVC: UIViewController {
++
++    override func viewDidLoad() {
++        super.viewDidLoad()
++
++        // Do any additional setup after loading the view.
++    }
++
++
++    /*
++    // MARK: - Navigation
++
++    // In a storyboard-based application, you will often want to do a little preparation before navigation
++    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
++        // Get the new view controller using segue.destination.
++        // Pass the selected object to the new view controller.
++    }
++    */
++
++}
+diff --git a/Kulyx/View/OTPVerifyVC.xib b/Kulyx/View/OTPVerifyVC.xib
+new file mode 100644
+index 0000000..9fcc2ba
+--- /dev/null
++++ b/Kulyx/View/OTPVerifyVC.xib
+@@ -0,0 +1,42 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
++    <device id="retina6_12" orientation="portrait" appearance="light"/>
++    <dependencies>
++        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
++        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
++        <capability name="System colors in document resources" minToolsVersion="11.0"/>
++        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
++    </dependencies>
++    <objects>
++        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="OTPVerifyVC" customModule="Kulyx" customModuleProvider="target">
++            <connections>
++                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
++            </connections>
++        </placeholder>
++        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
++        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" restorationIdentifier="OTPVerifyVC" id="i5M-Pr-FkT">
++            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
++            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
++            <subviews>
++                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aC4-bf-MAb">
++                    <rect key="frame" x="0.0" y="59" width="393" height="759"/>
++                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
++                </view>
++            </subviews>
++            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
++            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
++            <constraints>
++                <constraint firstItem="aC4-bf-MAb" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="7im-v2-ZWz"/>
++                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="aC4-bf-MAb" secondAttribute="bottom" id="MmU-zE-LKA"/>
++                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="aC4-bf-MAb" secondAttribute="trailing" id="bWR-oG-p9J"/>
++                <constraint firstItem="aC4-bf-MAb" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="xdb-U2-CF4"/>
++            </constraints>
++            <point key="canvasLocation" x="91" y="20"/>
++        </view>
++    </objects>
++    <resources>
++        <systemColor name="systemBackgroundColor">
++            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
++        </systemColor>
++    </resources>
++</document>
+diff --git a/Kulyx/View/ViewController.swift b/Kulyx/View/ViewController.swift
+index e47dd15..6462152 100644
+--- a/Kulyx/View/ViewController.swift
++++ b/Kulyx/View/ViewController.swift
+@@ -17,7 +17,6 @@ class ViewController: UIViewController {
+         navigationController?.pushViewController(vc, animated: true)
+         
+         
+-            
+ //        func printSystemFonts() {
+ //            // Use this identifier to filter out the system fonts in the logs.
+ //            let identifier: String = "[SYSTEM FONTS]"
