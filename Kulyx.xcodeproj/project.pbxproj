@@ -12,6 +12,14 @@
 		8415E2882F35DA2600ECF2A7 /* MarketFirstCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8415E2862F35DA2600ECF2A7 /* MarketFirstCell.xib */; };
 		8415E28C2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8415E28A2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.swift */; };
 		8415E28D2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8415E28B2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.xib */; };
+		842BE8F52F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842BE8F32F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.swift */; };
+		842BE8F62F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 842BE8F42F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.xib */; };
+		842BE8FA2F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842BE8F82F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.swift */; };
+		842BE8FB2F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 842BE8F92F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.xib */; };
+		842BE8FF2F3F52B9002D7E8D /* SaifProfileCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842BE8FD2F3F52B9002D7E8D /* SaifProfileCollectionCell.swift */; };
+		842BE9002F3F52B9002D7E8D /* SaifProfileCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 842BE8FE2F3F52B9002D7E8D /* SaifProfileCollectionCell.xib */; };
+		842BE9042F3F5367002D7E8D /* SaifProfileTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842BE9022F3F5367002D7E8D /* SaifProfileTBLCell.swift */; };
+		842BE9052F3F5367002D7E8D /* SaifProfileTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 842BE9032F3F5367002D7E8D /* SaifProfileTBLCell.xib */; };
 		84512CDD2F18AFE900AB5C79 /* Forum-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 84512CDC2F18AFE900AB5C79 /* Forum-Regular.otf */; };
 		84512CDF2F18C41500AB5C79 /* viewmakeOver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84512CDE2F18C41500AB5C79 /* viewmakeOver.swift */; };
 		8456F8922F190F8900E6E98A /* ForgotPasswordVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8456F8902F190F8900E6E98A /* ForgotPasswordVC.swift */; };
@@ -205,6 +213,14 @@
 		8415E2862F35DA2600ECF2A7 /* MarketFirstCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MarketFirstCell.xib; sourceTree = "<group>"; };
 		8415E28A2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketFirstCollectionCell.swift; sourceTree = "<group>"; };
 		8415E28B2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MarketFirstCollectionCell.xib; sourceTree = "<group>"; };
+		842BE8F32F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingJobWithTypeTBLCell.swift; sourceTree = "<group>"; };
+		842BE8F42F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TrendingJobWithTypeTBLCell.xib; sourceTree = "<group>"; };
+		842BE8F82F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingJobTypeCollectionCell.swift; sourceTree = "<group>"; };
+		842BE8F92F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TrendingJobTypeCollectionCell.xib; sourceTree = "<group>"; };
+		842BE8FD2F3F52B9002D7E8D /* SaifProfileCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaifProfileCollectionCell.swift; sourceTree = "<group>"; };
+		842BE8FE2F3F52B9002D7E8D /* SaifProfileCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SaifProfileCollectionCell.xib; sourceTree = "<group>"; };
+		842BE9022F3F5367002D7E8D /* SaifProfileTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaifProfileTBLCell.swift; sourceTree = "<group>"; };
+		842BE9032F3F5367002D7E8D /* SaifProfileTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SaifProfileTBLCell.xib; sourceTree = "<group>"; };
 		84512CDC2F18AFE900AB5C79 /* Forum-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Forum-Regular.otf"; sourceTree = "<group>"; };
 		84512CDE2F18C41500AB5C79 /* viewmakeOver.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = viewmakeOver.swift; sourceTree = "<group>"; };
 		8456F8902F190F8900E6E98A /* ForgotPasswordVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordVC.swift; sourceTree = "<group>"; };
@@ -407,6 +423,43 @@
 				8415E28B2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.xib */,
 			);
 			name = MarketFirstCollectionCell;
+			sourceTree = "<group>";
+		};
+		842BE8F72F3F463E002D7E8D /* TrendingJobWithTypeTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				842BE8F32F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.swift */,
+				842BE8F42F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.xib */,
+				842BE8FC2F3F49D8002D7E8D /* TrendingJobTypeCollectionCell */,
+			);
+			name = TrendingJobWithTypeTBLCell;
+			sourceTree = "<group>";
+		};
+		842BE8FC2F3F49D8002D7E8D /* TrendingJobTypeCollectionCell */ = {
+			isa = PBXGroup;
+			children = (
+				842BE8F82F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.swift */,
+				842BE8F92F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.xib */,
+			);
+			name = TrendingJobTypeCollectionCell;
+			sourceTree = "<group>";
+		};
+		842BE9012F3F52BE002D7E8D /* SaifProfileCollectionCell */ = {
+			isa = PBXGroup;
+			children = (
+				842BE8FD2F3F52B9002D7E8D /* SaifProfileCollectionCell.swift */,
+				842BE8FE2F3F52B9002D7E8D /* SaifProfileCollectionCell.xib */,
+			);
+			name = SaifProfileCollectionCell;
+			sourceTree = "<group>";
+		};
+		842BE9062F3F5371002D7E8D /* SaifProfileTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				842BE9022F3F5367002D7E8D /* SaifProfileTBLCell.swift */,
+				842BE9032F3F5367002D7E8D /* SaifProfileTBLCell.xib */,
+			);
+			name = SaifProfileTBLCell;
 			sourceTree = "<group>";
 		};
 		84512CE02F18C41A00AB5C79 /* HelperClass */ = {
@@ -740,6 +793,9 @@
 				845DF6402F3DBFD700BBC4D3 /* MemberShipTBLCell */,
 				845DF6452F3DCB7000BBC4D3 /* LearderBordTBLCell */,
 				846202522F3DF4C700CB3A53 /* LMSVC.swift */,
+				842BE9062F3F5371002D7E8D /* SaifProfileTBLCell */,
+				842BE9012F3F52BE002D7E8D /* SaifProfileCollectionCell */,
+				842BE8F72F3F463E002D7E8D /* TrendingJobWithTypeTBLCell */,
 				8462025C2F3DF88F00CB3A53 /* GetJobTBLCell */,
 				846644E82F3EF3A100AF500F /* LMSHeaderTBLCell */,
 				845BE3B92F3EF96D005CDF94 /* SafeDetailsTBLCell */,
@@ -1057,6 +1113,7 @@
 				84D0549C2F19079A00568894 /* Roboto_Condensed-MediumItalic.ttf in Resources */,
 				84914DC82F2C8C7300BC3DE1 /* OTPVerifyVC.xib in Resources */,
 				846644E72F3EF38400AF500F /* LMSHeaderTBLCell.xib in Resources */,
+				842BE9052F3F5367002D7E8D /* SaifProfileTBLCell.xib in Resources */,
 				8456F8AA2F19121E00E6E98A /* Poppins-ThinItalic.ttf in Resources */,
 				84C793912F347CEC00637EE2 /* HomeFooterCell.xib in Resources */,
 				84B247B72F3DB8320058C8AF /* AchievementsTBLCell.xib in Resources */,
@@ -1065,6 +1122,7 @@
 				84D054912F19079A00568894 /* Roboto_Condensed-Bold.ttf in Resources */,
 				84D054842F19079A00568894 /* Roboto_SemiCondensed-Bold.ttf in Resources */,
 				846644E22F3EE1BF00AF500F /* DashBordFirstTBLCell.xib in Resources */,
+				842BE8F62F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.xib in Resources */,
 				8456F8BB2F19121E00E6E98A /* Poppins-MediumItalic.ttf in Resources */,
 				8456F8AD2F19121E00E6E98A /* Poppins-Light.ttf in Resources */,
 				845FAA222F3F168900CF0913 /* SaifCanMackCollectionCell.xib in Resources */,
@@ -1074,6 +1132,7 @@
 				84512CDD2F18AFE900AB5C79 /* Forum-Regular.otf in Resources */,
 				84FA16FC2F1774E300CFA550 /* LaunchScreen.storyboard in Resources */,
 				84D0549B2F19079A00568894 /* Roboto_Condensed-ThinItalic.ttf in Resources */,
+				842BE9002F3F52B9002D7E8D /* SaifProfileCollectionCell.xib in Resources */,
 				84D054822F19079A00568894 /* Roboto-MediumItalic.ttf in Resources */,
 				84D054882F19079A00568894 /* Roboto-SemiBoldItalic.ttf in Resources */,
 				84D0548F2F19079A00568894 /* Roboto_Condensed-BlackItalic.ttf in Resources */,
@@ -1101,6 +1160,7 @@
 				8456F8B92F19121E00E6E98A /* Poppins-SemiBold.ttf in Resources */,
 				84D0547C2F19079A00568894 /* Roboto_SemiCondensed-SemiBold.ttf in Resources */,
 				84D054A72F19079A00568894 /* Roboto_Condensed-Light.ttf in Resources */,
+				842BE8FB2F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.xib in Resources */,
 				846072982F17855A00E2BF87 /* LoginVC.xib in Resources */,
 				84D0547A2F19079A00568894 /* Roboto_Condensed-Black.ttf in Resources */,
 				84D054742F19079A00568894 /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */,
@@ -1182,6 +1242,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				842BE8F52F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.swift in Sources */,
 				8415E2872F35DA2600ECF2A7 /* MarketFirstCell.swift in Sources */,
 				84895BB02F29ECC800242FC3 /* UserData.swift in Sources */,
 				84FA16F42F1774DB00CFA550 /* ViewController.swift in Sources */,
@@ -1217,11 +1278,14 @@
 				845DF6432F3DCB6800BBC4D3 /* LearderBordTBLCell.swift in Sources */,
 				84594A582F3600C2003BF3C2 /* marketTblSecondCell.swift in Sources */,
 				845D1A612F34BB63008D4DF8 /* HomeJobFooterCell.swift in Sources */,
+				842BE8FA2F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.swift in Sources */,
+				842BE9042F3F5367002D7E8D /* SaifProfileTBLCell.swift in Sources */,
 				845D1A5C2F34B3D1008D4DF8 /* HomeJobTableViewCell.swift in Sources */,
 				84C7938B2F3461F900637EE2 /* HomeQualityIngredientsCell.swift in Sources */,
 				845AD8B82F28B63A000457FB /* LoginDataModel.swift in Sources */,
 				846202572F3DF4FA00CB3A53 /* DashBordVC.swift in Sources */,
 				845AD8AB2F28B60F000457FB /* ApiCall+Helper.swift in Sources */,
+				842BE8FF2F3F52B9002D7E8D /* SaifProfileCollectionCell.swift in Sources */,
 				845DF6482F3DCD3800BBC4D3 /* LeaderHeaderTBLCell.swift in Sources */,
 				845AD8B42F28B60F000457FB /* NetworkReachability.swift in Sources */,
 				846202532F3DF4C700CB3A53 /* LMSVC.swift in Sources */,

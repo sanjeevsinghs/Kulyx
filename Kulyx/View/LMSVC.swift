@@ -21,11 +21,11 @@ class LMSVC: UIViewController {
         lmsTBl.register(UINib(nibName: "LMSHeaderTBLCell", bundle: nil), forCellReuseIdentifier: "LMSHeaderTBLCell")
 
         lmsTBl.register(UINib(nibName: "SafeDetailsTBLCell", bundle: nil), forCellReuseIdentifier: "SafeDetailsTBLCell")
-//
-//        lmsTBl.register(UINib(nibName: "", bundle: nil), forCellReuseIdentifier: "")
-//        
-//        lmsTBl.register(UINib(nibName: "", bundle: nil), forCellReuseIdentifier: "")
-//        
+
+        lmsTBl.register(UINib(nibName: "TrendingJobWithTypeTBLCell", bundle: nil), forCellReuseIdentifier: "TrendingJobWithTypeTBLCell")
+
+        lmsTBl.register(UINib(nibName: "SaifProfileTBLCell", bundle: nil), forCellReuseIdentifier: "SaifProfileTBLCell")
+
 
         
     }
@@ -39,7 +39,7 @@ extension LMSVC: UITableViewDataSource, UITableViewDelegate, UICollectionViewDat
     //number Of Sectins
     
     func numberOfSections(in tableView: UITableView) -> Int {
-        return 2
+        return 5
     }
     
     //tblview
@@ -51,6 +51,12 @@ extension LMSVC: UITableViewDataSource, UITableViewDelegate, UICollectionViewDat
             return 1
         case 1:
             return 4
+        case 2:
+            return 1
+        case 3:
+            return 2
+        case 4:
+            return 7
         default:
             return 0
         }
@@ -87,6 +93,46 @@ extension LMSVC: UITableViewDataSource, UITableViewDelegate, UICollectionViewDat
                             cell.saifCollectionCell.register(UINib(nibName: "SaifCanMackCollectionCell", bundle: nil), forCellWithReuseIdentifier: "SaifCanMackCollectionCell")
                 return cell
             }
+            
+            case 2:
+                
+                    let cell = tableView.dequeueReusableCell(withIdentifier: "TrendingJobWithTypeTBLCell", for: indexPath) as! TrendingJobWithTypeTBLCell
+                    
+                    cell.JobTypeCollectionView.dataSource = self
+                    cell.JobTypeCollectionView.delegate = self
+                    cell.JobTypeCollectionView.tag = 1
+                    cell.JobTypeCollectionView.register(UINib(nibName: "TrendingJobTypeCollectionCell", bundle: nil), forCellWithReuseIdentifier: "TrendingJobTypeCollectionCell")
+                    return cell
+        case 3:
+            
+            if indexPath.row == 0{
+                let cell = tableView.dequeueReusableCell(withIdentifier: "LMSHeaderTBLCell", for: indexPath) as! LMSHeaderTBLCell
+                
+                return cell
+            } else {
+                let cell = tableView.dequeueReusableCell(withIdentifier: "SaifProfileTBLCell", for: indexPath) as! SaifProfileTBLCell
+                
+                cell.saifProfileCollecttionView.dataSource = self
+                            cell.saifProfileCollecttionView.delegate = self
+                            cell.saifProfileCollecttionView.tag = 2
+                            cell.saifProfileCollecttionView.register(UINib(nibName: "SaifProfileCollectionCell", bundle: nil), forCellWithReuseIdentifier: "SaifProfileCollectionCell")
+                return cell
+            }
+            
+        case 4:
+            if indexPath.row == 0{
+                let cell = tableView.dequeueReusableCell(withIdentifier: "LMSHeaderTBLCell", for: indexPath) as! LMSHeaderTBLCell
+                
+                return cell
+            } else {
+                let cell = tableView.dequeueReusableCell(withIdentifier: "SafeDetailsTBLCell", for: indexPath) as! SafeDetailsTBLCell
+                
+                cell.saifCollectionCell.dataSource = self
+                cell.saifCollectionCell.delegate = self
+                cell.saifCollectionCell.tag = 0
+                cell.saifCollectionCell.register(UINib(nibName: "SaifCanMackCollectionCell", bundle: nil), forCellWithReuseIdentifier: "SaifCanMackCollectionCell")
+                return cell
+            }
         default:
             return UITableViewCell()
         }
@@ -102,6 +148,10 @@ extension LMSVC: UITableViewDataSource, UITableViewDelegate, UICollectionViewDat
         switch collectionView.tag {
         case 0:
             return 8
+        case 1:
+            return 8
+        case 2:
+            return 4
         default:
             return 0
         }
@@ -116,6 +166,14 @@ extension LMSVC: UITableViewDataSource, UITableViewDelegate, UICollectionViewDat
             let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SaifCanMackCollectionCell", for: indexPath) as! SaifCanMackCollectionCell
             
             return cell
+        case 1:
+            let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "TrendingJobTypeCollectionCell", for: indexPath) as! TrendingJobTypeCollectionCell
+            
+            return cell
+            case 2:
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "SaifProfileCollectionCell", for: indexPath) as! SaifProfileCollectionCell
+                
+                return cell
         default:
             return CollectionViewCell()
         }

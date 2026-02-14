@@ -32,6 +32,13 @@
                                     </userDefinedRuntimeAttribute>
                                 </userDefinedRuntimeAttributes>
                             </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="LikeHeart" translatesAutoresizingMaskIntoConstraints="NO" id="076-kU-Nrf">
+                                <rect key="frame" x="88" y="8" width="25" height="25"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="UoW-vE-881"/>
+                                    <constraint firstAttribute="width" constant="25" id="owy-KD-xOa"/>
+                                </constraints>
+                            </imageView>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="Al7-Fh-he6">
                                 <rect key="frame" x="133" y="0.0" width="245" height="70"/>
                                 <subviews>
@@ -171,6 +178,8 @@
                             <constraint firstAttribute="bottom" secondItem="CRz-fi-x93" secondAttribute="bottom" id="70t-7H-b6i"/>
                             <constraint firstItem="Ptt-5b-Yy2" firstAttribute="leading" secondItem="soT-3r-JLK" secondAttribute="leading" id="C0U-jJ-jYY"/>
                             <constraint firstAttribute="trailing" secondItem="CRz-fi-x93" secondAttribute="trailing" id="Da9-Ym-90C"/>
+                            <constraint firstItem="076-kU-Nrf" firstAttribute="top" secondItem="soT-3r-JLK" secondAttribute="top" constant="8" id="Vih-pJ-sYI"/>
+                            <constraint firstItem="Al7-Fh-he6" firstAttribute="leading" secondItem="076-kU-Nrf" secondAttribute="trailing" constant="20" id="YLW-C5-a7D"/>
                             <constraint firstItem="Al7-Fh-he6" firstAttribute="top" secondItem="soT-3r-JLK" secondAttribute="top" id="ciD-gS-DN1"/>
                             <constraint firstAttribute="trailing" secondItem="Al7-Fh-he6" secondAttribute="trailing" id="eXw-6v-uZv"/>
                             <constraint firstAttribute="height" constant="111" id="kBA-uQ-se5"/>
@@ -193,6 +202,7 @@
         </tableViewCell>
     </objects>
     <resources>
+        <image name="LikeHeart" width="28" height="28"/>
         <image name="collectionImg" width="230" height="150"/>
         <image name="halfFillStar" width="13.666666984558105" height="12"/>
         <image name="starFill" width="13.666666984558105" height="12"/>

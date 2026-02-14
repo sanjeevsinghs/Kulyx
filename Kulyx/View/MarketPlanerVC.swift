@@ -87,6 +87,8 @@ extension MarketPlanerVC: UITableViewDataSource, UITableViewDelegate, UICollecti
             cell.MarketFirstCollectionCell.delegate = self
             cell.MarketFirstCollectionCell.tag = 0
             cell.MarketFirstCollectionCell.register(UINib(nibName: "MarketFirstCollectionCell", bundle: nil), forCellWithReuseIdentifier: "MarketFirstCollectionCell")
+           
+            cell.MarketFirstCollectionCell.register(UINib(nibName: "SaifCanMackCollectionCell", bundle: nil), forCellWithReuseIdentifier: "SaifCanMackCollectionCell")
             return cell
         case 1:
             let cell = tableView.dequeueReusableCell(withIdentifier: "marketTblSecondCell", for: indexPath) as! marketTblSecondCell
@@ -135,10 +137,17 @@ extension MarketPlanerVC: UITableViewDataSource, UITableViewDelegate, UICollecti
     func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
         switch collectionView.tag {
         case 0:
-            let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "MarketFirstCollectionCell", for: indexPath) as! MarketFirstCollectionCell
+            if indexPath.row == 0{
+                
+                let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "MarketFirstCollectionCell", for: indexPath) as! MarketFirstCollectionCell
+                
+                return cell
+            }else{
+                
+                let cell =  collectionView.dequeueReusableCell(withReuseIdentifier: "SaifCanMackCollectionCell", for: indexPath) as! SaifCanMackCollectionCell
+                return cell
             
-            
-            return cell
+            }
         default:
             return CollectionViewCell()
         }

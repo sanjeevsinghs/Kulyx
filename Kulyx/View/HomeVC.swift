@@ -72,10 +72,9 @@ extension HomeVC: UITableViewDelegate,
             return cell
             
         case 2:
-            
-            let cell =  collectionView.dequeueReusableCell(withReuseIdentifier: "HomeJobCollectionViewCell", for: indexPath) as! HomeJobCollectionViewCell
-            return cell
-            
+                let cell =  collectionView.dequeueReusableCell(withReuseIdentifier: "HomeJobCollectionViewCell", for: indexPath) as! HomeJobCollectionViewCell
+                return cell
+
         default:
             return CollectionViewCell()
         }
@@ -179,6 +178,7 @@ extension HomeVC: UITableViewDelegate,
                 cell.HomeJobCollectionView.delegate = self
                 cell.HomeJobCollectionView.dataSource = self
                 cell.HomeJobCollectionView.register(UINib(nibName: "HomeJobCollectionViewCell", bundle: nil), forCellWithReuseIdentifier: "HomeJobCollectionViewCell")
+                cell.HomeJobCollectionView.register(UINib(nibName: "SaifCanMackCollectionCell", bundle: nil), forCellWithReuseIdentifier: "SaifCanMackCollectionCell")
                 return cell
 
             } else if indexPath.row == 2 {
