@@ -8,10 +8,14 @@
 import UIKit
 
 class MealplanerShopByCategaryCollectionCell: UICollectionViewCell {
-
+    @IBOutlet var Nemelbl: UILabel!
+    @IBOutlet var MarketPlanerImage: UIImageView!
+    
+    
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
+        
     }
 
 }

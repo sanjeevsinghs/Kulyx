@@ -102,6 +102,99 @@ extension APICall {
     
 }
    
+    class func GetAPI <T: Decodable> (apiType: HttpRequestType = .GET,
+                                       endPoint: SubUrl,
+                                       strID: String = "",
+                                       forceDecoding: Bool = true,
+                                       decodableObj: T.Type,
+                                       complection: @escaping((ResultAPI<T?>)->())) {
+        guard isNetworkAvailable else {
+            complection(.CustomError(strNoNetwork_Err))
+            return
+        }
+        
+        // Get Final URL
+        var finalURL = APICall.MainBaseURL + endPoint.rawValue
+        
+        if !strID.isEmpty {
+            finalURL = APICall.MainBaseURL + endPoint.rawValue + strID //+ "/"
+        }
+        
+        let manager = AF
+//        let manager = Alamofire.SessionManager.default
+        manager.session.configuration.timeoutIntervalForRequest = timeOutInterval
+        let method = apiType.rawValue
+        var tokenHeader :[String: String] = [:]
+        if let Token = UserTempData.returnValue(.UserAccessToken) {
+            tokenHeader = ["Accept" : "application/json",
+                           "Authorization": "Bearer " + "\(Token)"
+                          ]
+        }
+        
+        let header = HTTPHeaders(tokenHeader)
+
+        
+        manager.request(finalURL, method: HTTPMethod(rawValue: method),encoding: JSONEncoding.default, headers: header).responseData { response in
+//        responseDecodable(of: T.self) { response in
+//            let statusCode = response.response?.statusCode
+//            if statusCode == 400 || statusCode == 401{
+//
+//                print("Your session has been expired please login again.Your session has been expired please login again.")
+//            }
+                //                if let lastVc = UIApplication{
+                ////                if let lastVc = UIApplication.topViewController(){
+                //                    let alertVC = UIAlertController(title: "", message: "Your session has been expired please login again.", preferredStyle: .alert)
+                //                    let alertAction = UIAlertAction(title: "OK", style: .default, handler: {(action) in
+                //                        let vc = LoginVC(nibName: "LoginVC", bundle: nil)
+                //                        let userHelperData = [UserTempData.userDataKeys.mpin,UserTempData.userDataKeys.phoneNumber,UserTempData.userDataKeys.isEnterFromLogin,UserTempData.userDataKeys.UserAccessToken,UserTempData.userDataKeys.userUniqueId,UserTempData.userDataKeys.pinCode]
+                //                        UserTempData.clearDataForKey(arr: userHelperData)
+                //                        lastVc.navigationController?.pushViewController(vc, animated: false)
+                //                    })
+                //                    alertVC.addAction(alertAction)
+                //                    DispatchQueue.main.async {
+                //                        lastVc.present(alertVC, animated: true, completion: nil)
+                //                    }
+                //                }
+                //            }else{
+//                                switch response.result {
+//                                case .success:
+//                                    do {
+//
+//                                        let jsonData = try? JSONSerialization.data(withJSONObject: response.result)
+//                                        print(String(data: jsonData!, encoding: .utf8)!)
+//
+//                                        let response = try JSONDecoder().decode(decodableObj.self, from: jsonData!)
+//                                        print(response)
+//
+//                                        complection(.Success(response, jsonData ?? Data()))
+//                                        //                                let respons = try JSONDecoder().decode(decodableObj.self, from: res)
+//                                    }
+//                                    catch let decodingError {
+//                                        complection(.CustomError(decodingError.localizedDescription))
+//
+//                                    }
+//                                case .failure(let error):
+//                                    complection(.CustomError(error.localizedDescription))
+//                                }
+            
+            switch response.result {
+                    case .success(let data):
+                do{
+                    let jsonResponce = try JSONDecoder().decode(T.self, from: data)
+//                    print(jsonResponce)
+                    complection(.Success(jsonResponce, data))
+                }catch{
+                    complection(.CustomError(error.localizedDescription))
+                }
+                    case .failure(let error):
+                        complection(.CustomError(error.localizedDescription))
+                    }
+            
+        }
+
+    
+}
+    
     
     
     class func PUTApi <T: Decodable> (apiType: HttpRequestType = .GET,

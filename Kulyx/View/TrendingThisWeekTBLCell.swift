@@ -9,6 +9,7 @@ import UIKit
 
 class TrendingThisWeekTBLCell: UITableViewCell {
 
+    @IBOutlet var TrendingThisWeekCollCell: UICollectionView!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

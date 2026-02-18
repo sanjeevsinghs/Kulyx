@@ -8,7 +8,8 @@
 import UIKit
 
 class DashbordSecondTBLCell: UITableViewCell {
-
+    @IBOutlet var DashbordSecondCellectionView: UICollectionView!
+    
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

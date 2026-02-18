@@ -8,7 +8,8 @@
 import UIKit
 
 class MealplanerShopByCategaryTBLCell: UITableViewCell {
-
+    @IBOutlet var MealplanerShopByCategaryCollectionView: UICollectionView!
+    
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

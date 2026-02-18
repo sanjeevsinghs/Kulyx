@@ -9,6 +9,7 @@ import UIKit
 
 class DashBordFirstTBLCell: UITableViewCell {
 
+    @IBOutlet var DashbordFirstCollectionView: UICollectionView!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

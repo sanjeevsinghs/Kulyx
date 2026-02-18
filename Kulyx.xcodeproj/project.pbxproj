@@ -7,6 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8409D17C2F4051C300BD21F1 /* DiscoverTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8409D17A2F4051C300BD21F1 /* DiscoverTBLCell.swift */; };
+		8409D17D2F4051C300BD21F1 /* DiscoverTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8409D17B2F4051C300BD21F1 /* DiscoverTBLCell.xib */; };
+		8409D1812F40619800BD21F1 /* TrendingThisWeekTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8409D17F2F40619800BD21F1 /* TrendingThisWeekTBLCell.swift */; };
+		8409D1822F40619800BD21F1 /* TrendingThisWeekTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8409D1802F40619800BD21F1 /* TrendingThisWeekTBLCell.xib */; };
+		840E4B5C2F44327800E5D706 /* AlamofireImage in Frameworks */ = {isa = PBXBuildFile; productRef = 840E4B5B2F44327800E5D706 /* AlamofireImage */; };
+		840E4B5E2F44413100E5D706 /* TrendingProduct.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840E4B5D2F44413100E5D706 /* TrendingProduct.swift */; };
+		840E4B602F44456C00E5D706 /* TrendingProductExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840E4B5F2F44456C00E5D706 /* TrendingProductExtention.swift */; };
 		8415E2842F35CBFF00ECF2A7 /* MarketPlanerVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8415E2832F35CBFF00ECF2A7 /* MarketPlanerVC.swift */; };
 		8415E2872F35DA2600ECF2A7 /* MarketFirstCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8415E2852F35DA2600ECF2A7 /* MarketFirstCell.swift */; };
 		8415E2882F35DA2600ECF2A7 /* MarketFirstCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8415E2862F35DA2600ECF2A7 /* MarketFirstCell.xib */; };
@@ -93,6 +100,22 @@
 		84639F4A2F30CBC4008F2C9C /* HomeVCCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84639F482F30CBC4008F2C9C /* HomeVCCollectionCell.xib */; };
 		84639F4E2F30D0E9008F2C9C /* CollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84639F4C2F30D0E9008F2C9C /* CollectionViewCell.swift */; };
 		84639F4F2F30D0E9008F2C9C /* CollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84639F4D2F30D0E9008F2C9C /* CollectionViewCell.xib */; };
+		84650BBC2F42D69500F09E50 /* DashbordFirstCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BBA2F42D69500F09E50 /* DashbordFirstCollectionCell.swift */; };
+		84650BBD2F42D69500F09E50 /* DashbordFirstCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84650BBB2F42D69500F09E50 /* DashbordFirstCollectionCell.xib */; };
+		84650BC12F42E2CE00F09E50 /* DashbordSecondTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BBF2F42E2CE00F09E50 /* DashbordSecondTBLCell.swift */; };
+		84650BC22F42E2CE00F09E50 /* DashbordSecondTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84650BC02F42E2CE00F09E50 /* DashbordSecondTBLCell.xib */; };
+		84650BCB2F42E47000F09E50 /* DashbordSecondCellectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BC92F42E47000F09E50 /* DashbordSecondCellectionCell.swift */; };
+		84650BCC2F42E47000F09E50 /* DashbordSecondCellectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84650BCA2F42E47000F09E50 /* DashbordSecondCellectionCell.xib */; };
+		84650BCF2F42EDD500F09E50 /* DashbordLearninTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BCD2F42EDD500F09E50 /* DashbordLearninTBLCell.swift */; };
+		84650BD02F42EDD500F09E50 /* DashbordLearninTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84650BCE2F42EDD500F09E50 /* DashbordLearninTBLCell.xib */; };
+		84650BD42F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BD22F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.swift */; };
+		84650BD52F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84650BD32F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.xib */; };
+		84650BD92F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BD72F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.swift */; };
+		84650BDA2F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84650BD82F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.xib */; };
+		84650BDD2F431C3C00F09E50 /* ProductCategories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BDC2F431C3C00F09E50 /* ProductCategories.swift */; };
+		84650BDF2F43206600F09E50 /* CategoriExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BDE2F43206600F09E50 /* CategoriExtention.swift */; };
+		846607E52F45785400F1E783 /* MealPlanerDissCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846607E32F45785400F1E783 /* MealPlanerDissCollectionCell.swift */; };
+		846607E62F45785400F1E783 /* MealPlanerDissCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 846607E42F45785400F1E783 /* MealPlanerDissCollectionCell.xib */; };
 		846644DC2F3EDE3F00AF500F /* MealPlanerTypeTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846644DA2F3EDE3F00AF500F /* MealPlanerTypeTBLCell.swift */; };
 		846644DD2F3EDE3F00AF500F /* MealPlanerTypeTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 846644DB2F3EDE3F00AF500F /* MealPlanerTypeTBLCell.xib */; };
 		846644E12F3EE1BF00AF500F /* DashBordFirstTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846644DF2F3EE1BF00AF500F /* DashBordFirstTBLCell.swift */; };
@@ -208,6 +231,12 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		8409D17A2F4051C300BD21F1 /* DiscoverTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverTBLCell.swift; sourceTree = "<group>"; };
+		8409D17B2F4051C300BD21F1 /* DiscoverTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DiscoverTBLCell.xib; sourceTree = "<group>"; };
+		8409D17F2F40619800BD21F1 /* TrendingThisWeekTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingThisWeekTBLCell.swift; sourceTree = "<group>"; };
+		8409D1802F40619800BD21F1 /* TrendingThisWeekTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TrendingThisWeekTBLCell.xib; sourceTree = "<group>"; };
+		840E4B5D2F44413100E5D706 /* TrendingProduct.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingProduct.swift; sourceTree = "<group>"; };
+		840E4B5F2F44456C00E5D706 /* TrendingProductExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendingProductExtention.swift; sourceTree = "<group>"; };
 		8415E2832F35CBFF00ECF2A7 /* MarketPlanerVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketPlanerVC.swift; sourceTree = "<group>"; };
 		8415E2852F35DA2600ECF2A7 /* MarketFirstCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketFirstCell.swift; sourceTree = "<group>"; };
 		8415E2862F35DA2600ECF2A7 /* MarketFirstCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MarketFirstCell.xib; sourceTree = "<group>"; };
@@ -282,6 +311,22 @@
 		84639F482F30CBC4008F2C9C /* HomeVCCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = HomeVCCollectionCell.xib; sourceTree = "<group>"; };
 		84639F4C2F30D0E9008F2C9C /* CollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViewCell.swift; sourceTree = "<group>"; };
 		84639F4D2F30D0E9008F2C9C /* CollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CollectionViewCell.xib; sourceTree = "<group>"; };
+		84650BBA2F42D69500F09E50 /* DashbordFirstCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashbordFirstCollectionCell.swift; sourceTree = "<group>"; };
+		84650BBB2F42D69500F09E50 /* DashbordFirstCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DashbordFirstCollectionCell.xib; sourceTree = "<group>"; };
+		84650BBF2F42E2CE00F09E50 /* DashbordSecondTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashbordSecondTBLCell.swift; sourceTree = "<group>"; };
+		84650BC02F42E2CE00F09E50 /* DashbordSecondTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DashbordSecondTBLCell.xib; sourceTree = "<group>"; };
+		84650BC92F42E47000F09E50 /* DashbordSecondCellectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashbordSecondCellectionCell.swift; sourceTree = "<group>"; };
+		84650BCA2F42E47000F09E50 /* DashbordSecondCellectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DashbordSecondCellectionCell.xib; sourceTree = "<group>"; };
+		84650BCD2F42EDD500F09E50 /* DashbordLearninTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashbordLearninTBLCell.swift; sourceTree = "<group>"; };
+		84650BCE2F42EDD500F09E50 /* DashbordLearninTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DashbordLearninTBLCell.xib; sourceTree = "<group>"; };
+		84650BD22F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealplanerShopByCategaryTBLCell.swift; sourceTree = "<group>"; };
+		84650BD32F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MealplanerShopByCategaryTBLCell.xib; sourceTree = "<group>"; };
+		84650BD72F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealplanerShopByCategaryCollectionCell.swift; sourceTree = "<group>"; };
+		84650BD82F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MealplanerShopByCategaryCollectionCell.xib; sourceTree = "<group>"; };
+		84650BDC2F431C3C00F09E50 /* ProductCategories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCategories.swift; sourceTree = "<group>"; };
+		84650BDE2F43206600F09E50 /* CategoriExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriExtention.swift; sourceTree = "<group>"; };
+		846607E32F45785400F1E783 /* MealPlanerDissCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanerDissCollectionCell.swift; sourceTree = "<group>"; };
+		846607E42F45785400F1E783 /* MealPlanerDissCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MealPlanerDissCollectionCell.xib; sourceTree = "<group>"; };
 		846644DA2F3EDE3F00AF500F /* MealPlanerTypeTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanerTypeTBLCell.swift; sourceTree = "<group>"; };
 		846644DB2F3EDE3F00AF500F /* MealPlanerTypeTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MealPlanerTypeTBLCell.xib; sourceTree = "<group>"; };
 		846644DF2F3EE1BF00AF500F /* DashBordFirstTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashBordFirstTBLCell.swift; sourceTree = "<group>"; };
@@ -386,6 +431,7 @@
 			files = (
 				84895BAC2F29E0A200242FC3 /* Alamofire in Frameworks */,
 				84895BAE2F29E0A200242FC3 /* AlamofireDynamic in Frameworks */,
+				840E4B5C2F44327800E5D706 /* AlamofireImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -406,6 +452,33 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		8409D17E2F4051CD00BD21F1 /* DiscoverTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				8409D17A2F4051C300BD21F1 /* DiscoverTBLCell.swift */,
+				8409D17B2F4051C300BD21F1 /* DiscoverTBLCell.xib */,
+			);
+			name = DiscoverTBLCell;
+			sourceTree = "<group>";
+		};
+		8409D1832F40619E00BD21F1 /* TrendingThisWeekTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				8409D17F2F40619800BD21F1 /* TrendingThisWeekTBLCell.swift */,
+				8409D1802F40619800BD21F1 /* TrendingThisWeekTBLCell.xib */,
+			);
+			name = TrendingThisWeekTBLCell;
+			sourceTree = "<group>";
+		};
+		8409D1842F40622E00BD21F1 /* SaifProfileTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				842BE9022F3F5367002D7E8D /* SaifProfileTBLCell.swift */,
+				842BE9032F3F5367002D7E8D /* SaifProfileTBLCell.xib */,
+			);
+			name = SaifProfileTBLCell;
+			sourceTree = "<group>";
+		};
 		8415E2892F35DA3000ECF2A7 /* MarketFirstCell */ = {
 			isa = PBXGroup;
 			children = (
@@ -456,8 +529,8 @@
 		842BE9062F3F5371002D7E8D /* SaifProfileTBLCell */ = {
 			isa = PBXGroup;
 			children = (
-				842BE9022F3F5367002D7E8D /* SaifProfileTBLCell.swift */,
-				842BE9032F3F5367002D7E8D /* SaifProfileTBLCell.xib */,
+				8415E2892F35DA3000ECF2A7 /* MarketFirstCell */,
+				8409D1842F40622E00BD21F1 /* SaifProfileTBLCell */,
 			);
 			name = SaifProfileTBLCell;
 			sourceTree = "<group>";
@@ -539,6 +612,8 @@
 			isa = PBXGroup;
 			children = (
 				845AD8BC2F28B68F000457FB /* LoginVCExtension.swift */,
+				84650BDE2F43206600F09E50 /* CategoriExtention.swift */,
+				840E4B5F2F44456C00E5D706 /* TrendingProductExtention.swift */,
 			);
 			name = Extension;
 			sourceTree = "<group>";
@@ -650,6 +725,8 @@
 			isa = PBXGroup;
 			children = (
 				845AD8B72F28B63A000457FB /* LoginDataModel.swift */,
+				84650BDC2F431C3C00F09E50 /* ProductCategories.swift */,
+				840E4B5D2F44413100E5D706 /* TrendingProduct.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -719,6 +796,71 @@
 			name = CollectionViewCell;
 			sourceTree = "<group>";
 		};
+		84650BBE2F42D69F00F09E50 /* DashbordFirstCollectionCell */ = {
+			isa = PBXGroup;
+			children = (
+				84650BBA2F42D69500F09E50 /* DashbordFirstCollectionCell.swift */,
+				84650BBB2F42D69500F09E50 /* DashbordFirstCollectionCell.xib */,
+			);
+			name = DashbordFirstCollectionCell;
+			sourceTree = "<group>";
+		};
+		84650BC32F42E2D500F09E50 /* DashbordSecondTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				84650BBF2F42E2CE00F09E50 /* DashbordSecondTBLCell.swift */,
+				84650BC02F42E2CE00F09E50 /* DashbordSecondTBLCell.xib */,
+				84650BC82F42E3E600F09E50 /* DashbordSecondCellectionCell */,
+			);
+			name = DashbordSecondTBLCell;
+			sourceTree = "<group>";
+		};
+		84650BC82F42E3E600F09E50 /* DashbordSecondCellectionCell */ = {
+			isa = PBXGroup;
+			children = (
+				84650BC92F42E47000F09E50 /* DashbordSecondCellectionCell.swift */,
+				84650BCA2F42E47000F09E50 /* DashbordSecondCellectionCell.xib */,
+			);
+			name = DashbordSecondCellectionCell;
+			sourceTree = "<group>";
+		};
+		84650BD12F42EDE800F09E50 /* DashbordLearninTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				84650BCD2F42EDD500F09E50 /* DashbordLearninTBLCell.swift */,
+				84650BCE2F42EDD500F09E50 /* DashbordLearninTBLCell.xib */,
+			);
+			name = DashbordLearninTBLCell;
+			sourceTree = "<group>";
+		};
+		84650BD62F42F99F00F09E50 /* MealplanerShopByCategaryTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				84650BD22F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.swift */,
+				84650BD32F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.xib */,
+				84650BDB2F42F9E200F09E50 /* MealplanerShopByCategaryCollectionCell */,
+			);
+			name = MealplanerShopByCategaryTBLCell;
+			sourceTree = "<group>";
+		};
+		84650BDB2F42F9E200F09E50 /* MealplanerShopByCategaryCollectionCell */ = {
+			isa = PBXGroup;
+			children = (
+				84650BD72F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.swift */,
+				84650BD82F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.xib */,
+			);
+			name = MealplanerShopByCategaryCollectionCell;
+			sourceTree = "<group>";
+		};
+		846607E72F45786000F1E783 /* MealPlanerDissCollectionCell */ = {
+			isa = PBXGroup;
+			children = (
+				846607E32F45785400F1E783 /* MealPlanerDissCollectionCell.swift */,
+				846607E42F45785400F1E783 /* MealPlanerDissCollectionCell.xib */,
+			);
+			name = MealPlanerDissCollectionCell;
+			sourceTree = "<group>";
+		};
 		846644DE2F3EDE4B00AF500F /* MealPlanerTypeTBLCell */ = {
 			isa = PBXGroup;
 			children = (
@@ -733,6 +875,7 @@
 			children = (
 				846644DF2F3EE1BF00AF500F /* DashBordFirstTBLCell.swift */,
 				846644E02F3EE1BF00AF500F /* DashBordFirstTBLCell.xib */,
+				84650BBE2F42D69F00F09E50 /* DashbordFirstCollectionCell */,
 			);
 			name = DashBordFirstTBLCell;
 			sourceTree = "<group>";
@@ -786,7 +929,6 @@
 				845D1A5E2F34B3DA008D4DF8 /* HomeJobTableViewCell */,
 				845D1A682F34C163008D4DF8 /* HomeDinnerCell */,
 				8415E2832F35CBFF00ECF2A7 /* MarketPlanerVC.swift */,
-				8415E2892F35DA3000ECF2A7 /* MarketFirstCell */,
 				84594A5A2F3600CD003BF3C2 /* marketTblSecondCell */,
 				84B247B32F3DB19F0058C8AF /* WeekalychalagesTblCell */,
 				84B247B82F3DB83B0058C8AF /* AchievementsTBLCell */,
@@ -800,8 +942,14 @@
 				846644E82F3EF3A100AF500F /* LMSHeaderTBLCell */,
 				845BE3B92F3EF96D005CDF94 /* SafeDetailsTBLCell */,
 				846202542F3DF4E500CB3A53 /* MealPlanerVC.swift */,
+				846607E72F45786000F1E783 /* MealPlanerDissCollectionCell */,
+				84650BD62F42F99F00F09E50 /* MealplanerShopByCategaryTBLCell */,
+				8409D1832F40619E00BD21F1 /* TrendingThisWeekTBLCell */,
+				8409D17E2F4051CD00BD21F1 /* DiscoverTBLCell */,
 				846644DE2F3EDE4B00AF500F /* MealPlanerTypeTBLCell */,
 				846202562F3DF4FA00CB3A53 /* DashBordVC.swift */,
+				84650BD12F42EDE800F09E50 /* DashbordLearninTBLCell */,
+				84650BC32F42E2D500F09E50 /* DashbordSecondTBLCell */,
 				846644E32F3EE1C600AF500F /* DashBordFirstTBLCell */,
 			);
 			name = ECommerceMainPage;
@@ -1016,6 +1164,7 @@
 			packageProductDependencies = (
 				84895BAB2F29E0A200242FC3 /* Alamofire */,
 				84895BAD2F29E0A200242FC3 /* AlamofireDynamic */,
+				840E4B5B2F44327800E5D706 /* AlamofireImage */,
 			);
 			productName = Kulyx;
 			productReference = 84FA16EC2F1774DB00CFA550 /* Kulyx.app */;
@@ -1091,6 +1240,7 @@
 			mainGroup = 84FA16E32F1774DB00CFA550;
 			packageReferences = (
 				84895BAA2F29E0A200242FC3 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				840E4B5A2F44327800E5D706 /* XCRemoteSwiftPackageReference "AlamofireImage" */,
 			);
 			productRefGroup = 84FA16ED2F1774DB00CFA550 /* Products */;
 			projectDirPath = "";
@@ -1113,10 +1263,12 @@
 				84D0549C2F19079A00568894 /* Roboto_Condensed-MediumItalic.ttf in Resources */,
 				84914DC82F2C8C7300BC3DE1 /* OTPVerifyVC.xib in Resources */,
 				846644E72F3EF38400AF500F /* LMSHeaderTBLCell.xib in Resources */,
+				84650BDA2F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.xib in Resources */,
 				842BE9052F3F5367002D7E8D /* SaifProfileTBLCell.xib in Resources */,
 				8456F8AA2F19121E00E6E98A /* Poppins-ThinItalic.ttf in Resources */,
 				84C793912F347CEC00637EE2 /* HomeFooterCell.xib in Resources */,
 				84B247B72F3DB8320058C8AF /* AchievementsTBLCell.xib in Resources */,
+				84650BD02F42EDD500F09E50 /* DashbordLearninTBLCell.xib in Resources */,
 				845D1A672F34C146008D4DF8 /* HomeDinnerCell.xib in Resources */,
 				84D0E3642F3218C400578C2C /* HomeHeaderCell.xib in Resources */,
 				84D054912F19079A00568894 /* Roboto_Condensed-Bold.ttf in Resources */,
@@ -1125,6 +1277,7 @@
 				842BE8F62F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.xib in Resources */,
 				8456F8BB2F19121E00E6E98A /* Poppins-MediumItalic.ttf in Resources */,
 				8456F8AD2F19121E00E6E98A /* Poppins-Light.ttf in Resources */,
+				84650BCC2F42E47000F09E50 /* DashbordSecondCellectionCell.xib in Resources */,
 				845FAA222F3F168900CF0913 /* SaifCanMackCollectionCell.xib in Resources */,
 				84D0548A2F19079A00568894 /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
 				84D054722F19079A00568894 /* Roboto-Medium.ttf in Resources */,
@@ -1134,10 +1287,13 @@
 				84D0549B2F19079A00568894 /* Roboto_Condensed-ThinItalic.ttf in Resources */,
 				842BE9002F3F52B9002D7E8D /* SaifProfileCollectionCell.xib in Resources */,
 				84D054822F19079A00568894 /* Roboto-MediumItalic.ttf in Resources */,
+				8409D17D2F4051C300BD21F1 /* DiscoverTBLCell.xib in Resources */,
 				84D054882F19079A00568894 /* Roboto-SemiBoldItalic.ttf in Resources */,
 				84D0548F2F19079A00568894 /* Roboto_Condensed-BlackItalic.ttf in Resources */,
 				84D0549A2F19079A00568894 /* Roboto_Condensed-ExtraLight.ttf in Resources */,
 				84D054892F19079A00568894 /* Roboto_SemiCondensed-Black.ttf in Resources */,
+				846607E62F45785400F1E783 /* MealPlanerDissCollectionCell.xib in Resources */,
+				84650BD52F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.xib in Resources */,
 				84D0547E2F19079A00568894 /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */,
 				84D054872F19079A00568894 /* Roboto_SemiCondensed-Thin.ttf in Resources */,
 				84D0E35A2F31D5EB00578C2C /* HoomeVCSecondTBLCell.xib in Resources */,
@@ -1172,6 +1328,7 @@
 				84594A592F3600C2003BF3C2 /* marketTblSecondCell.xib in Resources */,
 				84D054A22F19079A00568894 /* Roboto-BlackItalic.ttf in Resources */,
 				84D054932F19079A00568894 /* Roboto_SemiCondensed-Italic.ttf in Resources */,
+				84650BC22F42E2CE00F09E50 /* DashbordSecondTBLCell.xib in Resources */,
 				84D0549E2F19079A00568894 /* Roboto-LightItalic.ttf in Resources */,
 				84D054772F19079A00568894 /* Roboto-Light.ttf in Resources */,
 				847A3D1D2F3490EC003FDECC /* HomeJobCollectionViewCell.xib in Resources */,
@@ -1184,6 +1341,7 @@
 				8456F8B02F19121E00E6E98A /* Poppins-ExtraBoldItalic.ttf in Resources */,
 				84D054942F19079A00568894 /* Roboto_Condensed-BoldItalic.ttf in Resources */,
 				84D054992F19079A00568894 /* Roboto-BoldItalic.ttf in Resources */,
+				8409D1822F40619800BD21F1 /* TrendingThisWeekTBLCell.xib in Resources */,
 				84FA16F72F1774DB00CFA550 /* Main.storyboard in Resources */,
 				84D054922F19079A00568894 /* Roboto_Condensed-Medium.ttf in Resources */,
 				8456F8B42F19121E00E6E98A /* Poppins-Regular.ttf in Resources */,
@@ -1210,6 +1368,7 @@
 				84D0549D2F19079A00568894 /* Roboto-ExtraBold.ttf in Resources */,
 				8456F8AF2F19121E00E6E98A /* Poppins-SemiBoldItalic.ttf in Resources */,
 				84D054902F19079A00568894 /* Roboto_Condensed-Regular.ttf in Resources */,
+				84650BBD2F42D69500F09E50 /* DashbordFirstCollectionCell.xib in Resources */,
 				84D054782F19079A00568894 /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */,
 				8456F8B62F19121E00E6E98A /* Poppins-Bold.ttf in Resources */,
 				8456F8AB2F19121E00E6E98A /* Poppins-ExtraLightItalic.ttf in Resources */,
@@ -1243,6 +1402,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				842BE8F52F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.swift in Sources */,
+				84650BBC2F42D69500F09E50 /* DashbordFirstCollectionCell.swift in Sources */,
 				8415E2872F35DA2600ECF2A7 /* MarketFirstCell.swift in Sources */,
 				84895BB02F29ECC800242FC3 /* UserData.swift in Sources */,
 				84FA16F42F1774DB00CFA550 /* ViewController.swift in Sources */,
@@ -1253,11 +1413,17 @@
 				845FAA212F3F168900CF0913 /* SaifCanMackCollectionCell.swift in Sources */,
 				84639F4E2F30D0E9008F2C9C /* CollectionViewCell.swift in Sources */,
 				8462025A2F3DF88600CB3A53 /* GetJobTBLCell.swift in Sources */,
+				84650BDF2F43206600F09E50 /* CategoriExtention.swift in Sources */,
 				846202552F3DF4E500CB3A53 /* MealPlanerVC.swift in Sources */,
 				84FA16F02F1774DB00CFA550 /* AppDelegate.swift in Sources */,
 				8456F8922F190F8900E6E98A /* ForgotPasswordVC.swift in Sources */,
 				846072972F17855A00E2BF87 /* LoginVC.swift in Sources */,
+				84650BCB2F42E47000F09E50 /* DashbordSecondCellectionCell.swift in Sources */,
+				840E4B5E2F44413100E5D706 /* TrendingProduct.swift in Sources */,
+				840E4B602F44456C00E5D706 /* TrendingProductExtention.swift in Sources */,
+				84650BD92F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.swift in Sources */,
 				849188EC2F30801500D921AD /* ECommerceTBC.swift in Sources */,
+				846607E52F45785400F1E783 /* MealPlanerDissCollectionCell.swift in Sources */,
 				84B247B62F3DB8320058C8AF /* AchievementsTBLCell.swift in Sources */,
 				845AD8BD2F28B68F000457FB /* LoginVCExtension.swift in Sources */,
 				845DF63E2F3DBFCE00BBC4D3 /* MemberShipTBLCell.swift in Sources */,
@@ -1269,12 +1435,17 @@
 				845D1A662F34C146008D4DF8 /* HomeDinnerCell.swift in Sources */,
 				8415E2842F35CBFF00ECF2A7 /* MarketPlanerVC.swift in Sources */,
 				84FA16F22F1774DB00CFA550 /* SceneDelegate.swift in Sources */,
+				84650BCF2F42EDD500F09E50 /* DashbordLearninTBLCell.swift in Sources */,
 				84B247B12F3DB1960058C8AF /* WeekalychalagesTblCell.swift in Sources */,
 				84639F462F30C5F8008F2C9C /* HomeVC.swift in Sources */,
+				8409D1812F40619800BD21F1 /* TrendingThisWeekTBLCell.swift in Sources */,
+				84650BDD2F431C3C00F09E50 /* ProductCategories.swift in Sources */,
 				84D0E35E2F31DB1100578C2C /* SecondCollectionViewCell.swift in Sources */,
 				845AD8AE2F28B60F000457FB /* ApiCall.swift in Sources */,
+				84650BD42F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.swift in Sources */,
 				845AD8B12F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */,
 				84D0E3592F31D5EB00578C2C /* HoomeVCSecondTBLCell.swift in Sources */,
+				84650BC12F42E2CE00F09E50 /* DashbordSecondTBLCell.swift in Sources */,
 				845DF6432F3DCB6800BBC4D3 /* LearderBordTBLCell.swift in Sources */,
 				84594A582F3600C2003BF3C2 /* marketTblSecondCell.swift in Sources */,
 				845D1A612F34BB63008D4DF8 /* HomeJobFooterCell.swift in Sources */,
@@ -1287,6 +1458,7 @@
 				845AD8AB2F28B60F000457FB /* ApiCall+Helper.swift in Sources */,
 				842BE8FF2F3F52B9002D7E8D /* SaifProfileCollectionCell.swift in Sources */,
 				845DF6482F3DCD3800BBC4D3 /* LeaderHeaderTBLCell.swift in Sources */,
+				8409D17C2F4051C300BD21F1 /* DiscoverTBLCell.swift in Sources */,
 				845AD8B42F28B60F000457FB /* NetworkReachability.swift in Sources */,
 				846202532F3DF4C700CB3A53 /* LMSVC.swift in Sources */,
 				84D0E3632F3218C400578C2C /* HomeHeaderCell.swift in Sources */,
@@ -1652,6 +1824,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		840E4B5A2F44327800E5D706 /* XCRemoteSwiftPackageReference "AlamofireImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/AlamofireImage";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.3.0;
+			};
+		};
 		84895BAA2F29E0A200242FC3 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
@@ -1663,6 +1843,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		840E4B5B2F44327800E5D706 /* AlamofireImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 840E4B5A2F44327800E5D706 /* XCRemoteSwiftPackageReference "AlamofireImage" */;
+			productName = AlamofireImage;
+		};
 		84895BAB2F29E0A200242FC3 /* Alamofire */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 84895BAA2F29E0A200242FC3 /* XCRemoteSwiftPackageReference "Alamofire" */;

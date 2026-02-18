@@ -9,6 +9,8 @@ import UIKit
 
 class LMSHeaderTBLCell: UITableViewCell {
 
+    @IBOutlet var btn: UIButton!
+    @IBOutlet var lbl: UILabel!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

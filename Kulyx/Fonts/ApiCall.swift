@@ -31,6 +31,8 @@ final class APICall {
     
     public enum SubUrl: String {
         case login                 = "auth/login"
+        case categori              = "categories"
+        case trendingProduct       = "products/trending"
     }
     
     struct ErrorMessageModel: Codable {

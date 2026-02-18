@@ -20,20 +20,24 @@
                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="xuW-Iv-yaV">
                         <rect key="frame" x="15" y="10" width="290" height="40"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Wsi-Nb-hOy">
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="roW-G1-XmY">
                                 <rect key="frame" x="0.0" y="0.0" width="290" height="40"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <nil key="textColor"/>
-                                <nil key="highlightedColor"/>
-                            </label>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="WCw-hT-g9H">
+                                    <size key="itemSize" width="176" height="40"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                            </collectionView>
                         </subviews>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstAttribute="bottom" secondItem="Wsi-Nb-hOy" secondAttribute="bottom" id="HjN-V2-vZz"/>
-                            <constraint firstItem="Wsi-Nb-hOy" firstAttribute="top" secondItem="xuW-Iv-yaV" secondAttribute="top" id="XDe-Ku-KQK"/>
-                            <constraint firstItem="Wsi-Nb-hOy" firstAttribute="leading" secondItem="xuW-Iv-yaV" secondAttribute="leading" id="cQW-HI-3we"/>
-                            <constraint firstAttribute="trailing" secondItem="Wsi-Nb-hOy" secondAttribute="trailing" id="sis-KA-L27"/>
+                            <constraint firstItem="roW-G1-XmY" firstAttribute="leading" secondItem="xuW-Iv-yaV" secondAttribute="leading" id="Ef4-XH-zbB"/>
+                            <constraint firstItem="roW-G1-XmY" firstAttribute="top" secondItem="xuW-Iv-yaV" secondAttribute="top" id="cAa-bw-spk"/>
+                            <constraint firstAttribute="bottom" secondItem="roW-G1-XmY" secondAttribute="bottom" id="fIQ-N1-L45"/>
                             <constraint firstAttribute="height" constant="40" id="w7m-Ny-kGG"/>
+                            <constraint firstAttribute="trailing" secondItem="roW-G1-XmY" secondAttribute="trailing" id="xyd-i8-IOY"/>
                         </constraints>
                     </view>
                 </subviews>
@@ -45,6 +49,9 @@
                 </constraints>
             </tableViewCellContentView>
             <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="MealplanerFirstCollView" destination="roW-G1-XmY" id="xIG-JY-and"/>
+            </connections>
             <point key="canvasLocation" x="68.702290076335871" y="25"/>
         </tableViewCell>
     </objects>

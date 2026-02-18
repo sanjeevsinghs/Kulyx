@@ -12,13 +12,13 @@
 					<key>EndingColumnNumber</key>
 					<string>0</string>
 					<key>EndingLineNumber</key>
-					<string>33</string>
+					<string>36</string>
 					<key>StartingColumnNumber</key>
 					<string>0</string>
 					<key>StartingLineNumber</key>
-					<string>33</string>
+					<string>35</string>
 					<key>Timestamp</key>
-					<string>791193102.49547</string>
+					<string>793003059.616643</string>
 				</dict>
 				<key>rebasable-url</key>
 				<dict>
@@ -34,15 +34,16 @@
 			<key>text-context</key>
 			<dict>
 				<key>focused</key>
-				<string></string>
+				<string>    }
+</string>
 				<key>leading</key>
-				<string>    public enum SubUrl: String {
-        case login                 = "auth/login"
+				<string>        case categori              = "categories"
+        case trendingProduct       = "products/trending"
 </string>
 				<key>trailing</key>
-				<string>    }
-    
+				<string>    
     struct ErrorMessageModel: Codable {
+        let detail: String?
 </string>
 			</dict>
 			<key>type</key>
