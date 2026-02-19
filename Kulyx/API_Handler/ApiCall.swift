@@ -33,7 +33,9 @@ final class APICall {
         case login                 = "auth/login"
         case categori              = "categories"
         case trendingProduct       = "products/trending"
-        case addWishList           = "wishlist/add"
+        case addInWishList         = "wishlist/add"
+        case deletFromWishList     = "wishlist/remove"
+        //"/wishlist/remove/6932a70f5fe19bf71a05da88/698c12184df3be4188dd483b"
     }
     
     struct ErrorMessageModel: Codable {

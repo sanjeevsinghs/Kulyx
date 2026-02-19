@@ -578,31 +578,46 @@ extension MealPlanerVC: UITableViewDataSource, UITableViewDelegate, UICollection
 
             // BUTTON CLICK
             cell.favButtonTapped = { [weak self] in
-
+                
                 guard let self = self else { return }
-
+                
                 guard let userId = UserTempData.returnValue(.userUniqueId) as? String else {
+                    print("User not logged in")
                     return
                 }
-
+                
                 let productId = product.id
-
-                // UPDATE MODEL FIRST
+                
+                let isCurrentlyWished = self.trendingProducts[indexPath.row].isWished
+                
+                
+                if isCurrentlyWished {
+                    
+                    // ✅ DELETE API CALL
+                    self.deletWishListAPI(
+                        userId: userId,
+                        productId: productId
+                    )
+                    
+                } else {
+                    
+                    // ✅ ADD API CALL
+                    self.wishListAddAPI(
+                        userId: userId,
+                        productId: productId
+                    )
+                }
+                print(productId)
+                
+                
+                // ✅ UPDATE MODEL
                 self.trendingProducts[indexPath.row].isWished.toggle()
-
-                // UPDATE ONLY THIS ITEM
-//                collectionView.reloadItems(at: [indexPath])
-
-                // CALL API
-                self.wishListAddAPI(userId: userId, productId: productId)
-
-                // OPTIONAL REFRESH FROM SERVER
-//                DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
-//
-//                    self.trendingProductAPICall()
-
-//                }
+                
+                
+                // ✅ UPDATE UI
+                collectionView.reloadItems(at: [indexPath])
             }
+
 
             return cell
 

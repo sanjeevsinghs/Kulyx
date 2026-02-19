@@ -254,61 +254,120 @@ extension APICall {
     
     
     
-    class func deleteAPI<T: Decodable>(apiType: HttpRequestType = .GET,
-                                       endPoint: SubUrl,
-                                       strID: String = "",
-                                       jsonString: [String: String],
-                                       forceDecoding: Bool = true,
-                                       decodableObj: T.Type,
-                                       token:String?,
-                                       complection: @escaping((ResultAPI<T?>)->())) {
+//    class func deleteAPI<T: Decodable>(apiType: HttpRequestType = .GET,
+//                                       endPoint: SubUrl,
+//                                       strID: String = "",
+//                                       jsonString: [String: String],
+//                                       forceDecoding: Bool = true,
+//                                       decodableObj: T.Type,
+//                                       token:String?,
+//                                       complection: @escaping((ResultAPI<T?>)->())) {
+//        guard isNetworkAvailable else {
+//            complection(.CustomError(strNoNetwork_Err))
+//            return
+//        }
+//        
+//        // Get Final URL
+//        var finalURL = APICall.MainBaseURL + endPoint.rawValue
+//        
+//        if !strID.isEmpty {
+//            finalURL = APICall.MainBaseURL + endPoint.rawValue + strID + "/"
+//        }
+//        
+//        let manager = AF
+////        let manager = Alamofire.SessionManager.default
+//        manager.session.configuration.timeoutIntervalForRequest = timeOutInterval
+//        var tokenHeader :[String: String] = [:]
+//        if let Token = token {
+//            tokenHeader = ["token": Token, "accept": "application/json", "Content-Type": "application/x-www-form-urlencoded"]
+//        }
+//        let header = HTTPHeaders(tokenHeader)
+//      //  let headers = ["token": token, "accept": "application/json"]
+//        manager.request(finalURL, method: .delete, parameters: jsonString, headers: header).responseJSON { response in
+//        
+//        
+//
+////            manager.request(finalURL, method: .delete, parameters: jsonString,headers: header).responseJSON { response in
+//            switch response.result {
+//            case .success:
+//                do {
+//                    let jsonData = try? JSONSerialization.data(withJSONObject:response.result)
+//                    let response = try JSONDecoder().decode(decodableObj.self, from: jsonData!)
+//                    complection(.Success(response, jsonData ?? Data()))
+//                    //                                let respons = try JSONDecoder().decode(decodableObj.self, from: res)
+//                }
+//                catch let decodingError {
+//                    complection(.CustomError(decodingError.localizedDescription))
+//                    
+//                }
+//            case .failure(let error):
+//                complection(.CustomError(error.localizedDescription))
+//            }
+//         
+//    }
+//    }
+    
+      
+    
+    
+    
+    
+    class func deleteAPI<T: Decodable>(
+        apiType: HttpRequestType = .DELETE,
+        endPoint: SubUrl,
+        strID: String = "",
+        jsonString: [String: String]? = nil,
+        forceDecoding: Bool = true,
+        decodableObj: T.Type,
+        token:String?,
+        complection: @escaping((ResultAPI<T?>)->())
+    ) {
+        
         guard isNetworkAvailable else {
             complection(.CustomError(strNoNetwork_Err))
             return
         }
         
-        // Get Final URL
         var finalURL = APICall.MainBaseURL + endPoint.rawValue
         
         if !strID.isEmpty {
-            finalURL = APICall.MainBaseURL + endPoint.rawValue + strID + "/"
+            finalURL += strID
         }
         
-        let manager = AF
-//        let manager = Alamofire.SessionManager.default
-        manager.session.configuration.timeoutIntervalForRequest = timeOutInterval
         var tokenHeader :[String: String] = [:]
-        if let Token = token {
-            tokenHeader = ["token": Token, "accept": "application/json", "Content-Type": "application/x-www-form-urlencoded"]
+        if let Token = UserTempData.returnValue(.UserAccessToken) {
+            tokenHeader = ["Accept" : "application/json",
+                           "Authorization": "Bearer " + "\(Token)"
+                          ]
         }
-//        let headers = ["token": token, "accept": "application/json"]
-//        manager.request(finalURL, method: .delete, parameters: jsonString, headers: tokenHeader).responseJSON { response in
         
         let header = HTTPHeaders(tokenHeader)
-
-            manager.request(finalURL, method: .delete, parameters: jsonString,headers: header).responseJSON { response in
+        
+        let manager = AF
+        
+        manager.request(
+            finalURL,
+            method: .delete,
+            parameters: jsonString,
+            encoding: JSONEncoding.default,
+            headers: header
+        )
+        .validate()
+        .responseDecodable(of: decodableObj.self) { response in
+            
             switch response.result {
-            case .success:
-                do {
-                    let jsonData = try? JSONSerialization.data(withJSONObject:response.result)
-                    let response = try JSONDecoder().decode(decodableObj.self, from: jsonData!)
-                    complection(.Success(response, jsonData ?? Data()))
-                    //                                let respons = try JSONDecoder().decode(decodableObj.self, from: res)
-                }
-                catch let decodingError {
-                    complection(.CustomError(decodingError.localizedDescription))
-                    
-                }
+                
+            case .success(let decodedObject):
+                
+                complection(.Success(decodedObject, response.data ?? Data()))
+                
             case .failure(let error):
+                
                 complection(.CustomError(error.localizedDescription))
             }
-         
+        }
     }
-    }
-    
-      
-    
-   
+
     
 //    
 //    class func PostAPIWithImage <T: Decodable> (apiType: HttpRequestType = .POST,

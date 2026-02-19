@@ -23,7 +23,7 @@ struct WishListRequest: Codable {
     
     static func wishListAddCall(param :[String: Any],_ completion : ((Result<WishListRequest>)->Void)?) {
        
-        APICall.PostAPI(apiType: .POST, endPoint: .addWishList, strID: "", jsonString: param, forceDecoding: true, decodableObj: WishListRequest.self, complection: {
+        APICall.PostAPI(apiType: .POST, endPoint: .addInWishList, strID: "", jsonString: param, forceDecoding: true, decodableObj: WishListRequest.self, complection: {
             (res) in
             switch res {
             case .Success(let res, _):

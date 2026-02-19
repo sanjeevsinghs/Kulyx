@@ -82,8 +82,9 @@ extension MealPlanerVC{
     
     func wishListAddAPI(userId:String,productId:String) {
         
-        let params = [ "userId" : userId,
-                      "productId" : productId
+        let params = [ 
+                        "userId" : userId,
+                        "productId" : productId
         ]
         WishListRequest.wishListAddCall(param:params,{
             (responce) in
@@ -91,11 +92,11 @@ extension MealPlanerVC{
             case .Success(let res):
                 if res.success == true{
 //                    self.addFav = res.data.WishListAdd
-                    print("api run success")
+                    print("wish list add api run success")
                     print(res.message)
                     
                 }else {
-                    print("api not run success")
+                    print(" wish list add api not run success")
                 }
             case .CustomError(let error):
                 print(error)
@@ -103,5 +104,25 @@ extension MealPlanerVC{
         })
     }
     
+    func deletWishListAPI(userId:String,productId:String){
+//        let params = [
+//                        "userId" : userId,
+//                        "productId" : productId
+//        ]
+        DeletWishListRequest.DeletWishListCall(userId: userId,productId:productId , {
+            (responce) in
+            switch responce {
+            case .Success(let res):
+                if res.success == true{
+                    print("wish list delet api run success")
+                    print(res.message)
+                }else{
+                    print(" wish list delet api not run success")
+                }
+            case .CustomError(let error):
+                print(error)
+            }
+        })
+    }
 
 }
