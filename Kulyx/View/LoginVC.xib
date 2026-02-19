@@ -8,6 +8,14 @@
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
+    <customFonts key="customFonts">
+        <array key="Forum-Regular.otf">
+            <string>Forum</string>
+        </array>
+        <array key="Roboto-Medium.ttf">
+            <string>Roboto-Medium</string>
+        </array>
+    </customFonts>
     <objects>
         <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="LoginVC" customModule="Kulyx" customModuleProvider="target">
             <connections>
@@ -200,7 +208,7 @@
                                     </userDefinedRuntimeAttributes>
                                 </button>
                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Remember me" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QZx-uV-erR">
-                                    <rect key="frame" x="30" y="1.6666666666666288" width="99" height="21"/>
+                                    <rect key="frame" x="29.999999999999993" y="1.6666666666666288" width="98.333333333333314" height="21"/>
                                     <constraints>
                                         <constraint firstAttribute="height" constant="21" id="ieq-5S-xi9"/>
                                     </constraints>
@@ -276,7 +284,7 @@
                                         <action selector="loginBtnClick:" destination="-1" eventType="touchUpInside" id="bR0-I9-mnL"/>
                                     </connections>
                                 </button>
-                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zQX-FU-7YT">
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ERGJHFGO" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zQX-FU-7YT">
                                     <rect key="frame" x="0.0" y="64" width="340" height="21"/>
                                     <constraints>
                                         <constraint firstAttribute="height" constant="21" id="0zd-8V-5gc"/>

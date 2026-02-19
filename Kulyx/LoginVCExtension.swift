@@ -26,6 +26,11 @@ extension LoginVC{
                                     UserTempData.saveData(.UserAccessToken, token)
                                     print("Access token saved: \(token)")
                                 }
+                    // ✅ Save User ID
+                            if let userId = res.data?.user?.id {
+                                UserTempData.saveData(.userUniqueId, userId)
+                                print("User ID saved:", userId)
+                            }
 
                     
                     let storyboard = UIStoryboard(name: "Main", bundle: nil)

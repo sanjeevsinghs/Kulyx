@@ -32,13 +32,32 @@
                                             </userDefinedRuntimeAttribute>
                                         </userDefinedRuntimeAttributes>
                                     </imageView>
-                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="LikeHeart" translatesAutoresizingMaskIntoConstraints="NO" id="dTr-UA-POh">
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IEH-pm-Er2">
                                         <rect key="frame" x="118" y="8" width="25" height="25"/>
+                                        <color key="backgroundColor" systemColor="placeholderTextColor"/>
                                         <constraints>
-                                            <constraint firstAttribute="width" constant="25" id="0QN-7s-YBR"/>
-                                            <constraint firstAttribute="height" constant="25" id="NKz-d8-sfh"/>
+                                            <constraint firstAttribute="width" constant="25" id="CkF-c0-bF6"/>
+                                            <constraint firstAttribute="height" constant="25" id="R2A-yB-d2I"/>
                                         </constraints>
-                                    </imageView>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="heart.fill" catalog="system">
+                                            <color key="baseForegroundColor" name="orangeColorDark"/>
+                                        </buttonConfiguration>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                                <real key="value" value="1"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                                <color key="value" systemColor="systemGray2Color"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornorRadious">
+                                                <real key="value" value="8"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="favaddAction:" destination="gTV-IL-0wX" eventType="touchUpInside" id="tu9-UP-i5h"/>
+                                        </connections>
+                                    </button>
                                     <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8CR-gh-yLS">
                                         <rect key="frame" x="0.0" y="8" width="43" height="21"/>
                                         <subviews>
@@ -63,14 +82,14 @@
                                 </subviews>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <constraints>
-                                    <constraint firstItem="dTr-UA-POh" firstAttribute="top" secondItem="DMJ-Br-bb2" secondAttribute="top" constant="8" id="CYK-Vb-veR"/>
-                                    <constraint firstAttribute="trailing" secondItem="dTr-UA-POh" secondAttribute="trailing" constant="12" id="Egz-LQ-ge9"/>
                                     <constraint firstItem="AGH-OD-p2g" firstAttribute="leading" secondItem="DMJ-Br-bb2" secondAttribute="leading" id="NBM-1k-4jX"/>
                                     <constraint firstItem="8CR-gh-yLS" firstAttribute="leading" secondItem="DMJ-Br-bb2" secondAttribute="leading" id="NOP-BC-HKk"/>
+                                    <constraint firstItem="IEH-pm-Er2" firstAttribute="top" secondItem="DMJ-Br-bb2" secondAttribute="top" constant="8" id="TZe-iK-9nt"/>
                                     <constraint firstAttribute="trailing" secondItem="AGH-OD-p2g" secondAttribute="trailing" id="Wey-4O-uf1"/>
                                     <constraint firstItem="8CR-gh-yLS" firstAttribute="top" secondItem="DMJ-Br-bb2" secondAttribute="top" constant="8" id="bY3-rQ-dG7"/>
                                     <constraint firstItem="AGH-OD-p2g" firstAttribute="top" secondItem="DMJ-Br-bb2" secondAttribute="top" id="lhW-cD-OpD"/>
                                     <constraint firstAttribute="bottom" secondItem="AGH-OD-p2g" secondAttribute="bottom" id="sbu-i7-cdI"/>
+                                    <constraint firstAttribute="trailing" secondItem="IEH-pm-Er2" secondAttribute="trailing" constant="12" id="wMc-x7-Xli"/>
                                 </constraints>
                             </view>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="IKP-nX-eSS">
@@ -259,12 +278,12 @@
             <size key="customSize" width="212" height="286"/>
             <connections>
                 <outlet property="Fivestar" destination="Cuf-zg-yFu" id="Cn7-eK-KQQ"/>
+                <outlet property="addFavBtnClick" destination="IEH-pm-Er2" id="FCp-Ol-gnO"/>
                 <outlet property="brandname" destination="BWc-az-AMO" id="jTh-m0-NHw"/>
                 <outlet property="categoryName" destination="U1P-en-iqN" id="lyt-b6-uG5"/>
                 <outlet property="discontNewBGView" destination="8CR-gh-yLS" id="y9O-XH-nYT"/>
                 <outlet property="fistStar" destination="wjZ-Gc-rjf" id="qqt-qg-j0N"/>
                 <outlet property="fourthStar" destination="IiX-Hk-kle" id="uvm-1D-s2G"/>
-                <outlet property="likeImg" destination="dTr-UA-POh" id="8dL-eC-sdd"/>
                 <outlet property="mrp" destination="LK7-Vf-NmJ" id="gxG-RT-lYe"/>
                 <outlet property="newDicountLbl" destination="G1g-K2-mcj" id="sEk-kX-iu1"/>
                 <outlet property="price" destination="PjE-hY-cPd" id="gV1-hG-VZG"/>
@@ -278,19 +297,25 @@
         </collectionViewCell>
     </objects>
     <resources>
-        <image name="LikeHeart" width="28" height="28"/>
         <image name="collectionImg" width="230" height="150"/>
+        <image name="heart.fill" catalog="system" width="128" height="107"/>
         <image name="shoppingbag" width="18" height="18"/>
         <image name="star.fill" catalog="system" width="128" height="116"/>
         <image name="starFill" width="13.666666984558105" height="12"/>
         <namedColor name="orangeColorDark">
             <color red="0.92549019607843142" green="0.33725490196078434" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>
+        <systemColor name="placeholderTextColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.29803921568627451" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
         <systemColor name="secondaryLabelColor">
-            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray2Color">
+            <color red="0.68235294117647061" green="0.68235294117647061" blue="0.69803921568627447" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="systemYellowColor">
             <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>

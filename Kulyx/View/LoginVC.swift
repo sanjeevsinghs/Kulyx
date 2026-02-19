@@ -34,8 +34,6 @@ class LoginVC: UIViewController {
         
         setupSignUpLabel()
         
-        
-        
     }
     
         func setupSignUpLabel() {
@@ -51,7 +49,7 @@ class LoginVC: UIViewController {
             let signUpRange = (text as NSString).range(of: "Sign up")
             attributedString.addAttribute(
                 .foregroundColor,
-                value: UIColor.orangeColorLight,
+                value: UIColor.orangeColorDark,
                 range: signUpRange
             )
 

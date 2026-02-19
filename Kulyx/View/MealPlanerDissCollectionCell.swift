@@ -8,6 +8,7 @@
 import UIKit
 
 class MealPlanerDissCollectionCell: UICollectionViewCell {
+    @IBOutlet var addFavBtnClick: UIButton!
     @IBOutlet var likeImg: UIImageView!
     @IBOutlet var newDicountLbl: UILabel!
     
@@ -24,6 +25,10 @@ class MealPlanerDissCollectionCell: UICollectionViewCell {
     @IBOutlet var sholdnitsAndDisscounts: UILabel!
     @IBOutlet var categoryName: UILabel!
     @IBOutlet var primeryImageView: UIImageView!
+    
+    var favButtonTapped: (() -> Void)?
+    
+    
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
@@ -34,5 +39,10 @@ class MealPlanerDissCollectionCell: UICollectionViewCell {
             .layerMaxXMinYCorner
         ]
     }
-
+    @IBAction func favaddAction(_ sender: Any) {
+        
+        favButtonTapped?()
+        
+    }
+    
 }

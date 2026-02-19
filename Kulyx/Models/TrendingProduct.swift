@@ -67,7 +67,7 @@ struct Product: Codable {
     let category: Category1
     let sellerID: String?
     let sellerName: String?
-    let isWished: Bool
+    var isWished: Bool
     let totalStockCount: Int?
     let outOfStockVariantCount, lowStockVariantCount, unitSoldCount: Int
     let defaultVariant: DefaultVariant?
