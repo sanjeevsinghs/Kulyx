@@ -13,11 +13,11 @@ class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        let vc = storyboard?.instantiateViewController(identifier: "ECommerceTBC") as! ECommerceTBC
-        navigationController?.pushViewController(vc, animated: true)
-        
-//        let vc = LoginVC(nibName: "LoginVC", bundle: nil)
+//        let vc = storyboard?.instantiateViewController(identifier: "ECommerceTBC") as! ECommerceTBC
 //        navigationController?.pushViewController(vc, animated: true)
+        
+        let vc = LoginVC(nibName: "LoginVC", bundle: nil)
+        navigationController?.pushViewController(vc, animated: true)
 //        let vc = ECommerceMainPage(nibName: "ECommerceMainPage", bundle: nil)
 //        navigationController?.pushViewController(vc, animated: true)
         

@@ -100,6 +100,7 @@
 		84639F4A2F30CBC4008F2C9C /* HomeVCCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84639F482F30CBC4008F2C9C /* HomeVCCollectionCell.xib */; };
 		84639F4E2F30D0E9008F2C9C /* CollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84639F4C2F30D0E9008F2C9C /* CollectionViewCell.swift */; };
 		84639F4F2F30D0E9008F2C9C /* CollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84639F4D2F30D0E9008F2C9C /* CollectionViewCell.xib */; };
+		8463B7CA2F45E71D00AE0509 /* WishListAdd.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8463B7C92F45E71D00AE0509 /* WishListAdd.swift */; };
 		84650BBC2F42D69500F09E50 /* DashbordFirstCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BBA2F42D69500F09E50 /* DashbordFirstCollectionCell.swift */; };
 		84650BBD2F42D69500F09E50 /* DashbordFirstCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84650BBB2F42D69500F09E50 /* DashbordFirstCollectionCell.xib */; };
 		84650BC12F42E2CE00F09E50 /* DashbordSecondTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84650BBF2F42E2CE00F09E50 /* DashbordSecondTBLCell.swift */; };
@@ -311,6 +312,7 @@
 		84639F482F30CBC4008F2C9C /* HomeVCCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = HomeVCCollectionCell.xib; sourceTree = "<group>"; };
 		84639F4C2F30D0E9008F2C9C /* CollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViewCell.swift; sourceTree = "<group>"; };
 		84639F4D2F30D0E9008F2C9C /* CollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CollectionViewCell.xib; sourceTree = "<group>"; };
+		8463B7C92F45E71D00AE0509 /* WishListAdd.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishListAdd.swift; sourceTree = "<group>"; };
 		84650BBA2F42D69500F09E50 /* DashbordFirstCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashbordFirstCollectionCell.swift; sourceTree = "<group>"; };
 		84650BBB2F42D69500F09E50 /* DashbordFirstCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DashbordFirstCollectionCell.xib; sourceTree = "<group>"; };
 		84650BBF2F42E2CE00F09E50 /* DashbordSecondTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashbordSecondTBLCell.swift; sourceTree = "<group>"; };
@@ -727,6 +729,7 @@
 				845AD8B72F28B63A000457FB /* LoginDataModel.swift */,
 				84650BDC2F431C3C00F09E50 /* ProductCategories.swift */,
 				840E4B5D2F44413100E5D706 /* TrendingProduct.swift */,
+				8463B7C92F45E71D00AE0509 /* WishListAdd.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -1405,6 +1408,7 @@
 				84650BBC2F42D69500F09E50 /* DashbordFirstCollectionCell.swift in Sources */,
 				8415E2872F35DA2600ECF2A7 /* MarketFirstCell.swift in Sources */,
 				84895BB02F29ECC800242FC3 /* UserData.swift in Sources */,
+				8463B7CA2F45E71D00AE0509 /* WishListAdd.swift in Sources */,
 				84FA16F42F1774DB00CFA550 /* ViewController.swift in Sources */,
 				846644DC2F3EDE3F00AF500F /* MealPlanerTypeTBLCell.swift in Sources */,
 				8415E28C2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.swift in Sources */,

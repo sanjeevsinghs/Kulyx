@@ -22,6 +22,12 @@ extension LoginVC{
                 if res.success == true{
                     print("api run success")
                     
+                                if let token = res.data?.accessToken {
+                                    UserTempData.saveData(.UserAccessToken, token)
+                                    print("Access token saved: \(token)")
+                                }
+
+                    
                     let storyboard = UIStoryboard(name: "Main", bundle: nil)
                         let tabBarVC = storyboard.instantiateViewController(
                             withIdentifier: "ECommerceTBC"

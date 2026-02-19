@@ -88,7 +88,7 @@ extension APICall {
                     case .success(let data):
                 do{
                     let jsonResponce = try JSONDecoder().decode(T.self, from: data)
-                    print(jsonResponce)
+//                    print(jsonResponce)
                     complection(.Success(jsonResponce, data))
                 }catch{
                     complection(.CustomError(error.localizedDescription))
