@@ -67,7 +67,7 @@ extension MealPlanerVC{
                                         self.mealPlanerTBL.reloadData()
 
                                         // OR reload only category section (BEST)
-                                        self.mealPlanerTBL.reloadSections(IndexSet(integer: 2), with: .automatic)
+                                        self.mealPlanerTBL.reloadSections(IndexSet(integer: 3), with: .automatic)
                                     }
                 }else {
                     print("api not run success")
