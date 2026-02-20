@@ -35,6 +35,7 @@ final class APICall {
         case trendingProduct       = "products/trending"
         case addInWishList         = "wishlist/add"
         case deletFromWishList     = "wishlist/remove"
+        case signUp                = "auth/signup"
         //"/wishlist/remove/6932a70f5fe19bf71a05da88/698c12184df3be4188dd483b"
     }
     

@@ -48,6 +48,20 @@
 		8456F8B92F19121E00E6E98A /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8456F8A62F19121E00E6E98A /* Poppins-SemiBold.ttf */; };
 		8456F8BA2F19121E00E6E98A /* Poppins-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8456F8A72F19121E00E6E98A /* Poppins-Italic.ttf */; };
 		8456F8BB2F19121E00E6E98A /* Poppins-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8456F8A82F19121E00E6E98A /* Poppins-MediumItalic.ttf */; };
+		8459485E2F4838C800DB9363 /* SignUpVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8459485C2F4838C800DB9363 /* SignUpVC.swift */; };
+		8459485F2F4838C800DB9363 /* SignUpVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8459485D2F4838C800DB9363 /* SignUpVC.xib */; };
+		845948622F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845948602F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.swift */; };
+		845948632F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 845948612F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.xib */; };
+		845948672F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845948652F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.swift */; };
+		845948682F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 845948662F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.xib */; };
+		8459486C2F48410F00DB9363 /* PassTxtBoxTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8459486A2F48410F00DB9363 /* PassTxtBoxTBLCell.swift */; };
+		8459486D2F48410F00DB9363 /* PassTxtBoxTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8459486B2F48410F00DB9363 /* PassTxtBoxTBLCell.xib */; };
+		845948712F48455500DB9363 /* TermsConditionTBLlCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8459486F2F48455500DB9363 /* TermsConditionTBLlCell.swift */; };
+		845948722F48455500DB9363 /* TermsConditionTBLlCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 845948702F48455500DB9363 /* TermsConditionTBLlCell.xib */; };
+		845948762F484BE900DB9363 /* ButtonTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845948742F484BE900DB9363 /* ButtonTBLCell.swift */; };
+		845948772F484BE900DB9363 /* ButtonTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 845948752F484BE900DB9363 /* ButtonTBLCell.xib */; };
+		8459487B2F484F6400DB9363 /* LoginSignUPageBtnCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845948792F484F6400DB9363 /* LoginSignUPageBtnCell.swift */; };
+		8459487C2F484F6400DB9363 /* LoginSignUPageBtnCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8459487A2F484F6400DB9363 /* LoginSignUPageBtnCell.xib */; };
 		84594A582F3600C2003BF3C2 /* marketTblSecondCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84594A562F3600C2003BF3C2 /* marketTblSecondCell.swift */; };
 		84594A592F3600C2003BF3C2 /* marketTblSecondCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84594A572F3600C2003BF3C2 /* marketTblSecondCell.xib */; };
 		84594A5C2F36169B003BF3C2 /* CirclarProgresBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84594A5B2F36169B003BF3C2 /* CirclarProgresBar.swift */; };
@@ -132,6 +146,10 @@
 		84895BB02F29ECC800242FC3 /* UserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84895BAF2F29ECC800242FC3 /* UserData.swift */; };
 		84895BB12F29ECC800242FC3 /* UserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84895BAF2F29ECC800242FC3 /* UserData.swift */; };
 		84895BB22F29ECC800242FC3 /* UserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84895BAF2F29ECC800242FC3 /* UserData.swift */; };
+		848B8D812F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848B8D7F2F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.swift */; };
+		848B8D822F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 848B8D802F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.xib */; };
+		848B8D852F485F69007CBEE7 /* SignUp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848B8D842F485F69007CBEE7 /* SignUp.swift */; };
+		848B8D872F48604F007CBEE7 /* SignUpVCExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848B8D862F48604F007CBEE7 /* SignUpVCExtention.swift */; };
 		84914DC72F2C8C7300BC3DE1 /* OTPVerifyVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84914DC52F2C8C7300BC3DE1 /* OTPVerifyVC.swift */; };
 		84914DC82F2C8C7300BC3DE1 /* OTPVerifyVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84914DC62F2C8C7300BC3DE1 /* OTPVerifyVC.xib */; };
 		849188EC2F30801500D921AD /* ECommerceTBC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849188EA2F30801500D921AD /* ECommerceTBC.swift */; };
@@ -272,6 +290,20 @@
 		8456F8A62F19121E00E6E98A /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
 		8456F8A72F19121E00E6E98A /* Poppins-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Italic.ttf"; sourceTree = "<group>"; };
 		8456F8A82F19121E00E6E98A /* Poppins-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-MediumItalic.ttf"; sourceTree = "<group>"; };
+		8459485C2F4838C800DB9363 /* SignUpVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpVC.swift; sourceTree = "<group>"; };
+		8459485D2F4838C800DB9363 /* SignUpVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SignUpVC.xib; sourceTree = "<group>"; };
+		845948602F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginBgImgAndTypeTBlCell.swift; sourceTree = "<group>"; };
+		845948612F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LoginBgImgAndTypeTBlCell.xib; sourceTree = "<group>"; };
+		845948652F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextBoxTypeAndTxtBoxTBLCell.swift; sourceTree = "<group>"; };
+		845948662F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TextBoxTypeAndTxtBoxTBLCell.xib; sourceTree = "<group>"; };
+		8459486A2F48410F00DB9363 /* PassTxtBoxTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassTxtBoxTBLCell.swift; sourceTree = "<group>"; };
+		8459486B2F48410F00DB9363 /* PassTxtBoxTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PassTxtBoxTBLCell.xib; sourceTree = "<group>"; };
+		8459486F2F48455500DB9363 /* TermsConditionTBLlCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermsConditionTBLlCell.swift; sourceTree = "<group>"; };
+		845948702F48455500DB9363 /* TermsConditionTBLlCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TermsConditionTBLlCell.xib; sourceTree = "<group>"; };
+		845948742F484BE900DB9363 /* ButtonTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonTBLCell.swift; sourceTree = "<group>"; };
+		845948752F484BE900DB9363 /* ButtonTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ButtonTBLCell.xib; sourceTree = "<group>"; };
+		845948792F484F6400DB9363 /* LoginSignUPageBtnCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginSignUPageBtnCell.swift; sourceTree = "<group>"; };
+		8459487A2F484F6400DB9363 /* LoginSignUPageBtnCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LoginSignUPageBtnCell.xib; sourceTree = "<group>"; };
 		84594A562F3600C2003BF3C2 /* marketTblSecondCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = marketTblSecondCell.swift; sourceTree = "<group>"; };
 		84594A572F3600C2003BF3C2 /* marketTblSecondCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = marketTblSecondCell.xib; sourceTree = "<group>"; };
 		84594A5B2F36169B003BF3C2 /* CirclarProgresBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CirclarProgresBar.swift; sourceTree = "<group>"; };
@@ -340,6 +372,10 @@
 		847A3D1A2F3490EC003FDECC /* HomeJobCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeJobCollectionViewCell.swift; sourceTree = "<group>"; };
 		847A3D1B2F3490EC003FDECC /* HomeJobCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = HomeJobCollectionViewCell.xib; sourceTree = "<group>"; };
 		84895BAF2F29ECC800242FC3 /* UserData.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserData.swift; sourceTree = "<group>"; };
+		848B8D7F2F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignupAndLoginWithOtherTBLCell.swift; sourceTree = "<group>"; };
+		848B8D802F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SignupAndLoginWithOtherTBLCell.xib; sourceTree = "<group>"; };
+		848B8D842F485F69007CBEE7 /* SignUp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUp.swift; sourceTree = "<group>"; };
+		848B8D862F48604F007CBEE7 /* SignUpVCExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpVCExtention.swift; sourceTree = "<group>"; };
 		84914DC52F2C8C7300BC3DE1 /* OTPVerifyVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTPVerifyVC.swift; sourceTree = "<group>"; };
 		84914DC62F2C8C7300BC3DE1 /* OTPVerifyVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = OTPVerifyVC.xib; sourceTree = "<group>"; };
 		849188EA2F30801500D921AD /* ECommerceTBC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ECommerceTBC.swift; sourceTree = "<group>"; };
@@ -468,6 +504,7 @@
 			children = (
 				8409D17F2F40619800BD21F1 /* TrendingThisWeekTBLCell.swift */,
 				8409D1802F40619800BD21F1 /* TrendingThisWeekTBLCell.xib */,
+				846607E72F45786000F1E783 /* MealPlanerDissCollectionCell */,
 			);
 			name = TrendingThisWeekTBLCell;
 			sourceTree = "<group>";
@@ -589,6 +626,76 @@
 			path = Poppins;
 			sourceTree = "<group>";
 		};
+		8459485B2F48334B00DB9363 /* SignUpVC */ = {
+			isa = PBXGroup;
+			children = (
+				8459485C2F4838C800DB9363 /* SignUpVC.swift */,
+				8459485D2F4838C800DB9363 /* SignUpVC.xib */,
+				848B8D832F48587D007CBEE7 /* SignupAndLoginWithOtherTBLCell */,
+				8459487D2F484F6B00DB9363 /* LoginSignUPageBtnCell */,
+				845948782F484BF000DB9363 /* ButtonTBLCell */,
+				845948732F48455F00DB9363 /* TermsConditionTBLlCell */,
+				8459486E2F48411400DB9363 /* PassTxtBoxTBLCell */,
+				845948692F483D2B00DB9363 /* TextBoxTypeAndTxtBoxTBLCell */,
+				845948642F4839CE00DB9363 /* LoginBgImgAndTypeTBlCell */,
+			);
+			name = SignUpVC;
+			sourceTree = "<group>";
+		};
+		845948642F4839CE00DB9363 /* LoginBgImgAndTypeTBlCell */ = {
+			isa = PBXGroup;
+			children = (
+				845948602F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.swift */,
+				845948612F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.xib */,
+			);
+			name = LoginBgImgAndTypeTBlCell;
+			sourceTree = "<group>";
+		};
+		845948692F483D2B00DB9363 /* TextBoxTypeAndTxtBoxTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				845948652F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.swift */,
+				845948662F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.xib */,
+			);
+			name = TextBoxTypeAndTxtBoxTBLCell;
+			sourceTree = "<group>";
+		};
+		8459486E2F48411400DB9363 /* PassTxtBoxTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				8459486A2F48410F00DB9363 /* PassTxtBoxTBLCell.swift */,
+				8459486B2F48410F00DB9363 /* PassTxtBoxTBLCell.xib */,
+			);
+			name = PassTxtBoxTBLCell;
+			sourceTree = "<group>";
+		};
+		845948732F48455F00DB9363 /* TermsConditionTBLlCell */ = {
+			isa = PBXGroup;
+			children = (
+				8459486F2F48455500DB9363 /* TermsConditionTBLlCell.swift */,
+				845948702F48455500DB9363 /* TermsConditionTBLlCell.xib */,
+			);
+			name = TermsConditionTBLlCell;
+			sourceTree = "<group>";
+		};
+		845948782F484BF000DB9363 /* ButtonTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				845948742F484BE900DB9363 /* ButtonTBLCell.swift */,
+				845948752F484BE900DB9363 /* ButtonTBLCell.xib */,
+			);
+			name = ButtonTBLCell;
+			sourceTree = "<group>";
+		};
+		8459487D2F484F6B00DB9363 /* LoginSignUPageBtnCell */ = {
+			isa = PBXGroup;
+			children = (
+				845948792F484F6400DB9363 /* LoginSignUPageBtnCell.swift */,
+				8459487A2F484F6400DB9363 /* LoginSignUPageBtnCell.xib */,
+			);
+			name = LoginSignUPageBtnCell;
+			sourceTree = "<group>";
+		};
 		84594A5A2F3600CD003BF3C2 /* marketTblSecondCell */ = {
 			isa = PBXGroup;
 			children = (
@@ -615,6 +722,7 @@
 			children = (
 				845AD8BC2F28B68F000457FB /* LoginVCExtension.swift */,
 				84650BDE2F43206600F09E50 /* MealPlanerExtention.swift */,
+				848B8D862F48604F007CBEE7 /* SignUpVCExtention.swift */,
 			);
 			name = Extension;
 			sourceTree = "<group>";
@@ -730,6 +838,7 @@
 				840E4B5D2F44413100E5D706 /* TrendingProduct.swift */,
 				8463B7C92F45E71D00AE0509 /* WishListAdd.swift */,
 				845FF7C82F47007000BF41B3 /* DeletWishList.swift */,
+				848B8D842F485F69007CBEE7 /* SignUp.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -753,10 +862,11 @@
 			isa = PBXGroup;
 			children = (
 				84FA16F32F1774DB00CFA550 /* ViewController.swift */,
+				8459485B2F48334B00DB9363 /* SignUpVC */,
 				84512CE32F1906DE00AB5C79 /* LoginVC */,
 				8456F8942F19100800E6E98A /* ForgotPasswordVC */,
 				84914DC92F2C8C7B00BC3DE1 /* OTPVerifyVC */,
-				849188E22F3067F100D921AD /* ECommerceMainPage */,
+				849188E22F3067F100D921AD /* TBCMainPage */,
 			);
 			name = Controllers;
 			sourceTree = "<group>";
@@ -911,6 +1021,15 @@
 			name = HomeJobCollectionViewCell;
 			sourceTree = "<group>";
 		};
+		848B8D832F48587D007CBEE7 /* SignupAndLoginWithOtherTBLCell */ = {
+			isa = PBXGroup;
+			children = (
+				848B8D7F2F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.swift */,
+				848B8D802F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.xib */,
+			);
+			name = SignupAndLoginWithOtherTBLCell;
+			sourceTree = "<group>";
+		};
 		84914DC92F2C8C7B00BC3DE1 /* OTPVerifyVC */ = {
 			isa = PBXGroup;
 			children = (
@@ -920,7 +1039,7 @@
 			name = OTPVerifyVC;
 			sourceTree = "<group>";
 		};
-		849188E22F3067F100D921AD /* ECommerceMainPage */ = {
+		849188E22F3067F100D921AD /* TBCMainPage */ = {
 			isa = PBXGroup;
 			children = (
 				849188EA2F30801500D921AD /* ECommerceTBC.swift */,
@@ -945,7 +1064,6 @@
 				846644E82F3EF3A100AF500F /* LMSHeaderTBLCell */,
 				845BE3B92F3EF96D005CDF94 /* SafeDetailsTBLCell */,
 				846202542F3DF4E500CB3A53 /* MealPlanerVC.swift */,
-				846607E72F45786000F1E783 /* MealPlanerDissCollectionCell */,
 				84650BD62F42F99F00F09E50 /* MealplanerShopByCategaryTBLCell */,
 				8409D1832F40619E00BD21F1 /* TrendingThisWeekTBLCell */,
 				8409D17E2F4051CD00BD21F1 /* DiscoverTBLCell */,
@@ -955,7 +1073,7 @@
 				84650BC32F42E2D500F09E50 /* DashbordSecondTBLCell */,
 				846644E32F3EE1C600AF500F /* DashBordFirstTBLCell */,
 			);
-			name = ECommerceMainPage;
+			name = TBCMainPage;
 			sourceTree = "<group>";
 		};
 		84B247B32F3DB19F0058C8AF /* WeekalychalagesTblCell */ = {
@@ -1273,6 +1391,7 @@
 				84B247B72F3DB8320058C8AF /* AchievementsTBLCell.xib in Resources */,
 				84650BD02F42EDD500F09E50 /* DashbordLearninTBLCell.xib in Resources */,
 				845D1A672F34C146008D4DF8 /* HomeDinnerCell.xib in Resources */,
+				8459485F2F4838C800DB9363 /* SignUpVC.xib in Resources */,
 				84D0E3642F3218C400578C2C /* HomeHeaderCell.xib in Resources */,
 				84D054912F19079A00568894 /* Roboto_Condensed-Bold.ttf in Resources */,
 				84D054842F19079A00568894 /* Roboto_SemiCondensed-Bold.ttf in Resources */,
@@ -1284,6 +1403,7 @@
 				845FAA222F3F168900CF0913 /* SaifCanMackCollectionCell.xib in Resources */,
 				84D0548A2F19079A00568894 /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
 				84D054722F19079A00568894 /* Roboto-Medium.ttf in Resources */,
+				8459487C2F484F6400DB9363 /* LoginSignUPageBtnCell.xib in Resources */,
 				84D0549F2F19079A00568894 /* Roboto_SemiCondensed-Regular.ttf in Resources */,
 				84512CDD2F18AFE900AB5C79 /* Forum-Regular.otf in Resources */,
 				84FA16FC2F1774E300CFA550 /* LaunchScreen.storyboard in Resources */,
@@ -1311,6 +1431,7 @@
 				8456F8A92F19121E00E6E98A /* Poppins-ExtraLight.ttf in Resources */,
 				845BE3B82F3EF965005CDF94 /* SafeDetailsTBLCell.xib in Resources */,
 				845DF63F2F3DBFCE00BBC4D3 /* MemberShipTBLCell.xib in Resources */,
+				845948722F48455500DB9363 /* TermsConditionTBLlCell.xib in Resources */,
 				84FA16F92F1774E300CFA550 /* Assets.xcassets in Resources */,
 				8415E28D2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.xib in Resources */,
 				8456F8AE2F19121E00E6E98A /* Poppins-Medium.ttf in Resources */,
@@ -1358,16 +1479,20 @@
 				84D0547F2F19079A00568894 /* Roboto-Regular.ttf in Resources */,
 				84D0547B2F19079A00568894 /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */,
 				84D0547D2F19079A00568894 /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */,
+				8459486D2F48410F00DB9363 /* PassTxtBoxTBLCell.xib in Resources */,
 				84D054962F19079A00568894 /* Roboto-ThinItalic.ttf in Resources */,
 				84D0548D2F19079A00568894 /* Roboto-ExtraLightItalic.ttf in Resources */,
 				8456F8B52F19121E00E6E98A /* Poppins-LightItalic.ttf in Resources */,
 				84D054A42F19079A00568894 /* Roboto-Thin.ttf in Resources */,
+				845948682F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.xib in Resources */,
 				84D054A52F19079A00568894 /* Roboto-Black.ttf in Resources */,
 				84D0548C2F19079A00568894 /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */,
 				8456F8B82F19121E00E6E98A /* Poppins-Thin.ttf in Resources */,
 				8456F8B72F19121E00E6E98A /* Poppins-Black.ttf in Resources */,
+				845948632F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.xib in Resources */,
 				845D1A622F34BB63008D4DF8 /* HomeJobFooterCell.xib in Resources */,
 				845DF6492F3DCD3800BBC4D3 /* LeaderHeaderTBLCell.xib in Resources */,
+				848B8D822F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.xib in Resources */,
 				84D0549D2F19079A00568894 /* Roboto-ExtraBold.ttf in Resources */,
 				8456F8AF2F19121E00E6E98A /* Poppins-SemiBoldItalic.ttf in Resources */,
 				84D054902F19079A00568894 /* Roboto_Condensed-Regular.ttf in Resources */,
@@ -1377,6 +1502,7 @@
 				8456F8AB2F19121E00E6E98A /* Poppins-ExtraLightItalic.ttf in Resources */,
 				84D054762F19079A00568894 /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */,
 				84B247B22F3DB1960058C8AF /* WeekalychalagesTblCell.xib in Resources */,
+				845948772F484BE900DB9363 /* ButtonTBLCell.xib in Resources */,
 				847A3D182F348DAC003FDECC /* HomeJobCell.xib in Resources */,
 				84D054952F19079A00568894 /* Roboto-ExtraLight.ttf in Resources */,
 				84D054792F19079A00568894 /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */,
@@ -1414,6 +1540,7 @@
 				8415E28C2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.swift in Sources */,
 				847A3D1C2F3490EC003FDECC /* HomeJobCollectionViewCell.swift in Sources */,
 				846644E12F3EE1BF00AF500F /* DashBordFirstTBLCell.swift in Sources */,
+				8459487B2F484F6400DB9363 /* LoginSignUPageBtnCell.swift in Sources */,
 				845FAA212F3F168900CF0913 /* SaifCanMackCollectionCell.swift in Sources */,
 				845FF7C92F47007000BF41B3 /* DeletWishList.swift in Sources */,
 				84639F4E2F30D0E9008F2C9C /* CollectionViewCell.swift in Sources */,
@@ -1433,11 +1560,14 @@
 				845DF63E2F3DBFCE00BBC4D3 /* MemberShipTBLCell.swift in Sources */,
 				847A3D172F348DAC003FDECC /* HomeJobCell.swift in Sources */,
 				846644E62F3EF38400AF500F /* LMSHeaderTBLCell.swift in Sources */,
+				845948712F48455500DB9363 /* TermsConditionTBLlCell.swift in Sources */,
 				84512CDF2F18C41500AB5C79 /* viewmakeOver.swift in Sources */,
 				845DF64D2F3DDCC900BBC4D3 /* LeadersTBLCell.swift in Sources */,
+				845948672F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.swift in Sources */,
 				84639F492F30CBC4008F2C9C /* HomeVCCollectionCell.swift in Sources */,
 				845D1A662F34C146008D4DF8 /* HomeDinnerCell.swift in Sources */,
 				8415E2842F35CBFF00ECF2A7 /* MarketPlanerVC.swift in Sources */,
+				848B8D812F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.swift in Sources */,
 				84FA16F22F1774DB00CFA550 /* SceneDelegate.swift in Sources */,
 				84650BCF2F42EDD500F09E50 /* DashbordLearninTBLCell.swift in Sources */,
 				84B247B12F3DB1960058C8AF /* WeekalychalagesTblCell.swift in Sources */,
@@ -1447,12 +1577,15 @@
 				84D0E35E2F31DB1100578C2C /* SecondCollectionViewCell.swift in Sources */,
 				845AD8AE2F28B60F000457FB /* ApiCall.swift in Sources */,
 				84650BD42F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.swift in Sources */,
+				8459486C2F48410F00DB9363 /* PassTxtBoxTBLCell.swift in Sources */,
 				845AD8B12F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */,
+				848B8D852F485F69007CBEE7 /* SignUp.swift in Sources */,
 				84D0E3592F31D5EB00578C2C /* HoomeVCSecondTBLCell.swift in Sources */,
 				84650BC12F42E2CE00F09E50 /* DashbordSecondTBLCell.swift in Sources */,
 				845DF6432F3DCB6800BBC4D3 /* LearderBordTBLCell.swift in Sources */,
 				84594A582F3600C2003BF3C2 /* marketTblSecondCell.swift in Sources */,
 				845D1A612F34BB63008D4DF8 /* HomeJobFooterCell.swift in Sources */,
+				845948762F484BE900DB9363 /* ButtonTBLCell.swift in Sources */,
 				842BE8FA2F3F49CD002D7E8D /* TrendingJobTypeCollectionCell.swift in Sources */,
 				842BE9042F3F5367002D7E8D /* SaifProfileTBLCell.swift in Sources */,
 				845D1A5C2F34B3D1008D4DF8 /* HomeJobTableViewCell.swift in Sources */,
@@ -1463,6 +1596,8 @@
 				842BE8FF2F3F52B9002D7E8D /* SaifProfileCollectionCell.swift in Sources */,
 				845DF6482F3DCD3800BBC4D3 /* LeaderHeaderTBLCell.swift in Sources */,
 				8409D17C2F4051C300BD21F1 /* DiscoverTBLCell.swift in Sources */,
+				8459485E2F4838C800DB9363 /* SignUpVC.swift in Sources */,
+				848B8D872F48604F007CBEE7 /* SignUpVCExtention.swift in Sources */,
 				845AD8B42F28B60F000457FB /* NetworkReachability.swift in Sources */,
 				846202532F3DF4C700CB3A53 /* LMSVC.swift in Sources */,
 				84D0E3632F3218C400578C2C /* HomeHeaderCell.swift in Sources */,
@@ -1470,6 +1605,7 @@
 				84C793902F347CEC00637EE2 /* HomeFooterCell.swift in Sources */,
 				84594A5C2F36169B003BF3C2 /* CirclarProgresBar.swift in Sources */,
 				845BE3B72F3EF965005CDF94 /* SafeDetailsTBLCell.swift in Sources */,
+				845948622F4839C700DB9363 /* LoginBgImgAndTypeTBlCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

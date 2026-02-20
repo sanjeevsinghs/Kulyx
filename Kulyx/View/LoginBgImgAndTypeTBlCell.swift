@@ -9,6 +9,8 @@ import UIKit
 
 class LoginBgImgAndTypeTBlCell: UITableViewCell {
 
+    @IBOutlet var typelbl: UILabel!
+    @IBOutlet var TypeDesciLbl: UILabel!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
@@ -19,5 +21,6 @@ class LoginBgImgAndTypeTBlCell: UITableViewCell {
 
         // Configure the view for the selected state
     }
+    
     
 }

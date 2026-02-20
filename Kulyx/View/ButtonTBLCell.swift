@@ -8,7 +8,8 @@
 import UIKit
 
 class ButtonTBLCell: UITableViewCell {
-
+    @IBOutlet var Btn: UIButton!
+    var signUpCallBack:(()->())?
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
@@ -18,6 +19,9 @@ class ButtonTBLCell: UITableViewCell {
         super.setSelected(selected, animated: animated)
 
         // Configure the view for the selected state
+    }
+    @IBAction func signUpActionBtn(_ sender: Any) {
+        signUpCallBack?()
     }
     
 }

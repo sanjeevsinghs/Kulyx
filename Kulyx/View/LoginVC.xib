@@ -23,7 +23,7 @@
                 <outlet property="forgotBtn" destination="PMS-nG-P2F" id="wCx-G9-Vmv"/>
                 <outlet property="forgotPassLbl" destination="fXg-ha-hrn" id="kgQ-LO-DH7"/>
                 <outlet property="loginBtn" destination="ok2-dc-XLh" id="E57-A8-hdx"/>
-                <outlet property="loginBtnSecondLbl" destination="zQX-FU-7YT" id="wxn-zf-bJl"/>
+                <outlet property="loginBtnSecondLbl" destination="Kiq-f5-KJB" id="dKm-WS-YJs"/>
                 <outlet property="loginSecondLbl" destination="0Pg-xA-w6w" id="z01-Pz-jtg"/>
                 <outlet property="orSignupwithLbl" destination="01u-ZN-J2C" id="6RN-80-2C5"/>
                 <outlet property="passwordTxtBox" destination="G6X-kZ-tCO" id="MR4-la-BpG"/>
@@ -208,7 +208,7 @@
                                     </userDefinedRuntimeAttributes>
                                 </button>
                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Remember me" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QZx-uV-erR">
-                                    <rect key="frame" x="29.999999999999993" y="1.6666666666666288" width="98.333333333333314" height="21"/>
+                                    <rect key="frame" x="30" y="1.6666666666666288" width="99" height="21"/>
                                     <constraints>
                                         <constraint firstAttribute="height" constant="21" id="ieq-5S-xi9"/>
                                     </constraints>
@@ -253,7 +253,7 @@
                             </constraints>
                         </view>
                         <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="oa3-fJ-0u6">
-                            <rect key="frame" x="26.666666666666657" y="497" width="340" height="85"/>
+                            <rect key="frame" x="26.666666666666657" y="496.99999999999994" width="340" height="98.333333333333314"/>
                             <subviews>
                                 <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ok2-dc-XLh">
                                     <rect key="frame" x="0.0" y="0.0" width="340" height="48"/>
@@ -284,25 +284,26 @@
                                         <action selector="loginBtnClick:" destination="-1" eventType="touchUpInside" id="bR0-I9-mnL"/>
                                     </connections>
                                 </button>
-                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ERGJHFGO" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zQX-FU-7YT">
-                                    <rect key="frame" x="0.0" y="64" width="340" height="21"/>
-                                    <constraints>
-                                        <constraint firstAttribute="height" constant="21" id="0zd-8V-5gc"/>
-                                    </constraints>
-                                    <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="17"/>
-                                    <nil key="textColor"/>
-                                    <nil key="highlightedColor"/>
-                                </label>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Kiq-f5-KJB">
+                                    <rect key="frame" x="0.0" y="64" width="340" height="34.333333333333343"/>
+                                    <state key="normal" title="Button"/>
+                                    <buttonConfiguration key="configuration" style="plain" title="Don’t have an account? Sign up">
+                                        <color key="baseForegroundColor" name="orangeColorDark"/>
+                                    </buttonConfiguration>
+                                    <connections>
+                                        <action selector="signupAction:" destination="-1" eventType="touchUpInside" id="93b-q5-MoX"/>
+                                    </connections>
+                                </button>
                             </subviews>
                             <constraints>
                                 <constraint firstAttribute="width" constant="340" id="LEe-yF-mRm"/>
                             </constraints>
                         </stackView>
                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sxf-P7-MYJ">
-                            <rect key="frame" x="4" y="612" width="385" height="21"/>
+                            <rect key="frame" x="4" y="625.33333333333337" width="385" height="21"/>
                             <subviews>
                                 <view alpha="0.55000000000000004" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bxp-A0-wDf">
-                                    <rect key="frame" x="0.0" y="10.333333333333371" width="385" height="0.33333333333333393"/>
+                                    <rect key="frame" x="0.0" y="10.333333333333258" width="385" height="0.33333333333333393"/>
                                     <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                     <constraints>
                                         <constraint firstAttribute="height" constant="0.5" id="Arb-eo-yWa"/>
@@ -339,7 +340,7 @@
                             </constraints>
                         </view>
                         <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="Bqr-v8-AC8">
-                            <rect key="frame" x="26.666666666666657" y="653" width="340" height="56"/>
+                            <rect key="frame" x="26.666666666666657" y="666.33333333333337" width="340" height="56"/>
                             <subviews>
                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="psb-iv-shI">
                                     <rect key="frame" x="0.0" y="0.0" width="102.66666666666667" height="56"/>
@@ -484,7 +485,7 @@
             <color red="0.92549019607843142" green="0.33725490196078434" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>
         <systemColor name="secondaryLabelColor">
-            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>

@@ -22,10 +22,13 @@
                         <rect key="frame" x="0.0" y="0.0" width="165" height="261"/>
                         <subviews>
                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DMJ-Br-bb2">
-                                <rect key="frame" x="5" y="5" width="155" height="129"/>
+                                <rect key="frame" x="5" y="5" width="155" height="130"/>
                                 <subviews>
                                     <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="collectionImg" translatesAutoresizingMaskIntoConstraints="NO" id="AGH-OD-p2g">
-                                        <rect key="frame" x="0.0" y="0.0" width="155" height="129"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="155" height="130"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="130" id="SQj-wd-3cj"/>
+                                        </constraints>
                                         <userDefinedRuntimeAttributes>
                                             <userDefinedRuntimeAttribute type="number" keyPath="cornorRadious">
                                                 <real key="value" value="10"/>
@@ -93,7 +96,7 @@
                                 </constraints>
                             </view>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="IKP-nX-eSS">
-                                <rect key="frame" x="5" y="139" width="155" height="117"/>
+                                <rect key="frame" x="5" y="140" width="155" height="102.66666666666669"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="3Bt-5E-XNA">
                                         <rect key="frame" x="0.0" y="0.0" width="155" height="18"/>
@@ -116,19 +119,16 @@
                                         </subviews>
                                     </stackView>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cook Like a Chef: Basics to Brilliance" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BWc-az-AMO">
-                                        <rect key="frame" x="0.0" y="23" width="155" height="42"/>
-                                        <constraints>
-                                            <constraint firstAttribute="height" constant="42" id="FdO-Jl-LOA"/>
-                                        </constraints>
+                                        <rect key="frame" x="0.0" y="22.999999999999996" width="155" height="33.666666666666657"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                         <nil key="textColor"/>
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rQ7-6Q-dNy">
-                                        <rect key="frame" x="0.0" y="70" width="155" height="21"/>
+                                        <rect key="frame" x="0.0" y="61.666666666666657" width="155" height="15"/>
                                         <subviews>
                                             <stackView opaque="NO" contentMode="scaleToFill" spacing="1" translatesAutoresizingMaskIntoConstraints="NO" id="Bij-Sb-dVE">
-                                                <rect key="frame" x="0.0" y="4.6666666666666572" width="98.666666666666671" height="12"/>
+                                                <rect key="frame" x="0.0" y="1.6666666666666856" width="98.666666666666671" height="12"/>
                                                 <subviews>
                                                     <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="starFill" translatesAutoresizingMaskIntoConstraints="NO" id="wjZ-Gc-rjf">
                                                         <rect key="frame" x="0.0" y="0.0" width="13.666666666666666" height="12"/>
@@ -189,12 +189,13 @@
                                         </subviews>
                                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                         <constraints>
+                                            <constraint firstAttribute="height" constant="15" id="VF4-7O-29H"/>
                                             <constraint firstItem="Bij-Sb-dVE" firstAttribute="centerY" secondItem="rQ7-6Q-dNy" secondAttribute="centerY" id="mKV-d1-t7L"/>
                                             <constraint firstItem="Bij-Sb-dVE" firstAttribute="leading" secondItem="rQ7-6Q-dNy" secondAttribute="leading" id="zeR-gF-aYZ"/>
                                         </constraints>
                                     </view>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4rc-fi-FIv">
-                                        <rect key="frame" x="0.0" y="96" width="155" height="21"/>
+                                        <rect key="frame" x="0.0" y="81.666666666666657" width="155" height="21"/>
                                         <subviews>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="DA129.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LK7-Vf-NmJ">
                                                 <rect key="frame" x="0.0" y="0.0" width="73.333333333333329" height="21"/>
@@ -238,7 +239,6 @@
                                 </subviews>
                                 <constraints>
                                     <constraint firstAttribute="width" constant="155" id="6XU-Tc-o3j"/>
-                                    <constraint firstAttribute="height" constant="117" id="LAb-DZ-ADS"/>
                                 </constraints>
                             </stackView>
                         </subviews>
@@ -249,7 +249,6 @@
                             <constraint firstAttribute="trailing" secondItem="IKP-nX-eSS" secondAttribute="trailing" constant="5" id="KOf-LN-7cl"/>
                             <constraint firstItem="IKP-nX-eSS" firstAttribute="top" secondItem="DMJ-Br-bb2" secondAttribute="bottom" constant="5" id="Pjr-eI-VvT"/>
                             <constraint firstItem="DMJ-Br-bb2" firstAttribute="top" secondItem="g6C-j2-1ka" secondAttribute="top" constant="5" id="aVV-HJ-j02"/>
-                            <constraint firstAttribute="bottom" secondItem="IKP-nX-eSS" secondAttribute="bottom" constant="5" id="cQ1-4M-Ea4"/>
                             <constraint firstItem="DMJ-Br-bb2" firstAttribute="leading" secondItem="g6C-j2-1ka" secondAttribute="leading" constant="5" id="h4l-Dq-csX"/>
                             <constraint firstAttribute="width" constant="165" id="k7I-oE-KFs"/>
                             <constraint firstAttribute="trailing" secondItem="DMJ-Br-bb2" secondAttribute="trailing" constant="5" id="zGj-NE-lKX"/>
@@ -306,16 +305,16 @@
             <color red="0.92549019607843142" green="0.33725490196078434" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>
         <systemColor name="placeholderTextColor">
-            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.29803921568627451" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.29803921570000003" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="secondaryLabelColor">
-            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
         <systemColor name="systemGray2Color">
-            <color red="0.68235294117647061" green="0.68235294117647061" blue="0.69803921568627447" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.68235294120000001" green="0.68235294120000001" blue="0.69803921570000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="systemYellowColor">
             <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>

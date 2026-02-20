@@ -78,26 +78,3 @@ struct User: Codable {
         case lastLoginAt, createdAt, updatedAt, deletedAt, deletedBy, createdBy, updatedBy
     }
 }
-
-// MARK: - Encode/decode helpers
-
-class JSONCodingKey: CodingKey {
-    let key: String
-
-    required init?(intValue: Int) {
-            return nil
-    }
-
-    required init?(stringValue: String) {
-            key = stringValue
-    }
-
-    var intValue: Int? {
-            return nil
-    }
-
-    var stringValue: String {
-            return key
-    }
-}
-
