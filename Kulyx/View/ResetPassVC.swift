@@ -1,13 +1,13 @@
 //
-//  OTPVerifyVC.swift
+//  ForgotPassVC.swift
 //  Kulyx
 //
-//  Created by bd01 on 30/01/26.
+//  Created by bd01 on 23/02/26.
 //
 
 import UIKit
 
-class OTPVerifyVC: UIViewController {
+class ResetPassVC: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
