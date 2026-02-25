@@ -8,22 +8,24 @@
 import UIKit
 
 class ResetPassVC: UIViewController {
-
+    @IBOutlet var ConfPassTxt: UITextField!
+    
+    @IBOutlet var NrePassTxt: UITextField!
+    
+    
+    
+    var emailId:String = ""
+    
     override func viewDidLoad() {
         super.viewDidLoad()
 
         // Do any additional setup after loading the view.
     }
 
-
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+    @IBAction func forgotBtnAction(_ sender: Any) {
+        
+        resetPassApiCall(Email: emailId, newPas: NrePassTxt.text ?? "", confPass: ConfPassTxt.text ?? "")
+        
     }
-    */
-
+    
 }

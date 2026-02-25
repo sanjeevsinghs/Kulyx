@@ -39,6 +39,13 @@ class HomeVC: UIViewController {
     }
     
 
+    @IBAction func menuBtnAction(_ sender: Any) {
+//       let storyboard = UIStoryboard(name: "Main", bundle: nil)
+//        let loginVC = LoginVC(nibName: "LoginVC", bundle: nil)
+//        (withIdentifier: "LoginVC")
+
+        navigationController?.popViewController(animated: true)
+    }
 }
 extension HomeVC: UITableViewDelegate,
                   UITableViewDataSource,
@@ -149,6 +156,8 @@ extension HomeVC: UITableViewDelegate,
             cell.collectionViewHome.delegate = self
             
             cell.collectionViewHome.register(UINib(nibName: "CollectionViewCell", bundle: nil),forCellWithReuseIdentifier: "CollectionViewCell")
+            cell.collectionViewHome.dataSource = self
+            cell.collectionViewHome.delegate = self
             
             return cell
             

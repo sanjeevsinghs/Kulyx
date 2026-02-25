@@ -19,6 +19,8 @@ struct TrendingProductRequest: Codable {
     let message: String
     let statusCode: Int
     
+    
+    
     static func trendingProductCall (_ completion : ((Result<TrendingProductRequest>)->Void)?) {
        
         APICall.GetAPI(apiType: .GET, endPoint: .trendingProduct, strID: "", forceDecoding: true, decodableObj: TrendingProductRequest.self, complection: {

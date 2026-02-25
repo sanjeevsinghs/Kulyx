@@ -15,7 +15,7 @@ struct SignUpRequest: Codable {
                case .Success(let res, _):
                    DispatchQueue.main.async {
                    completion?(.Success(res!))
-                       print(res ?? "")
+//                       print(res ?? "")
    
                    }
                case .CustomError(let str):

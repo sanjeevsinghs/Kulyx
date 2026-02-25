@@ -14,14 +14,14 @@ class HomeVCCollectionCell: UITableViewCell {
 
     var timer: Timer?
     var currentIndex = 0
-    let totalItems = 6
+    let totalItems = 1
 
     override func awakeFromNib() {
         super.awakeFromNib()
-
+        
         setupCollectionView()
         setupPageControl()
-        startAutoScroll()
+//        startAutoScroll()
     }
 
     func setupCollectionView() {

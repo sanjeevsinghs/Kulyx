@@ -123,7 +123,7 @@ extension SignUpVC : UITableViewDelegate, UITableViewDataSource{
             
         case 7:
             let cell = tableView.dequeueReusableCell(withIdentifier: "ButtonTBLCell", for: indexPath) as! ButtonTBLCell
-            cell.Btn.titleLabel?.text = "Create Account"
+            cell.Btn.setTitle("Create Account", for: .normal)
             cell.signUpCallBack = { [weak self] in
                 guard let self = self else { return }
                 
@@ -151,6 +151,15 @@ extension SignUpVC : UITableViewDelegate, UITableViewDataSource{
                             phone: self.phoneNo,
                             profileImage: ""
                         )
+                SignUpEmailVerifyAPICall(email: self.email)
+//                let vc = VerifyVC(nibName: "VerifyVC", bundle: nil)
+//                vc.forSignUp = true
+//                vc.emailIDForSignUp = self.email
+                
+                
+//                DispatchQueue.main.asyncAfter(deadline: .now() + 10) {
+//                    self.navigationController?.pushViewController(vc, animated: true)
+                
                 
 //                signUpApiCall(email: "a00bhay00ss@gmail.com", username: "sanjeevsinghas",password: "sanjeevsingh9517@", firstName: "sanjeev", lastName: "singh", phone: "987654121", profileImage: "")
 
@@ -161,8 +170,12 @@ extension SignUpVC : UITableViewDelegate, UITableViewDataSource{
             let cell = tableView.dequeueReusableCell(withIdentifier: "LoginSignUPageBtnCell", for: indexPath) as! LoginSignUPageBtnCell
             cell.callBack = { [weak self] in
                     guard let self = self else { return }
-                    let vc = LoginVC(nibName: "LoginVC", bundle: nil)
+                    
+                
+                
+                let vc = LoginVC(nibName: "LoginVC", bundle: nil)
                     self.navigationController?.pushViewController(vc, animated: true)
+                
                 }
             return cell
         case 9:

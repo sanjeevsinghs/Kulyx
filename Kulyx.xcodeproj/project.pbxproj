@@ -26,6 +26,10 @@
 		842BE9002F3F52B9002D7E8D /* SaifProfileCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 842BE8FE2F3F52B9002D7E8D /* SaifProfileCollectionCell.xib */; };
 		842BE9042F3F5367002D7E8D /* SaifProfileTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842BE9022F3F5367002D7E8D /* SaifProfileTBLCell.swift */; };
 		842BE9052F3F5367002D7E8D /* SaifProfileTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 842BE9032F3F5367002D7E8D /* SaifProfileTBLCell.xib */; };
+		843DC7A22F4C69B70005CD96 /* SignUpEmailVerify.swift in Sources */ = {isa = PBXBuildFile; fileRef = 843DC7A12F4C69B70005CD96 /* SignUpEmailVerify.swift */; };
+		843DC7A42F4C76A30005CD96 /* ForgotPassExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = 843DC7A32F4C76A30005CD96 /* ForgotPassExtention.swift */; };
+		843DC7A62F4C76C90005CD96 /* ForgotPassDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 843DC7A52F4C76C90005CD96 /* ForgotPassDataModel.swift */; };
+		843DC7A82F4C79600005CD96 /* otpVerifyDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 843DC7A72F4C79600005CD96 /* otpVerifyDataModel.swift */; };
 		84512CDD2F18AFE900AB5C79 /* Forum-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 84512CDC2F18AFE900AB5C79 /* Forum-Regular.otf */; };
 		84512CDF2F18C41500AB5C79 /* viewmakeOver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84512CDE2F18C41500AB5C79 /* viewmakeOver.swift */; };
 		8456F8922F190F8900E6E98A /* ForgotPasswordVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8456F8902F190F8900E6E98A /* ForgotPasswordVC.swift */; };
@@ -102,6 +106,8 @@
 		845FAA212F3F168900CF0913 /* SaifCanMackCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845FAA1F2F3F168900CF0913 /* SaifCanMackCollectionCell.swift */; };
 		845FAA222F3F168900CF0913 /* SaifCanMackCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 845FAA202F3F168900CF0913 /* SaifCanMackCollectionCell.xib */; };
 		845FF7C92F47007000BF41B3 /* DeletWishList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845FF7C82F47007000BF41B3 /* DeletWishList.swift */; };
+		846069542F4D80B90002BCB9 /* EmailVerifyOtp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846069532F4D80B90002BCB9 /* EmailVerifyOtp.swift */; };
+		846069562F4D86D20002BCB9 /* VerifyVCExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846069552F4D86D20002BCB9 /* VerifyVCExtention.swift */; };
 		846072972F17855A00E2BF87 /* LoginVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846072952F17855A00E2BF87 /* LoginVC.swift */; };
 		846072982F17855A00E2BF87 /* LoginVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 846072962F17855A00E2BF87 /* LoginVC.xib */; };
 		846202532F3DF4C700CB3A53 /* LMSVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846202522F3DF4C700CB3A53 /* LMSVC.swift */; };
@@ -109,6 +115,8 @@
 		846202572F3DF4FA00CB3A53 /* DashBordVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846202562F3DF4FA00CB3A53 /* DashBordVC.swift */; };
 		8462025A2F3DF88600CB3A53 /* GetJobTBLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846202582F3DF88600CB3A53 /* GetJobTBLCell.swift */; };
 		8462025B2F3DF88600CB3A53 /* GetJobTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 846202592F3DF88600CB3A53 /* GetJobTBLCell.xib */; };
+		84621A062F4C30EB00AFE1C9 /* ResetPassVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84621A042F4C30EB00AFE1C9 /* ResetPassVC.swift */; };
+		84621A072F4C30EB00AFE1C9 /* ResetPassVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84621A052F4C30EB00AFE1C9 /* ResetPassVC.xib */; };
 		84639F462F30C5F8008F2C9C /* HomeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84639F452F30C5F8008F2C9C /* HomeVC.swift */; };
 		84639F492F30CBC4008F2C9C /* HomeVCCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84639F472F30CBC4008F2C9C /* HomeVCCollectionCell.swift */; };
 		84639F4A2F30CBC4008F2C9C /* HomeVCCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84639F482F30CBC4008F2C9C /* HomeVCCollectionCell.xib */; };
@@ -150,8 +158,10 @@
 		848B8D822F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 848B8D802F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.xib */; };
 		848B8D852F485F69007CBEE7 /* SignUp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848B8D842F485F69007CBEE7 /* SignUp.swift */; };
 		848B8D872F48604F007CBEE7 /* SignUpVCExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848B8D862F48604F007CBEE7 /* SignUpVCExtention.swift */; };
-		84914DC72F2C8C7300BC3DE1 /* OTPVerifyVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84914DC52F2C8C7300BC3DE1 /* OTPVerifyVC.swift */; };
-		84914DC82F2C8C7300BC3DE1 /* OTPVerifyVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84914DC62F2C8C7300BC3DE1 /* OTPVerifyVC.xib */; };
+		848B8D8A2F489179007CBEE7 /* VerifyVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848B8D882F489179007CBEE7 /* VerifyVC.swift */; };
+		848B8D8B2F489179007CBEE7 /* VerifyVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 848B8D892F489179007CBEE7 /* VerifyVC.xib */; };
+		848F8A182F4EEDCB0049B20C /* ForForgotVerifyOtp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848F8A172F4EEDCB0049B20C /* ForForgotVerifyOtp.swift */; };
+		848F8A1A2F4EFEC40049B20C /* ResetPassVCExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = 848F8A192F4EFEC40049B20C /* ResetPassVCExtention.swift */; };
 		849188EC2F30801500D921AD /* ECommerceTBC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849188EA2F30801500D921AD /* ECommerceTBC.swift */; };
 		84B247B12F3DB1960058C8AF /* WeekalychalagesTblCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B247AF2F3DB1960058C8AF /* WeekalychalagesTblCell.swift */; };
 		84B247B22F3DB1960058C8AF /* WeekalychalagesTblCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 84B247B02F3DB1960058C8AF /* WeekalychalagesTblCell.xib */; };
@@ -268,6 +278,10 @@
 		842BE8FE2F3F52B9002D7E8D /* SaifProfileCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SaifProfileCollectionCell.xib; sourceTree = "<group>"; };
 		842BE9022F3F5367002D7E8D /* SaifProfileTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaifProfileTBLCell.swift; sourceTree = "<group>"; };
 		842BE9032F3F5367002D7E8D /* SaifProfileTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SaifProfileTBLCell.xib; sourceTree = "<group>"; };
+		843DC7A12F4C69B70005CD96 /* SignUpEmailVerify.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpEmailVerify.swift; sourceTree = "<group>"; };
+		843DC7A32F4C76A30005CD96 /* ForgotPassExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPassExtention.swift; sourceTree = "<group>"; };
+		843DC7A52F4C76C90005CD96 /* ForgotPassDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPassDataModel.swift; sourceTree = "<group>"; };
+		843DC7A72F4C79600005CD96 /* otpVerifyDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = otpVerifyDataModel.swift; sourceTree = "<group>"; };
 		84512CDC2F18AFE900AB5C79 /* Forum-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Forum-Regular.otf"; sourceTree = "<group>"; };
 		84512CDE2F18C41500AB5C79 /* viewmakeOver.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = viewmakeOver.swift; sourceTree = "<group>"; };
 		8456F8902F190F8900E6E98A /* ForgotPasswordVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordVC.swift; sourceTree = "<group>"; };
@@ -332,6 +346,8 @@
 		845FAA1F2F3F168900CF0913 /* SaifCanMackCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaifCanMackCollectionCell.swift; sourceTree = "<group>"; };
 		845FAA202F3F168900CF0913 /* SaifCanMackCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SaifCanMackCollectionCell.xib; sourceTree = "<group>"; };
 		845FF7C82F47007000BF41B3 /* DeletWishList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeletWishList.swift; sourceTree = "<group>"; };
+		846069532F4D80B90002BCB9 /* EmailVerifyOtp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailVerifyOtp.swift; sourceTree = "<group>"; };
+		846069552F4D86D20002BCB9 /* VerifyVCExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyVCExtention.swift; sourceTree = "<group>"; };
 		846072952F17855A00E2BF87 /* LoginVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginVC.swift; sourceTree = "<group>"; };
 		846072962F17855A00E2BF87 /* LoginVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LoginVC.xib; sourceTree = "<group>"; };
 		846202522F3DF4C700CB3A53 /* LMSVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LMSVC.swift; sourceTree = "<group>"; };
@@ -339,6 +355,8 @@
 		846202562F3DF4FA00CB3A53 /* DashBordVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashBordVC.swift; sourceTree = "<group>"; };
 		846202582F3DF88600CB3A53 /* GetJobTBLCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetJobTBLCell.swift; sourceTree = "<group>"; };
 		846202592F3DF88600CB3A53 /* GetJobTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = GetJobTBLCell.xib; sourceTree = "<group>"; };
+		84621A042F4C30EB00AFE1C9 /* ResetPassVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResetPassVC.swift; sourceTree = "<group>"; };
+		84621A052F4C30EB00AFE1C9 /* ResetPassVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ResetPassVC.xib; sourceTree = "<group>"; };
 		84639F452F30C5F8008F2C9C /* HomeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVC.swift; sourceTree = "<group>"; };
 		84639F472F30CBC4008F2C9C /* HomeVCCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVCCollectionCell.swift; sourceTree = "<group>"; };
 		84639F482F30CBC4008F2C9C /* HomeVCCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = HomeVCCollectionCell.xib; sourceTree = "<group>"; };
@@ -376,8 +394,10 @@
 		848B8D802F485877007CBEE7 /* SignupAndLoginWithOtherTBLCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SignupAndLoginWithOtherTBLCell.xib; sourceTree = "<group>"; };
 		848B8D842F485F69007CBEE7 /* SignUp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUp.swift; sourceTree = "<group>"; };
 		848B8D862F48604F007CBEE7 /* SignUpVCExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpVCExtention.swift; sourceTree = "<group>"; };
-		84914DC52F2C8C7300BC3DE1 /* OTPVerifyVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTPVerifyVC.swift; sourceTree = "<group>"; };
-		84914DC62F2C8C7300BC3DE1 /* OTPVerifyVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = OTPVerifyVC.xib; sourceTree = "<group>"; };
+		848B8D882F489179007CBEE7 /* VerifyVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyVC.swift; sourceTree = "<group>"; };
+		848B8D892F489179007CBEE7 /* VerifyVC.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = VerifyVC.xib; sourceTree = "<group>"; };
+		848F8A172F4EEDCB0049B20C /* ForForgotVerifyOtp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForForgotVerifyOtp.swift; sourceTree = "<group>"; };
+		848F8A192F4EFEC40049B20C /* ResetPassVCExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResetPassVCExtention.swift; sourceTree = "<group>"; };
 		849188EA2F30801500D921AD /* ECommerceTBC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ECommerceTBC.swift; sourceTree = "<group>"; };
 		84B247AF2F3DB1960058C8AF /* WeekalychalagesTblCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekalychalagesTblCell.swift; sourceTree = "<group>"; };
 		84B247B02F3DB1960058C8AF /* WeekalychalagesTblCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = WeekalychalagesTblCell.xib; sourceTree = "<group>"; };
@@ -723,6 +743,9 @@
 				845AD8BC2F28B68F000457FB /* LoginVCExtension.swift */,
 				84650BDE2F43206600F09E50 /* MealPlanerExtention.swift */,
 				848B8D862F48604F007CBEE7 /* SignUpVCExtention.swift */,
+				843DC7A32F4C76A30005CD96 /* ForgotPassExtention.swift */,
+				846069552F4D86D20002BCB9 /* VerifyVCExtention.swift */,
+				848F8A192F4EFEC40049B20C /* ResetPassVCExtention.swift */,
 			);
 			name = Extension;
 			sourceTree = "<group>";
@@ -839,6 +862,11 @@
 				8463B7C92F45E71D00AE0509 /* WishListAdd.swift */,
 				845FF7C82F47007000BF41B3 /* DeletWishList.swift */,
 				848B8D842F485F69007CBEE7 /* SignUp.swift */,
+				843DC7A12F4C69B70005CD96 /* SignUpEmailVerify.swift */,
+				843DC7A52F4C76C90005CD96 /* ForgotPassDataModel.swift */,
+				843DC7A72F4C79600005CD96 /* otpVerifyDataModel.swift */,
+				846069532F4D80B90002BCB9 /* EmailVerifyOtp.swift */,
+				848F8A172F4EEDCB0049B20C /* ForForgotVerifyOtp.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -862,10 +890,11 @@
 			isa = PBXGroup;
 			children = (
 				84FA16F32F1774DB00CFA550 /* ViewController.swift */,
+				84621A082F4C30FA00AFE1C9 /* ResetPassVC */,
+				848B8D8C2F48918B007CBEE7 /* VerifyVC */,
 				8459485B2F48334B00DB9363 /* SignUpVC */,
 				84512CE32F1906DE00AB5C79 /* LoginVC */,
 				8456F8942F19100800E6E98A /* ForgotPasswordVC */,
-				84914DC92F2C8C7B00BC3DE1 /* OTPVerifyVC */,
 				849188E22F3067F100D921AD /* TBCMainPage */,
 			);
 			name = Controllers;
@@ -888,6 +917,15 @@
 				846202592F3DF88600CB3A53 /* GetJobTBLCell.xib */,
 			);
 			name = GetJobTBLCell;
+			sourceTree = "<group>";
+		};
+		84621A082F4C30FA00AFE1C9 /* ResetPassVC */ = {
+			isa = PBXGroup;
+			children = (
+				84621A042F4C30EB00AFE1C9 /* ResetPassVC.swift */,
+				84621A052F4C30EB00AFE1C9 /* ResetPassVC.xib */,
+			);
+			name = ResetPassVC;
 			sourceTree = "<group>";
 		};
 		84639F4B2F30CBDE008F2C9C /* HomeVCCollectionCell */ = {
@@ -1030,13 +1068,13 @@
 			name = SignupAndLoginWithOtherTBLCell;
 			sourceTree = "<group>";
 		};
-		84914DC92F2C8C7B00BC3DE1 /* OTPVerifyVC */ = {
+		848B8D8C2F48918B007CBEE7 /* VerifyVC */ = {
 			isa = PBXGroup;
 			children = (
-				84914DC52F2C8C7300BC3DE1 /* OTPVerifyVC.swift */,
-				84914DC62F2C8C7300BC3DE1 /* OTPVerifyVC.xib */,
+				848B8D882F489179007CBEE7 /* VerifyVC.swift */,
+				848B8D892F489179007CBEE7 /* VerifyVC.xib */,
 			);
-			name = OTPVerifyVC;
+			name = VerifyVC;
 			sourceTree = "<group>";
 		};
 		849188E22F3067F100D921AD /* TBCMainPage */ = {
@@ -1382,7 +1420,6 @@
 				84D054A62F19079A00568894 /* Roboto_Condensed-LightItalic.ttf in Resources */,
 				84D054A02F19079A00568894 /* Roboto-SemiBold.ttf in Resources */,
 				84D0549C2F19079A00568894 /* Roboto_Condensed-MediumItalic.ttf in Resources */,
-				84914DC82F2C8C7300BC3DE1 /* OTPVerifyVC.xib in Resources */,
 				846644E72F3EF38400AF500F /* LMSHeaderTBLCell.xib in Resources */,
 				84650BDA2F42F9DE00F09E50 /* MealplanerShopByCategaryCollectionCell.xib in Resources */,
 				842BE9052F3F5367002D7E8D /* SaifProfileTBLCell.xib in Resources */,
@@ -1390,6 +1427,7 @@
 				84C793912F347CEC00637EE2 /* HomeFooterCell.xib in Resources */,
 				84B247B72F3DB8320058C8AF /* AchievementsTBLCell.xib in Resources */,
 				84650BD02F42EDD500F09E50 /* DashbordLearninTBLCell.xib in Resources */,
+				848B8D8B2F489179007CBEE7 /* VerifyVC.xib in Resources */,
 				845D1A672F34C146008D4DF8 /* HomeDinnerCell.xib in Resources */,
 				8459485F2F4838C800DB9363 /* SignUpVC.xib in Resources */,
 				84D0E3642F3218C400578C2C /* HomeHeaderCell.xib in Resources */,
@@ -1446,6 +1484,7 @@
 				84D054742F19079A00568894 /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */,
 				8456F8932F190F8900E6E98A /* ForgotPasswordVC.xib in Resources */,
 				8462025B2F3DF88600CB3A53 /* GetJobTBLCell.xib in Resources */,
+				84621A072F4C30EB00AFE1C9 /* ResetPassVC.xib in Resources */,
 				84D054982F19079A00568894 /* Roboto_Condensed-Thin.ttf in Resources */,
 				845DF6442F3DCB6800BBC4D3 /* LearderBordTBLCell.xib in Resources */,
 				84D054752F19079A00568894 /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */,
@@ -1530,22 +1569,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				84621A062F4C30EB00AFE1C9 /* ResetPassVC.swift in Sources */,
 				842BE8F52F3F4637002D7E8D /* TrendingJobWithTypeTBLCell.swift in Sources */,
 				84650BBC2F42D69500F09E50 /* DashbordFirstCollectionCell.swift in Sources */,
 				8415E2872F35DA2600ECF2A7 /* MarketFirstCell.swift in Sources */,
 				84895BB02F29ECC800242FC3 /* UserData.swift in Sources */,
+				843DC7A22F4C69B70005CD96 /* SignUpEmailVerify.swift in Sources */,
 				8463B7CA2F45E71D00AE0509 /* WishListAdd.swift in Sources */,
 				84FA16F42F1774DB00CFA550 /* ViewController.swift in Sources */,
 				846644DC2F3EDE3F00AF500F /* MealPlanerTypeTBLCell.swift in Sources */,
+				843DC7A82F4C79600005CD96 /* otpVerifyDataModel.swift in Sources */,
 				8415E28C2F35DE8E00ECF2A7 /* MarketFirstCollectionCell.swift in Sources */,
 				847A3D1C2F3490EC003FDECC /* HomeJobCollectionViewCell.swift in Sources */,
 				846644E12F3EE1BF00AF500F /* DashBordFirstTBLCell.swift in Sources */,
+				846069542F4D80B90002BCB9 /* EmailVerifyOtp.swift in Sources */,
 				8459487B2F484F6400DB9363 /* LoginSignUPageBtnCell.swift in Sources */,
 				845FAA212F3F168900CF0913 /* SaifCanMackCollectionCell.swift in Sources */,
 				845FF7C92F47007000BF41B3 /* DeletWishList.swift in Sources */,
 				84639F4E2F30D0E9008F2C9C /* CollectionViewCell.swift in Sources */,
 				8462025A2F3DF88600CB3A53 /* GetJobTBLCell.swift in Sources */,
 				84650BDF2F43206600F09E50 /* MealPlanerExtention.swift in Sources */,
+				843DC7A42F4C76A30005CD96 /* ForgotPassExtention.swift in Sources */,
 				846202552F3DF4E500CB3A53 /* MealPlanerVC.swift in Sources */,
 				84FA16F02F1774DB00CFA550 /* AppDelegate.swift in Sources */,
 				8456F8922F190F8900E6E98A /* ForgotPasswordVC.swift in Sources */,
@@ -1562,6 +1606,7 @@
 				846644E62F3EF38400AF500F /* LMSHeaderTBLCell.swift in Sources */,
 				845948712F48455500DB9363 /* TermsConditionTBLlCell.swift in Sources */,
 				84512CDF2F18C41500AB5C79 /* viewmakeOver.swift in Sources */,
+				848B8D8A2F489179007CBEE7 /* VerifyVC.swift in Sources */,
 				845DF64D2F3DDCC900BBC4D3 /* LeadersTBLCell.swift in Sources */,
 				845948672F483D2400DB9363 /* TextBoxTypeAndTxtBoxTBLCell.swift in Sources */,
 				84639F492F30CBC4008F2C9C /* HomeVCCollectionCell.swift in Sources */,
@@ -1571,9 +1616,11 @@
 				84FA16F22F1774DB00CFA550 /* SceneDelegate.swift in Sources */,
 				84650BCF2F42EDD500F09E50 /* DashbordLearninTBLCell.swift in Sources */,
 				84B247B12F3DB1960058C8AF /* WeekalychalagesTblCell.swift in Sources */,
+				848F8A182F4EEDCB0049B20C /* ForForgotVerifyOtp.swift in Sources */,
 				84639F462F30C5F8008F2C9C /* HomeVC.swift in Sources */,
 				8409D1812F40619800BD21F1 /* TrendingThisWeekTBLCell.swift in Sources */,
 				84650BDD2F431C3C00F09E50 /* ProductCategories.swift in Sources */,
+				848F8A1A2F4EFEC40049B20C /* ResetPassVCExtention.swift in Sources */,
 				84D0E35E2F31DB1100578C2C /* SecondCollectionViewCell.swift in Sources */,
 				845AD8AE2F28B60F000457FB /* ApiCall.swift in Sources */,
 				84650BD42F42F99900F09E50 /* MealplanerShopByCategaryTBLCell.swift in Sources */,
@@ -1581,6 +1628,7 @@
 				845AD8B12F28B60F000457FB /* CheckAppStoreVersion.swift in Sources */,
 				848B8D852F485F69007CBEE7 /* SignUp.swift in Sources */,
 				84D0E3592F31D5EB00578C2C /* HoomeVCSecondTBLCell.swift in Sources */,
+				843DC7A62F4C76C90005CD96 /* ForgotPassDataModel.swift in Sources */,
 				84650BC12F42E2CE00F09E50 /* DashbordSecondTBLCell.swift in Sources */,
 				845DF6432F3DCB6800BBC4D3 /* LearderBordTBLCell.swift in Sources */,
 				84594A582F3600C2003BF3C2 /* marketTblSecondCell.swift in Sources */,
@@ -1593,6 +1641,7 @@
 				845AD8B82F28B63A000457FB /* LoginDataModel.swift in Sources */,
 				846202572F3DF4FA00CB3A53 /* DashBordVC.swift in Sources */,
 				845AD8AB2F28B60F000457FB /* ApiCall+Helper.swift in Sources */,
+				846069562F4D86D20002BCB9 /* VerifyVCExtention.swift in Sources */,
 				842BE8FF2F3F52B9002D7E8D /* SaifProfileCollectionCell.swift in Sources */,
 				845DF6482F3DCD3800BBC4D3 /* LeaderHeaderTBLCell.swift in Sources */,
 				8409D17C2F4051C300BD21F1 /* DiscoverTBLCell.swift in Sources */,
@@ -1601,7 +1650,6 @@
 				845AD8B42F28B60F000457FB /* NetworkReachability.swift in Sources */,
 				846202532F3DF4C700CB3A53 /* LMSVC.swift in Sources */,
 				84D0E3632F3218C400578C2C /* HomeHeaderCell.swift in Sources */,
-				84914DC72F2C8C7300BC3DE1 /* OTPVerifyVC.swift in Sources */,
 				84C793902F347CEC00637EE2 /* HomeFooterCell.swift in Sources */,
 				84594A5C2F36169B003BF3C2 /* CirclarProgresBar.swift in Sources */,
 				845BE3B72F3EF965005CDF94 /* SafeDetailsTBLCell.swift in Sources */,

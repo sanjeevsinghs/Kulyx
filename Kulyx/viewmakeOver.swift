@@ -182,3 +182,42 @@ extension UILabel {
         }
     }
 }
+extension UIViewController {
+
+    func showToast(message: String, duration: Double = 2.0) {
+
+        guard let window = UIApplication.shared.windows.first else { return }
+
+        let toastLabel = UILabel()
+        toastLabel.translatesAutoresizingMaskIntoConstraints = false
+        toastLabel.backgroundColor = UIColor.black.withAlphaComponent(0.85)
+        toastLabel.textColor = .white
+        toastLabel.textAlignment = .center
+        toastLabel.font = UIFont.systemFont(ofSize: 14)
+        toastLabel.text = message
+        toastLabel.alpha = 0
+        toastLabel.numberOfLines = 0
+        toastLabel.layer.cornerRadius = 14
+        toastLabel.clipsToBounds = true
+
+        window.addSubview(toastLabel)
+
+        NSLayoutConstraint.activate([
+            toastLabel.centerXAnchor.constraint(equalTo: window.centerXAnchor),
+            toastLabel.bottomAnchor.constraint(equalTo: window.safeAreaLayoutGuide.bottomAnchor, constant: -50),
+            toastLabel.widthAnchor.constraint(lessThanOrEqualToConstant: 300)
+        ])
+
+        window.layoutIfNeeded()
+
+        UIView.animate(withDuration: 0.3) {
+            toastLabel.alpha = 1
+        }
+
+        UIView.animate(withDuration: 0.3, delay: duration, options: .curveEaseOut) {
+            toastLabel.alpha = 0
+        } completion: { _ in
+            toastLabel.removeFromSuperview()
+        }
+    }
+}

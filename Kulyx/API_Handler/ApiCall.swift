@@ -30,12 +30,18 @@ final class APICall {
     }
     
     public enum SubUrl: String {
-        case login                 = "auth/login"
-        case categori              = "categories"
-        case trendingProduct       = "products/trending"
-        case addInWishList         = "wishlist/add"
-        case deletFromWishList     = "wishlist/remove"
-        case signUp                = "auth/signup"
+        case login                    = "auth/login"
+        case categori                 = "categories"
+        case trendingProduct          = "products/trending"
+        case addInWishList            = "wishlist/add"
+        case deletFromWishList        = "wishlist/remove"
+        case signUp                   = "auth/signup"
+        case emailVerify              = "auth/send-verification-email"
+        case forgotPass               = "auth/forgot-password"
+        case otpVerifyforgotpass      = "auth/reset-password"
+        case verifyEmailOtp           = "auth/verify-email"
+        case authvVerifyOtpForForgot  = "auth/verify-otp"
+        
         //"/wishlist/remove/6932a70f5fe19bf71a05da88/698c12184df3be4188dd483b"
     }
     

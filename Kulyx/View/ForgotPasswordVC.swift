@@ -9,6 +9,7 @@ import UIKit
 
 class ForgotPasswordVC: UIViewController {
 
+    @IBOutlet var EmalIdTextBox: UITextField!
     @IBOutlet var forgotBtn: UILabel!
     
     
@@ -27,6 +28,9 @@ class ForgotPasswordVC: UIViewController {
     
     
     @IBAction func submitBtn(_ sender: Any) {
-        navigationController?.pushViewController(OTPVerifyVC(nibName: "OTPVerifyVC", bundle: nil), animated: true)
+        
+        print(EmalIdTextBox ?? "")
+        forgotPassAPICall(email: EmalIdTextBox.text ?? "")
+        
     }
 }
